@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef Abstract="true" Name="GW_TalonOfTheEmperor_ShoulderBase" ParentName="ArmorMachineableBase">
+		<techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>20</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_ArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>0.8</drawSize>
+		</graphicData>
+		<uiIconScale>1.6</uiIconScale>
+		<equippedStatOffsets>
+			<PawnBeauty>50</PawnBeauty>
+		</equippedStatOffsets>
+		<thingCategories>
+			<li>GW_ArmorShoulderPad</li>
+		</thingCategories>
+		<apparel>
+			<drawData>
+				<defaultData>
+					<layer>75</layer> <!--70-77 is over helmet and under gun-->
+				</defaultData>
+                <scale>1.1</scale>
+                <childScale>1.1</childScale>
+            </drawData>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li MayRequire="ceteam.combatextended">Hands</li>
+			</bodyPartGroups>
+			<layers>
+				<li>GW_Shoulder</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+				<li>PrestigeCombatGear</li>
+			</defaultOutfitTags>
+		</apparel>
+		<modExtensions>
+			<li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
+				<stats>
+					<li>
+						<ArmorRating_Sharp>0.8</ArmorRating_Sharp>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+					<li>
+						<ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+						<parts>
+							<li>Hand</li>
+						</parts>
+					</li>
+				</stats>
+			</li>
+			<li Class="VEF.Apparels.ApparelExtension">
+				<isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
+		<defName>GW_TotE_CustodesGuardShoulder</defName>
+		<label>Custodes Shield Host shoulder pads</label>
+		<description>Auramite shoulder pads befitting of a standard Custodian. On the right shoulder is a depiction of the Imperial Aquila, while the colors on the left shoulder denote which Shield Company or Shield Host the wearer belongs to. \n\nEach suit of Custodian armor is a custom build, perfect for each wearer. The wearer's name is even inscribed on the inside of the suit.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Custodes/Shoulders/CGuard_sp_Male_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+		<statBases>
+			<WorkToMake>40000</WorkToMake>
+			<MaxHitPoints>480</MaxHitPoints>
+			<MarketValue>700</MarketValue>
+			<Mass>3</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.32</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.05</PainShockThreshold>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>190</Plasteel>
+			<Steel>240</Steel>
+			<HP_Ceramite>140</HP_Ceramite>
+			<HP_Auramite>5</HP_Auramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/Custodes/Shoulders/CGuard_sp</wornGraphicPath>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesGuard</li>
+			</tags>
+			<drawData>
+				<scale>1.1</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_ShoulderChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
+		<defName>GW_TotE_CustodesWardenShoulder</defName>
+		<label>Custodes Warden shoulder pads</label>
+		<description>The shoulder pads of a Custodian Warden, similar to that of the Custodian Guard. The auramite plates can withstand a great amount of firepower. \n\nThe oaths sworn by a Custodian Warden are taken with the greatest seriousness. To break them would be utterly unthinkable, and each Warden draws strength from their will to keep them.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Custodes/Shoulders/Warden_sp_Male_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+		<statBases>
+			<WorkToMake>40000</WorkToMake>
+			<MaxHitPoints>480</MaxHitPoints>
+			<MarketValue>700</MarketValue>
+			<Mass>3</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.32</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MentalBreakThreshold>-0.05</MentalBreakThreshold>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>190</Plasteel>
+			<Steel>240</Steel>
+			<HP_Ceramite>140</HP_Ceramite>
+			<HP_Auramite>5</HP_Auramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/Custodes/Shoulders/Warden_sp</wornGraphicPath>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesWarden</li>
+			</tags>			
+			<drawData>
+				<scale>1.1</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_ShoulderChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
+		<defName>GW_TotE_AllarusShoulder</defName>
+		<label>Allarus Terminator shoulder pads</label>
+		<description>Reinforced shoulder pads fit for an Allarus Terminator. They are surely strong enough to shoulder the heaviest of burdens. \n\nThe Captain-General of the Adeptus Custodes handpicks every Allarus Terminator, both for aggression and control. The Allarus Custodians strike with incredible yet controlled rage, overcoming any force opposing them - tales of them single-handedly fighting whole armies are not uncommon.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Allarus/Shoulders/Allarus_sp_Male_south</texPath>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_Allarus</researchPrerequisite>
+        </recipeMaker>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<MaxHitPoints>500</MaxHitPoints>
+			<MarketValue>800</MarketValue>
+			<Mass>2</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.4</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<MoveSpeed>-0.1</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>240</Plasteel>
+			<Steel>270</Steel>
+			<HP_Ceramite>170</HP_Ceramite>
+			<HP_Auramite>15</HP_Auramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/Allarus/Shoulders/Allarus_sp</wornGraphicPath>
+			<tags>
+				<li>GW_Allarus</li>
+			</tags>			
+			<drawData>
+				<scale>1.25</scale>
+				<dataSouth>
+					<offset>(0, 0, 0.55)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.55)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, 0.55)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, 0.55)</offset>
+				</dataWest>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_ShoulderChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
+		<defName>GW_TotE_CastellanPlateShoulder</defName>
+		<label>Castellan Plate shoulder pads</label>
+		<description>The shoulder pads of the Castellan Plate, the armor of Trajann Valoris. To symbolize his leadership of the Adeptus Custodes, the right shoulder bears a giant, auramite depiction of a lion's head. \n\nEven before becoming the Captain-General, Trajann Valoris was an exceptional man. As an Allarus Custodian, he was the first person to have ever won the Blood Games twice - had he been an enemy, the Emperor would have met an untimely demise twice over.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/CastellanPlate/Shoulders/CastellanPlate_sp_Male_south</texPath>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_Castellan</researchPrerequisite>
+        </recipeMaker>
+		<statBases>
+			<WorkToMake>55000</WorkToMake>
+			<MaxHitPoints>560</MaxHitPoints>
+			<MarketValue>1000</MarketValue>
+			<Mass>3</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.45</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<MentalBreakThreshold>-0.08</MentalBreakThreshold>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>270</Plasteel>
+			<Steel>280</Steel>
+			<HP_Ceramite>200</HP_Ceramite>
+			<HP_Auramite>30</HP_Auramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/CastellanPlate/Shoulders/CastellanPlate_sp</wornGraphicPath>
+			<tags>
+				<li>GW_Castellan</li>
+			</tags>			
+			<drawData>
+				<scale>1.25</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_ShoulderChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			
+			<li Class="CompProperties_Biocodable">
+				<biocodeOnEquip>True</biocodeOnEquip>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<!-- Sister -->
+	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
+		<defName>GW_TotE_SoSShoulder</defName>
+		<label>Sister of Silence shoulder pads</label>
+		<description>Shoulder pads belonging to a Sister of Silence. Though they are physically less capable than their Custodian counterparts, they are still elite warriors and incredibly dangerous even to non-psykers. \n\nPart of the reason that Blanks are so rare in the galaxy is social ostracism, for Blanks radiate an air of wrongness - or soullessness - about them through no fault of their own. Blank children have been shunned by their communities and even their own families, even to the point of their death by neglect.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/SisterofSilence/Shoulders/CustodesSOSShoulder</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+		<statBases>
+			<WorkToMake>25000</WorkToMake>
+			<MaxHitPoints>560</MaxHitPoints>
+			<MarketValue>1000</MarketValue>
+			<Mass>3</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>0.40</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.22</ArmorRating_Heat>
+			<Insulation_Cold>3</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MeleeHitChance>1</MeleeHitChance>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>160</Plasteel>
+			<Steel>200</Steel>
+			<HP_Ceramite>100</HP_Ceramite>
+			<HP_Auramite>5</HP_Auramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/SisterofSilence/Shoulders/CustodesSOSShoulder</wornGraphicPath>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesSoS</li>
+			</tags>			
+			<drawData>
+				<scale>1.1</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_ShoulderChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="GW_ApparelRestriction.DefModExtension_ApparelRestriction">
+				<isRestrictGender>True</isRestrictGender>
+				<gender>Female</gender>
+				<isRestrictStat>true</isRestrictStat>
+				<statDef>PsychicSensitivity</statDef>
+				<reqMode>Equal</reqMode>
+				<value>0</value>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<!-- Eye of the Emperor -->
+	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
+		<defName>GW_TotE_EyeoftheEmperorShoulder</defName>
+		<label>Eye of the Emperor shoulder pads</label>
+		<description>The shoulder pads of an Eye of the Emperor. Lightweight and comfortable, allowing even a battle-scarred former Custodian to fight while wearing it. \n\nAll Eyes of the Emperor works in the shadows, but their methods vary. Some Eyes work alone, while others cultivate their own spy networks.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/EyeoftheEmperor/Shoulder/CustodesEOTEshoulder</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+		<statBases>
+			<WorkToMake>40000</WorkToMake>
+			<MaxHitPoints>480</MaxHitPoints>
+			<MarketValue>700</MarketValue>
+			<Mass>3</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.32</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SocialImpact>0.05</SocialImpact>
+		</equippedStatOffsets>
+		<costList>
+			<Plasteel>190</Plasteel>
+			<Steel>240</Steel>
+			<HP_Ceramite>140</HP_Ceramite>
+			<HP_Auramite>5</HP_Auramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/EyeoftheEmperor/Shoulder/CustodesEOTEshoulder</wornGraphicPath>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesEyeOfTheEmperor</li>
+			</tags>			
+			<drawData>
+				<scale>1.1</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_ShoulderChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<!-- Shield Captain -->
+	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
+		<defName>GW_TotE_ShieldCaptainShoulder</defName>
+		<label>Shield Captain shoulder pads</label>
+		<description>Power Armor shoulder pads of a Shield-Captain. Highly ornamented, but certainly not ornamental. \n\nA Shield-Captain is not merely a warrior - few command officers are, as they have to navigate command centre politics and butter up the occasional noble or Inquisitor. However, Shield-Captains must manoeuvre around the highest of the high - the nobles of Holy Terra - and the stakes are far greater than one's own career or life.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/ShieldCaptain/Shoulders/CustodesSCaptainShoulder</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<MaxHitPoints>1900</MaxHitPoints>
+			<Mass>4</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.5</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<SocialImpact>2.00</SocialImpact>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>25</ComponentSpacer>
+			<ComponentIndustrial>37</ComponentIndustrial>
+			<GW_ComponentRelic>3</GW_ComponentRelic>
+			<Plasteel>450</Plasteel>
+			<Steel>750</Steel>
+			<Uranium>190</Uranium>
+			<HP_Ceramite>160</HP_Ceramite>
+			<HP_Adamantium>90</HP_Adamantium>
+			<HP_Auramite>40</HP_Auramite>
+		</costList>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/ShieldCaptain/Shoulders/CustodesSCaptainShoulder</wornGraphicPath>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesEyeOfTheEmperor</li>
+			</tags>			
+			<drawData>
+				<scale>1.1</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_ShoulderChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+	
+</Defs>

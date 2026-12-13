@@ -1,0 +1,741 @@
+<Defs>
+	<!-- Spear -->
+	<!-- Guardian Spear Base [Melee] -->
+
+	<ThingDef Name="GW_TOE_GuardianSpearMeleeBase" ParentName="GW_TotE_BaseMakeableMelee" Abstract="True">
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>18</Crafting>
+			</skillRequirements>
+			<displayPriority>445</displayPriority>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<uiIconScale>0.4</uiIconScale>
+		<stuffCategories Inherit="false" IsNull="True"/>		
+		<costList>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<HP_Adamantium>60</HP_Adamantium>
+			<HP_Auramite>20</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>62000</WorkToMake>
+			<MarketValue>2000</MarketValue>
+			<Mass>3</Mass>
+		</statBases>
+		<weaponTags>
+			<li>GW_TotE_Melee</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>16</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.17</armorPenetration>
+			</li>
+			<li>
+				<label>blade</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>35</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.60</armorPenetration>
+			</li>
+			<li>
+				<label>blade</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>32</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.57</armorPenetration>
+			</li>
+		</tools>
+		<equippedAngleOffset>45</equippedAngleOffset>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<drawOffset>(0.3, 0, 0.36)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</north>
+					<east>
+						<drawOffset>(0.15, 0, 0.42)</drawOffset>
+						<angleOffset>-122</angleOffset>
+					</east>
+					<south>
+						<drawOffset>(-0.40, 0, 0.47)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</south>
+					<west>
+						<drawOffset>(-0.15, 0, 0.42)</drawOffset>
+						<angleOffset>122</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- Guardian Spear Ranged Base -->
+	<ThingDef Name="GW_TOE_GuardianSpearRangedBase" ParentName="GW_TotE_BaseMakeableGun" Abstract="True">
+		<relicChance>0</relicChance>
+		<recipeMaker IsNull="True"/>
+		<costList>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<HP_Adamantium>60</HP_Adamantium>
+			<HP_Auramite>20</HP_Auramite>
+		</costList>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>Ranged</li>
+		</weaponClasses>
+		<equippedAngleOffset>35</equippedAngleOffset>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_TOE_GuardianSpearMeleeBase">
+		<defName>GW_TotE_GuardianSpear</defName>
+		<label>Guardian Spear</label>
+		<description>The traditional armament of the Adeptus Custodes, the Guardian Spear is a “combi-weapon” - a combination of two weapons in one. The golden spear's head is coated in a disruptive power field, allowing it to pierce through heavy armor, while the integrated Bolt Caster lays down heavy fire on more distant enemies. \n\nMany combi-weapons exist in the Imperium of Man. For example, the basic “Combi-bolter”, often seen in the Great Crusade and Horus Heresy eras, was simply two bolters attached side-to-side. Unlike the later Storm Bolters, they were only attached together later, not in the first place.</description>
+		<graphicData>
+			<texPath>Things/Weapons/SpearBolter</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>Cutout</shaderType>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>	
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Melee</label>
+						<description>Swap to Ranged</description>
+						<texPath>Things/Weapons/SpearBolter</texPath>
+						<weapon>GW_TotE_GuardianSpearR</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+	<!-- Guardian Spear Bolter -->
+	<ThingDef ParentName="GW_TOE_GuardianSpearRangedBase">
+		<defName>GW_TotE_GuardianSpearR</defName>
+		<label>Guardian Spear (ranged)</label>
+		<description>The traditional armament of the Adeptus Custodes, the Guardian Spear is a “combi-weapon” - a combination of two weapons in one. The golden spear's head is coated in a disruptive power field, allowing it to pierce through heavy armor, while the integrated Bolt Caster lays down heavy fire on more distant enemies. \n\nMany combi-weapons exist in the Imperium of Man. For example, the basic “Combi-bolter”, often seen in the Great Crusade and Horus Heresy eras, was simply two bolters attached side-to-side. Unlike the later Storm Bolters, they were only attached together later, not in the first place.</description>
+		<graphicData>
+			<texPath>Things/Weapons/SpearBolter</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>Cutout</shaderType>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>	
+		<relicChance>0</relicChance>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<Mass>4</Mass>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>2.2</RangedWeapon_Cooldown>
+		</statBases>
+		<recipeMaker Inherit="False"/>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TOE_GuardianSpearBolterProjectile</defaultProjectile>
+				<range>25</range>
+				<soundCast>Talon_Bolt_Gun_Sound</soundCast>
+				<burstShotCount>3</burstShotCount>
+				<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+				<warmupTime>1.2</warmupTime>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Ranged</label>
+						<description>Swap to Melee</description>
+						<texPath>Things/Weapons/SpearBolter</texPath>
+						<weapon>GW_TotE_GuardianSpear</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TOE_GuardianSpearBolterProjectile</defName>
+		<label>Guardian Spear bolt</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.8</drawSize>
+		</graphicData>
+		<projectile>
+			<damageDef>RangedStab</damageDef>
+			<damageAmountBase>25</damageAmountBase>
+			<stoppingPower>0.8</stoppingPower>
+			<armorPenetrationBase>0.38</armorPenetrationBase>
+			<speed>70</speed>
+		</projectile>
+	</ThingDef>
+	
+	<!-- Adrathic Spear [Melee] -->
+	<ThingDef ParentName="GW_TOE_GuardianSpearMeleeBase">
+		<defName>GW_TotE_AdrathicSpear</defName>
+		<label>Adrathic Spear</label>
+		<description>A variant on the traditional Guardian Spear, the Adrasite Spear combines the same power spear with an adrathic weapon - a gun that fires a disintegrating beam to destroy targets at the molecular level. \n\nAdrathic weapons are a relic of the Dark Age of Technology. When the Emperor unified Terra, long before the Imperium came to be, He had all Adrathic Weapons given to Him on pain of death. Such is their power that only the Adeptus Custodes have wielded them since, and neither the ancient Mechanicum or the Adeptus Mechanicus were granted access to their secrets.</description>
+		<graphicData>
+			<texPath>Things/Weapons/SpearAdrathic</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>Cutout</shaderType>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Melee</label>
+						<description>Swap to Ranged</description>
+						<texPath>Things/Weapons/SpearAdrathic</texPath>
+						<weapon>GW_TotE_AdrathicSpearR</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+	<!-- Adrathic Spear Bolter -->
+	<ThingDef ParentName="GW_TOE_GuardianSpearRangedBase">
+		<defName>GW_TotE_AdrathicSpearR</defName>
+		<label>Adrathic Spear (ranged)</label>
+		<description>A variant on the traditional Guardian Spear, the Adrasite Spear combines the same power spear with an adrathic weapon - a gun that fires a disintegrating beam to destroy targets at the molecular level. \n\nAdrathic weapons are a relic of the Dark Age of Technology. When the Emperor unified Terra, long before the Imperium came to be, He had all Adrathic Weapons given to Him on pain of death. Such is their power that only the Adeptus Custodes have wielded them since, and neither the ancient Mechanicum or the Adeptus Mechanicus were granted access to their secrets.</description>
+		<graphicData>
+			<texPath>Things/Weapons/SpearAdrathic</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>	
+		<relicChance>0</relicChance>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<Mass>4</Mass>
+			<MarketValue>3500</MarketValue>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>3</RangedWeapon_Cooldown>
+		</statBases>
+		<recipeMaker Inherit="False"/>
+		<costList>
+			<Steel>999</Steel>
+		</costList>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TotE_AdrathicSpearProjectile</defaultProjectile>
+				<range>16</range>
+				<forcedMissRadius>0.1</forcedMissRadius>
+				<soundCast>Talon_Pulse_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>9</muzzleFlashScale>
+				<warmupTime>1.8</warmupTime>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Ranged</label>
+						<description>Swap to Melee</description>
+						<texPath>Things/Weapons/SpearAdrathic</texPath>
+						<weapon>GW_TotE_AdrathicSpear</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TotE_AdrathicSpearProjectile</defName>
+		<label>Adrathic Spear beam</label>
+		<thingClass>Projectile_Explosive</thingClass>
+		<graphicData>
+			<texPath>Things/Projectiles/Plasma_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bomb</damageDef>
+			<damageAmountBase>30</damageAmountBase>
+			<explosionRadius>0.1</explosionRadius>
+			<stoppingPower>3</stoppingPower>
+			<armorPenetrationBase>0.80</armorPenetrationBase>
+			<speed>95</speed>
+		</projectile>
+	</ThingDef>
+	
+	<!-- Melta Spear [Melee] -->
+	<ThingDef ParentName="GW_TOE_GuardianSpearMeleeBase">
+		<defName>GW_TotE_MeltaSpear</defName>
+		<label>Pyrithite Spear</label>
+		<description>A combi-weapon, consisting of a disruptive power field around the spear’s head and an integrated melta beam, which fires a blast of energy from a nuclear fusion reaction. The end result is a weapon well-suited to close combat, making a mockery of any armor the enemy possesses. \n\nA wise Space Marine once likened the Adeptus Custodes to lone wolves, compared to the Adeptus Astartes being a pack of war dogs. While the combat prowess of a Custodian far exceeds any single Space Marine, their only flaw is fighting as individuals rather than as a unit - in other words, a lack of real teamwork.</description>
+		<graphicData>
+			<texPath>Things/Weapons/SpearMelta</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Melee</label>
+						<description>Swap to Ranged</description>
+						<texPath>Things/Weapons/SpearMelta</texPath>
+						<weapon>GW_TotE_MeltaSpearR</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- Melta Spear Bolter -->
+	<ThingDef ParentName="GW_TOE_GuardianSpearRangedBase">
+		<defName>GW_TotE_MeltaSpearR</defName>
+		<label>Pyrithite Spear (ranged)</label>
+		<description>A combi-weapon, consisting of a disruptive power field around the spear’s head and an integrated melta beam, which fires a blast of energy from a nuclear fusion reaction. The end result is a weapon well-suited to close combat, making a mockery of any armor the enemy possesses. \n\nA wise Space Marine once likened the Adeptus Custodes to lone wolves, compared to the Adeptus Astartes being a pack of war dogs. While the combat prowess of a Custodian far exceeds any single Space Marine, their only flaw is fighting as individuals rather than as a unit - in other words, a lack of real teamwork.</description>
+		<graphicData>
+			<texPath>Things/Weapons/SpearMelta</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>
+		<relicChance>0</relicChance>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<Mass>4</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.65</AccuracyShort>
+			<AccuracyMedium>0.3</AccuracyMedium>
+			<AccuracyLong>0.1</AccuracyLong>
+			<RangedWeapon_Cooldown>2.9</RangedWeapon_Cooldown>
+		</statBases>
+		<recipeMaker Inherit="False"/>
+		<costList>
+			<Steel>999</Steel>
+		</costList>
+		<verbs>			
+			<li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_TotE_MeltaSpearProjectile</defaultProjectile>
+                <warmupTime>1.8</warmupTime>
+                <range>16</range>
+                <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+				<!-- <forcedMissRadius>1</forcedMissRadius> -->
+                <burstShotCount>1</burstShotCount>
+                <soundCast>GW_Multi_Melta_Gun_Sound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>		
+                <targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+            </li>
+		</verbs>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Ranged</label>
+						<description>Swap to Melee</description>
+						<texPath>Things/Weapons/SpearMelta</texPath>
+						<weapon>GW_TotE_MeltaSpear</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_LaserBullet" Class="VEF.Weapons.LaserBeamDef">
+        <defName>GW_TotE_MeltaSpearProjectile</defName>
+        <label>Pyrithite Spear beam</label>
+        <description>melta beam</description>
+		<textures>
+			<li>Things/Projectile/ChargeLanceShot</li>
+		</textures>
+        <projectile>
+            <damageDef>Vaporize</damageDef>
+            <damageAmountBase>40</damageAmountBase>
+            <armorPenetrationBase>0.70</armorPenetrationBase>
+            <stoppingPower>2.0</stoppingPower>
+            <speed>10000</speed>
+        </projectile>
+    </ThingDef>
+	
+	<!-- Axes -->
+	<ThingDef Name="GW_TOE_AxeMeleeBase" ParentName="GW_TotE_BaseMakeableMelee" Abstract="True">
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_Castellan</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>18</Crafting>
+			</skillRequirements>
+			<displayPriority>445</displayPriority>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
+			</recipeUsers>
+		</recipeMaker>	
+		<stuffCategories Inherit="False" IsNull="True" />
+		<costList>
+			<GW_ComponentRelic>3</GW_ComponentRelic>
+			<HP_Adamantium>70</HP_Adamantium>
+			<HP_Auramite>35</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>100000</WorkToMake>
+			<MarketValue>3000</MarketValue>
+			<Mass>4</Mass>
+		</statBases>
+		<weaponTags>
+			<li>GW_TotE_Melee</li>
+			<li>GW_TotE_Castellan</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>16</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.17</armorPenetration>
+			</li>
+			<li>
+				<label>blade</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>42</power>
+				<cooldownTime>2.8</cooldownTime>
+				<armorPenetration>0.70</armorPenetration>
+			</li>
+			<li>
+				<label>blade</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>40</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.65</armorPenetration>
+			</li>
+		</tools>
+		<equippedAngleOffset>45</equippedAngleOffset>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<drawOffset>(0.3, 0, 0.36)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</north>
+					<east>
+						<drawOffset>(0.15, 0, 0.42)</drawOffset>
+						<angleOffset>-122</angleOffset>
+					</east>
+					<south>
+						<drawOffset>(-0.40, 0, 0.47)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</south>
+					<west>
+						<drawOffset>(-0.15, 0, 0.42)</drawOffset>
+						<angleOffset>122</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<!-- Castellan Axe [Melee] -->
+	<ThingDef ParentName="GW_TOE_AxeMeleeBase">
+		<defName>GW_TotE_CastellanAxe</defName>
+		<label>Castellan Axe</label>
+		<description>A large, two-handed axe used by the Adeptus Custodes. As well as cleaving through the enemy with the power field-enhanced blade, the Bolt Caster integrated into the weapon also makes short work of enemies out of reach.\n\nIt is heresy for the Adeptus Administratum to record the Custodians ever losing a battle. Officially, any warzone that the Custodians are deployed in is deemed an Imperial victory, even before they have arrived.</description>
+		<graphicData>
+			<texPath>Things/Weapons/CastellanAxe</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Melee</label>
+						<description>Swap to Ranged</description>
+						<texPath>Things/Weapons/CastellanAxe</texPath>
+						<weapon>GW_TotE_CastellanAxeR</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+			
+			<li Class="CompProperties_Biocodable">
+				<biocodeOnEquip>True</biocodeOnEquip>
+			</li>
+		</comps>
+		<equippedAngleOffset>45</equippedAngleOffset>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<drawOffset>(0.3, 0, 0.36)</drawOffset>
+						<angleOffset>-123</angleOffset>
+					</north>
+					<east>
+						<drawOffset>(0.15, 0, 0.42)</drawOffset>
+						<angleOffset>-112</angleOffset>
+					</east>
+					<south>
+						<drawOffset>(-0.40, 0, 0.47)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</south>
+					<west>
+						<drawOffset>(-0.15, 0, 0.42)</drawOffset>
+						<angleOffset>112</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	<!-- Castellan Axe Bolter -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableGun">
+		<defName>GW_TotE_CastellanAxeR</defName>
+		<label>Castellan Axe (ranged)</label>
+		<description>A large, two-handed axe used by the Adeptus Custodes. As well as cleaving through the enemy with the power field-enhanced blade, the Bolt Caster integrated into the weapon also makes short work of enemies out of reach.\n\nIt is heresy for the Adeptus Administratum to record the Custodians ever losing a battle. Officially, any warzone that the Custodians are deployed in is deemed an Imperial victory, even before they have arrived.</description>
+		<graphicData>
+			<texPath>Things/Weapons/CastellanAxe</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>Cutout</shaderType>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>
+		<relicChance>0</relicChance>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<Mass>4</Mass>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+		</statBases>
+		<recipeMaker Inherit="False"/>
+		<costList>
+			<Steel>999</Steel>
+		</costList>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>Ranged</li>
+		</weaponClasses>
+		<equippedAngleOffset>35</equippedAngleOffset>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TotE_CastellanAxeProjectile</defaultProjectile>
+				<range>25</range>
+				<burstShotCount>3</burstShotCount>
+				<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+				<soundCast>Talon_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+				<warmupTime>1.3</warmupTime>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>40</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.7</armorPenetration>
+			</li>
+		</tools>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Ranged</label>
+						<description>Swap to Melee</description>
+						<texPath>Things/Weapons/CastellanAxe</texPath>
+						<weapon>GW_TotE_CastellanAxe</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TotE_CastellanAxeProjectile</defName>
+		<label>Castellan Axe bolt</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>RangedStab</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<stoppingPower>0.8</stoppingPower>
+			<armorPenetrationBase>0.38</armorPenetrationBase>
+			<speed>70</speed>
+		</projectile>
+	</ThingDef>
+	<!-- Watchers Axe [Melee] -->
+	<ThingDef ParentName="GW_TOE_AxeMeleeBase">
+		<defName>GW_TotE_WatchersAxe</defName>
+		<label>Watcher's Axe</label>
+		<description>The Watcher's Axe is an ancient power axe, combined with a master-crafted boltgun named the “Eagle's Scream”. A unique version of the Castellan Axe, it crackles with golden lightning, and its swing is said to be so powerful that even a Chaos-empowered Dreadnought was once cleaved in twain with a single stroke. \n\nThe true Watcher’s Axe is wielded by Captain-General Trajann Valoris. This is a mere replica, but well-crafted enough that it holds great power of its own.</description>
+		<graphicData>
+			<texPath>Things/Weapons/WatchersAxe</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>Cutout</shaderType>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Melee</label>
+						<description>Swap to Ranged</description>
+						<texPath>Things/Weapons/WatchersAxe</texPath>
+						<weapon>GW_TotE_WatchersAxeR</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+			<li Class="CompProperties_Biocodable">
+				<biocodeOnEquip>True</biocodeOnEquip>
+			</li>
+		</comps>
+		<equippedAngleOffset>45</equippedAngleOffset>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<drawOffset>(0.3, 0, 0.36)</drawOffset>
+						<angleOffset>-123</angleOffset>
+					</north>
+					<east>
+						<drawOffset>(0.15, 0, 0.42)</drawOffset>
+						<angleOffset>-112</angleOffset>
+					</east>
+					<south>
+						<drawOffset>(-0.40, 0, 0.47)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</south>
+					<west>
+						<drawOffset>(-0.15, 0, 0.42)</drawOffset>
+						<angleOffset>112</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	<!-- Castellan Axe Bolter -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableGun">
+		<defName>GW_TotE_WatchersAxeR</defName>
+		<label>Watcher's Axe (ranged)</label>
+		<description>The Watcher's Axe is an ancient power axe, combined with a master-crafted boltgun named the “Eagle's Scream”. A unique version of the Castellan Axe, it crackles with golden lightning, and its swing is said to be so powerful that even a Chaos-empowered Dreadnought was once cleaved in twain with a single stroke. \n\nThe true Watcher’s Axe is wielded by Captain-General Trajann Valoris. This is a mere replica, but well-crafted enough that it holds great power of its own.</description>
+		<graphicData>
+			<texPath>Things/Weapons/WatchersAxe</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.4</uiIconScale>
+		<relicChance>0</relicChance>
+		<statBases>
+			<WorkToMake>70000</WorkToMake>
+			<Mass>4</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.65</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>1.40</RangedWeapon_Cooldown>
+		</statBases>
+		<recipeMaker Inherit="False"/>
+		<costList>
+			<Steel>999</Steel>
+		</costList>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<weaponClasses>
+			<li>Ranged</li>
+		</weaponClasses>
+		<equippedAngleOffset>35</equippedAngleOffset>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TotE_CastellanAxeProjectile</defaultProjectile>
+				<range>25</range>
+				<burstShotCount>3</burstShotCount>
+				<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+				<soundCast>Talon_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>10</muzzleFlashScale>
+				<warmupTime>1.3</warmupTime>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>55</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.7</armorPenetration>
+			</li>
+		</tools>
+		<comps>
+			<li Class="WeaponSwitch.CompProperties_SwitchWeapon">
+				<weaponsToSwitch>
+					<li>
+						<label>Ranged</label>
+						<description>Swap to Melee</description>
+						<texPath>Things/Weapons/WatchersAxe</texPath>
+						<weapon>GW_TotE_WatchersAxe</weapon>
+					</li>
+				</weaponsToSwitch>
+			</li>
+		</comps>
+	</ThingDef>
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TotE_WatchersAxeProjectile</defName>
+		<label>Watcher's Axe bolt</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>RangedStab</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<stoppingPower>0.8</stoppingPower>
+			<armorPenetrationBase>0.38</armorPenetrationBase>
+			<speed>70</speed>
+		</projectile>
+	</ThingDef>
+</Defs>

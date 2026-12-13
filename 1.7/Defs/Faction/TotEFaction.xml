@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingSetMakerDef ParentName="GW_ImperialLootBase">
+        <defName>GW_TotE_RaidLootMaker</defName>
+        <root Class="ThingSetMaker_MarketValue">
+            <fixedParams>
+                <filter>
+                    <thingDefs>
+                        <li>AdvancedMedkit</li>
+                    </thingDefs>
+                </filter>
+            </fixedParams>
+        </root>
+    </ThingSetMakerDef>
+
+    <FactionDef ParentName="GW_ImperialFactionBase">
+        <defName>GW_TotE_TalonsOfTheEmperor</defName>
+        <label>Talons of the Emperor</label>
+        <description>A Shield-Company of the Adeptus Custodes, the former bodyguard force to the late God-Emperor of Mankind. Stoic and unyielding, their equipment surpasses even the Adeptus Astartes, their auramite plates weathering any attack and their ancient weapons overwhelming their foes.</description>
+        <configurationListOrderPriority>998</configurationListOrderPriority>
+        <leaderTitle>captain general</leaderTitle>
+		<fixedLeaderKinds>
+			<li>GW_TotE_Castellan_Leader</li>
+		</fixedLeaderKinds>
+        <techLevel>Ultra</techLevel>
+        <pawnSingular>imperial</pawnSingular>
+        <pawnsPlural>imperials</pawnsPlural>
+        <fixedName>The Talons of the Emperor</fixedName>
+        <!-- <hidden>true</hidden> -->
+        <factionIconPath>UI/Icons/TalonsOfTheEmperorModIcon</factionIconPath>
+        <settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>
+        <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+        <colorSpectrum>
+            <li>(0.35, 0.44, 0.26)</li>
+        </colorSpectrum>
+        <raidLootMaker>GW_TotE_RaidLootMaker</raidLootMaker>
+		<baseTraderKinds>
+			<li>GW_TotE_TraderBase</li>
+		</baseTraderKinds>
+        <maxPawnCostPerTotalPointsCurve>
+            <points>
+                <li>(0,35)</li>
+				<li>(70, 50)</li>
+				<li>(700, 100)</li>
+				<li>(1300, 150)</li>
+				<li>(100000, 10000)</li>
+				<li>(200000, 20000)</li>
+            </points>
+        </maxPawnCostPerTotalPointsCurve>
+        <xenotypeSet>
+            <xenotypeChances>
+                <BEWH_Custodes MayRequire="Phonicmas.RimDark.MankindsFinest">1</BEWH_Custodes>
+                <!-- <BEWH_Primarch MayRequire="Phonicmas.40kGenes">1</BEWH_Primarch> Left here in case there is a pawn kind that should use this -->
+            </xenotypeChances>
+        </xenotypeSet>
+        <pawnGroupMakers>
+            <li>
+                <kindDef>Settlement</kindDef>
+                <options>
+					<Villager>3</Villager>					
+                    <GW_TotE_CustodesGuard>3</GW_TotE_CustodesGuard>
+                    <GW_TotE_CustodesWarden>3</GW_TotE_CustodesWarden>
+                    <GW_TotE_Allarus>1</GW_TotE_Allarus>
+                    <GW_TotE_Castellan>1</GW_TotE_Castellan>
+                </options>
+            </li>
+			<li>
+			<kindDef>Peaceful</kindDef>
+				<options>
+				  <Villager>20</Villager>
+				  <Villager_Child MayRequire="Ludeon.RimWorld.Biotech">10</Villager_Child>
+				  <Town_Guard>10</Town_Guard>
+				  <Town_Councilman>10</Town_Councilman>
+                    <GW_TotE_CustodesGuard>3</GW_TotE_CustodesGuard>
+                    <GW_TotE_CustodesWarden>1</GW_TotE_CustodesWarden>
+				</options>
+			</li>
+            <li>
+                <kindDef>Combat</kindDef>
+                <commonality>1</commonality>
+                <options>
+                    <GW_TotE_CustodesGuard>3</GW_TotE_CustodesGuard>
+                    <GW_TotE_CustodesWarden>3</GW_TotE_CustodesWarden>
+                    <GW_TotE_Allarus>1</GW_TotE_Allarus>
+                    <GW_TotE_Castellan>1</GW_TotE_Castellan>
+                </options>
+            </li>
+            <li>
+                <kindDef>Trader</kindDef>
+                <commonality>1</commonality>
+				<traders>
+					<GW_TotE_Castellan>1</GW_TotE_Castellan>
+				</traders>
+				<carriers>
+					<Muffalo>6</Muffalo>
+					<Dromedary>5</Dromedary>
+					<Alpaca>2</Alpaca>
+					<Elephant>1</Elephant>
+				</carriers>
+                <guards>
+                    <GW_TotE_CustodesGuard>3</GW_TotE_CustodesGuard>
+                    <GW_TotE_CustodesWarden>3</GW_TotE_CustodesWarden>
+                    <GW_TotE_Allarus>1</GW_TotE_Allarus>
+                    <GW_TotE_Castellan>1</GW_TotE_Castellan>
+                </guards>
+            </li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Miners</kindDef>
+				<commonality>1</commonality>
+				<options>
+					<Miner>3</Miner>
+					<GW_TotE_CustodesGuard>1.5</GW_TotE_CustodesGuard>
+				</options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Hunters</kindDef>
+				<commonality>1</commonality>
+				<options>
+					<GW_TotE_CustodesGuard>1.5</GW_TotE_CustodesGuard>
+				</options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Loggers</kindDef>
+				<commonality>1</commonality>
+				<options>
+					<Logger>3</Logger>
+					<GW_TotE_CustodesGuard>1.5</GW_TotE_CustodesGuard>
+				</options>
+			</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<kindDef>Farmers</kindDef>
+				<commonality>1</commonality>
+				<options>
+					<Farmer>3</Farmer>
+					<GW_TotE_CustodesGuard>1.5</GW_TotE_CustodesGuard>
+				</options>
+			</li>
+        </pawnGroupMakers>
+    </FactionDef>
+</Defs>

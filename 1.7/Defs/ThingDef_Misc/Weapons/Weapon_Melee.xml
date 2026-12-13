@@ -1,0 +1,358 @@
+<Defs>
+
+	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality" Name="GW_TotE_BaseMakeableMelee" Abstract="True">
+		<techLevel>Spacer</techLevel>
+		<weaponClasses>
+		  <li>Melee</li>
+		</weaponClasses>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+		<graphicData>
+			<shaderType>Cutout</shaderType>
+		</graphicData>
+		<weaponTags>
+			<li>GW_TotE_Melee</li>
+		</weaponTags>
+		<stuffCategories Inherit="false" />
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
+			</recipeUsers>
+			<displayPriority>410</displayPriority>
+		</recipeMaker>
+	</ThingDef>
+
+	<!-- Misericordia -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableMelee">
+		<defName>GW_TotE_Misericordia</defName>
+		<label>Misericordia</label>
+		<description>Also known as the “blade of mercy”, the Misericordia is a long dagger/short sword carried by the Adeptus Custodes. A piece of archeotechnology from the Age of Strife, it uses no disruptive power field, but instead the blade itself is imbued with “micromolecular dissonator spirits”, allowing it to punch through thick armor. \n\nDuring the Age of Strife, it was infamous as a symbol of the tyranny of the techno-barbarian warlords. When Terra was unified by the Emperor, the Misericordia became a symbol of the Emperors judgement instead - which, depending on your viewpoint, may be the same thing.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Misericordia</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>				
+		<statBases>
+			<WorkToMake>40000</WorkToMake>
+			<Mass>2</Mass>
+			<MarketValue>2200</MarketValue>
+		</statBases>
+		<equippedStatOffsets>
+			<MeleeHitChance>1</MeleeHitChance>
+		</equippedStatOffsets>
+		<equippedAngleOffset>-30</equippedAngleOffset>
+		<costList>
+			<!-- <ComponentSpacer>15</ComponentSpacer> -->
+			<!-- <ComponentIndustrial>30</ComponentIndustrial> -->
+			<Plasteel>100</Plasteel>
+			<!-- <Steel>230</Steel> -->
+			<!-- <Gold>10</Gold> -->
+			<!-- <HP_Ceramite>100</HP_Ceramite> -->
+			<HP_Adamantium>45</HP_Adamantium>
+			<HP_Auramite>20</HP_Auramite>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+		</costList>
+		<tools>
+			<li>
+			<label>handle</label>
+			<capacities>
+				<li>Blunt</li>
+			</capacities>
+			<power>16</power>
+			<cooldownTime>1.7</cooldownTime>
+			<armorPenetration>0.17</armorPenetration>
+			</li>
+			<li>
+			<label>point</label>
+			<capacities>
+				<li>Stab</li>
+			</capacities>
+			<power>30</power>
+			<cooldownTime>1.0</cooldownTime>
+			<armorPenetration>0.5</armorPenetration>
+			</li>
+			<li>
+			<label>edge</label>
+			<capacities>
+				<li>Cut</li>
+			</capacities>
+			<power>35</power>
+			<cooldownTime>1.8</cooldownTime>
+			<armorPenetration>0.3</armorPenetration>
+			</li>
+		</tools>		
+	</ThingDef>
+
+	<!-- Sentinel_Blade -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableMelee">
+		<defName>GW_TotE_Sentinel_Blade</defName>
+		<label>Sentinel blade</label>
+		<description>A special type of power sword, used only by the Adeptus Custodes. Not only is the broadsword's blade strong enough to cut through a Terminators armor. \n\nDespite their size, Sentinel Blades are wielded one-handed, an ability granted by the exceptional strength of Custodians. They are often wielded with Storm Shields, providing a good balance of offence and defence.</description>
+		<graphicData>
+			<texPath>Things/Weapons/SentinelBlade</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.8</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>				
+		<statBases>
+			<WorkToMake>65000</WorkToMake>
+			<Mass>2.5</Mass>
+		</statBases>
+		<equippedAngleOffset>-40</equippedAngleOffset>
+		<costList>
+			<HP_Adamantium>65</HP_Adamantium>
+			<HP_Auramite>20</HP_Auramite>
+			<GW_ComponentRelic>2</GW_ComponentRelic>
+		</costList>
+		<tools>
+			<li>
+			<label>handle</label>
+			<capacities>
+				<li>Blunt</li>
+			</capacities>
+			<power>16</power>
+			<armorPenetration>0.17</armorPenetration>
+			<cooldownTime>1.7</cooldownTime>
+			</li>
+			<li>
+			<label>point</label>
+			<capacities>
+				<li>Stab</li>
+			</capacities>
+			<power>50</power>
+			<cooldownTime>2</cooldownTime>
+			<armorPenetration>2</armorPenetration>
+			</li>
+			<li>
+			<label>edge</label>
+			<capacities>
+				<li>Cut</li>
+			</capacities>
+			<power>70</power>
+			<cooldownTime>1.8</cooldownTime>
+			<armorPenetration>2</armorPenetration>
+			</li>
+		</tools>		
+	</ThingDef>
+
+	<!-- Vexilla -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableMelee">
+		<defName>GW_TotE_Vexilla</defName>
+		<label>Magisterium Vexilla</label>
+		<description>A battle-standard held by the Adeptus Custodes, properly called a “Magisterium Vexilla”. As well as serving as a solid melee weapon to crush an enemy’s skull, it also seems to inspire nearby allies to fight harder than normal, increasing speed and strength. Whether that effect is through pure inspiration and belief or the presence of mysterious technology is unknown. \n\nSome secrets are kept even from the Adeptus Mechanicus. Some of those were kept in the Tower Aquilane, the headquarters of the Adeptus Custodes.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Vexilla</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>	
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>18</Crafting>
+			</skillRequirements>
+			<displayPriority>445</displayPriority>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>60000</WorkToMake>
+			<Mass>6</Mass>
+			<MarketValue>3000</MarketValue>
+		</statBases>
+		<costList>
+			<HP_Adamantium>25</HP_Adamantium>
+			<HP_Auramite>10</HP_Auramite>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+		</costList>
+		<stuffCategories>
+			<li>Imperial_Metals</li>
+		</stuffCategories>
+		<costStuffCount>200</costStuffCount>
+		<weaponTags>
+			<li>GW_TotE_Melee</li>
+			<li>GW_TotE_Castellan</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>16</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.17</armorPenetration>
+			</li>
+			<li>
+				<label>head</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>20</power>
+				<cooldownTime>2.5</cooldownTime>
+				<armorPenetration>0.10</armorPenetration>
+			</li>
+		</tools>
+		<equippedAngleOffset>45</equippedAngleOffset>
+		<comps>
+			<li Class="GW40kHediffAura.CompProperties_EquippedHediffAura">
+				<wearerHediff>GW40k_SS_VexillaAura</wearerHediff>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<drawOffset>(0.3, 0, 0.36)</drawOffset>
+						<angleOffset>-123</angleOffset>
+					</north>
+					<east>
+						<drawOffset>(0.15, 0, 0.42)</drawOffset>
+						<angleOffset>-112</angleOffset>
+					</east>
+					<south>
+						<drawOffset>(-0.40, 0, 0.47)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</south>
+					<west>
+						<drawOffset>(-0.15, 0, 0.42)</drawOffset>
+						<angleOffset>112</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<!-- Vaultsword -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableMelee">
+		<defName>GW_TotE_Vaultsword</defName>
+		<label>Vaultsword</label>
+		<description>A special type of ancient powersword wielded only by Blade Champions of the Adeptus Custodes. Wielded in the Hurricanis style, the Vaultsword can output an incredible storm of deadly, armor-penetrating strikes. \n\nVaultswords are a piece of “archeotech”, not to be confused with the archotechs of the rimworlds. “Archeotech” is an Imperial term linked to “archeology”; it means once-lost technology that was recovered from ancient times, such as the Dark Age of Technology.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Vaultsword</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>2.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>			
+		<statBases>
+			<WorkToMake>60000</WorkToMake>
+			<Mass>4</Mass>
+			<MarketValue>3000</MarketValue>
+		</statBases>
+		<equippedAngleOffset>-30</equippedAngleOffset>
+		<costList>
+			<HP_Adamantium>68</HP_Adamantium>
+			<HP_Auramite>30</HP_Auramite>
+			<GW_ComponentRelic>2</GW_ComponentRelic>
+		</costList>
+		<stuffCategories>
+			<li>Imperial_Metals</li>
+		</stuffCategories>
+		<costStuffCount>350</costStuffCount>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>16</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.17</armorPenetration>
+			</li>
+			<li>
+				<label>point</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>50</power>
+				<cooldownTime>2.1</cooldownTime>
+				<armorPenetration>0.7</armorPenetration>
+			</li>
+			<li>
+				<label>edge</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>70</power>
+				<cooldownTime>3.5</cooldownTime>
+				<armorPenetration>0.65</armorPenetration>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<!-- SoS Sword -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableMelee">
+		<defName>GW_TotE_SoSSword</defName>
+		<label>Executioner Greatblade</label>
+		<description>A two-handed power sword wielded by Sisters of Silence. Edged with special silica glass, as hard as diamond, it can deliver a deadly blow to an armored foe with the right technique. \n\nA certain Execution Blade, named "Veracity", was once wielded by the Emperor of Mankind Himself, but was passed down to Knight-Commander Jenetia Krole some time before the Horus Heresy. She was an exceptionally powerful Blank - so much so that combined with the Onyx Cloak she wore, she was nearly invisible to daemons and normal humans alike.\n\n&lt;color=#bb8f04&gt;Damage scales with psy sensitivity of target.&lt;/color&gt;
+		\nMinimum Psychic Sensitivity on target: 100%
+		\nBonus damage: 5%
+		\nApply Bonus every 20% psychic sensitivity above 100%</description>
+		<graphicData>
+			<texPath>Things/Weapons/CustodesSOS_Sword</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.0</drawSize>
+		</graphicData>
+		<uiIconScale>1.0</uiIconScale>				
+		<statBases>
+			<WorkToMake>65000</WorkToMake>
+			<Mass>3</Mass>
+			<MarketValue>2000</MarketValue>
+		</statBases>
+		<equippedAngleOffset>-40</equippedAngleOffset>
+		<costList>
+			<HP_Adamantium>55</HP_Adamantium>
+			<HP_Auramite>30</HP_Auramite>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+		</costList>
+		<stuffCategories Inherit="False" IsNull="True" />
+		<costStuffCount />
+		<tools>
+			<li>
+			<label>handle</label>
+			<capacities>
+				<li>Blunt</li>
+			</capacities>
+			<power>16</power>
+			<cooldownTime>2.0</cooldownTime>
+			<armorPenetration>0.17</armorPenetration>
+			</li>
+			<li>
+			<label>point</label>
+			<capacities>
+				<li>Stab</li>
+			</capacities>
+			<power>35</power>
+			<cooldownTime>2.0</cooldownTime>
+			<armorPenetration>0.75</armorPenetration>
+			</li>
+			<li>
+			<label>edge</label>
+			<capacities>
+				<li>Cut</li>
+			</capacities>
+			<power>70</power>
+			<cooldownTime>2</cooldownTime>
+			<armorPenetration>0.7</armorPenetration>
+			</li>
+		</tools>		
+		<modExtensions>
+		<li Class="GW_PsyDamage.ModExtension_PsyToDamage">
+			<minimumPsySensitivityToApply>1</minimumPsySensitivityToApply>
+			<damagePerThresholdMark>0.05</damagePerThresholdMark> <!-- + 5% bonus per level -->
+			<applyBonusEveryPercent>0.20</applyBonusEveryPercent> <!-- + apply bonus every 20% above minimumPsySensitivityToApply -->
+			<showBonusDamageText>true</showBonusDamageText> <!-- show floating text on target pawn -->
+			<dealLessDamageIfBelowThreshold>false</dealLessDamageIfBelowThreshold>
+			<useUserPsySensitivityForScaling>false</useUserPsySensitivityForScaling>
+		</li>	
+	</modExtensions>
+	</ThingDef>
+</Defs>

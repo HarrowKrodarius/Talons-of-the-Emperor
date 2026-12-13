@@ -1,0 +1,522 @@
+<Defs>
+
+	<ThingDef ParentName="BaseHumanMakeableGun" Name="GW_TotE_BaseMakeableGun" Abstract="True">
+		<graphicData>
+			<texPath>Things/Weapons/Adrathic_Destructor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>Cutout</shaderType>
+		</graphicData>		
+		<soundInteract>Interact_Rifle</soundInteract>
+		<techLevel>Spacer</techLevel>
+		<weaponClasses>
+			<li>RangedHeavy</li>
+		</weaponClasses>
+		<thingSetMakerTags>
+			<li>RewardStandardQualitySuper</li>
+		</thingSetMakerTags>
+	</ThingDef>
+		
+	
+	
+	<!-- Adrathic Destructor -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableGun">
+		<defName>GW_TotE_Adrathic_Destructor</defName>
+		<label>Adrathic destructor</label>
+		<description>A twin-linked, pistol-sized adrathic weapon used by Aquilon Terminators of the Adeptus Custodes. Few targets can withstand even a single shot from an adrathic weapon, as their molecular bonds are instantly broken. \n\nStrictly speaking, the Adrasite Spear also uses an Adrathic Destructor as a secondary weapon. However, the spear version is only single-barrelled.</description>
+		<graphicData>
+			<texPath>Things/Weapons/AdrathicDestructor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.8</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>	
+		<tradeability>Buyable</tradeability>
+		<recipeMaker IsNull="True">
+			<researchPrerequisite>GW_TotE_Allarus</researchPrerequisite> 
+			<skillRequirements> 
+			 <Crafting>18</Crafting> 
+			</skillRequirements> 
+			 <recipeUsers Inherit="false"> 
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li> 
+			</recipeUsers> 
+			<displayPriority>445</displayPriority> 
+		</recipeMaker> 
+		<statBases>
+			<WorkToMake>55000</WorkToMake>
+			<MarketValue>4000</MarketValue>
+			<Mass>3.5</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.70</AccuracyShort>
+			<AccuracyMedium>0.45</AccuracyMedium>
+			<AccuracyLong>0.35</AccuracyLong>
+			<RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+		</statBases>
+		<smeltProducts>
+			<HP_Adamantium>5</HP_Adamantium>
+		</smeltProducts>
+		<costList>
+			 <ComponentSpacer>4</ComponentSpacer>
+			 <ComponentIndustrial>10</ComponentIndustrial> 
+			 <GW_ComponentRelic>1</GW_ComponentRelic> 
+			 <Plasteel>300</Plasteel> 
+			 <HP_Ceramite>200</HP_Ceramite> 
+			 <HP_Auramite>60</HP_Auramite> 
+		</costList> 
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TotE_Adrathic_Destructor_Bullet</defaultProjectile>
+				<warmupTime>1.5</warmupTime>
+				<range>27</range>
+				<ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+				<burstShotCount>2</burstShotCount>
+				<soundCast>Talon_Pulse_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>20</muzzleFlashScale>
+			</li>
+		</verbs>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>grip</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+	</ThingDef>
+	
+	<ThingDef ParentName="GW_LaserBullet" Class="VEF.Weapons.LaserBeamDef">
+        <defName>GW_TotE_Adrathic_Destructor_Bullet</defName>
+        <label>Laser</label>
+        <description>a laser</description>
+		<textures>
+			<li>Things/Projectiles/Laser_Red</li>
+		</textures>
+        <projectile>
+            <damageDef>Vaporize</damageDef>
+            <damageAmountBase>50</damageAmountBase>
+            <armorPenetrationBase>1</armorPenetrationBase>
+            <stoppingPower>3</stoppingPower>
+            <speed>1000</speed>
+        </projectile>
+    </ThingDef>
+  
+	<!-- Bolt Caliver -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableGun">
+		<defName>GW_TotE_Bolt_Caliver</defName>
+		<label>Bolt caliver</label>
+		<description>An ancient boltgun of the Adeptus Custodes, firing a deadly burst of high-explosive bolts rivalling the power of a heavy bolter.\n\nOnly the finest weapons are provided to the Golden Legion, for it is they who face some of the deadliest threats on a daily basis.</description>
+		<graphicData>
+			<texPath>Things/Weapons/AdrathicBoltCaliver</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.6</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>	
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>18</Crafting>
+			</skillRequirements>
+			<displayPriority>445</displayPriority>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>50000</WorkToMake>
+			<Mass>6</Mass>
+			<MarketValue>2000</MarketValue>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<!-- <ComponentSpacer>13</ComponentSpacer> -->
+			<!-- <ComponentIndustrial>30</ComponentIndustrial> -->
+			<!-- <Plasteel>400</Plasteel> -->
+			<Steel>500</Steel>
+			<!-- <Uranium>150</Uranium> -->
+			<!-- <HP_Ceramite>200</HP_Ceramite> -->
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<HP_Adamantium>40</HP_Adamantium>
+			<HP_Auramite>100</HP_Auramite>
+		</costList>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TotE_Bolt_Caliver_Bullet</defaultProjectile>
+				<warmupTime>1.5</warmupTime>
+				<!-- <forcedMissRadius>0.1</forcedMissRadius> -->
+				<range>33</range>
+				<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+				<burstShotCount>3</burstShotCount>
+				<soundCast>Talon_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>11</muzzleFlashScale>
+			</li>
+		</verbs>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TotE_Bolt_Caliver_Bullet</defName>
+		<label>bolt</label>
+		<!-- <thingClass>Projectile_Explosive</thingClass> -->
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>45</damageAmountBase>
+			<!-- <explosionRadius>0.5</explosionRadius> -->
+			<armorPenetrationBase>0.42</armorPenetrationBase>
+			<stoppingPower>0.8</stoppingPower>
+			<speed>70</speed>
+		</projectile>
+	</ThingDef>
+  
+	<!-- Firepike -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableGun">
+		<defName>GW_TotE_Firepike</defName>
+		<label>Incendium firepike</label>
+		<description>An incredibly powerful flamer that can unleash a surprisingly long-ranged wave of promethium. That which is not totally consumed by the fire is thrown into panic and disarray. \n\nRarely seen among even the Adeptus Custodes, Incendium Firepikes saw action in the Webway, the Eldar Warp travel network that was once joined by a portal of the Emperor’s own making. A secret of the utmost importance, the “Emperor’s Great Work” was subverted during the Horus Heresy, and the then-Legio Custodes fought a grueling battle against the daemonic hordes before the portal was finally closed. \n\nIt only remains closed through the Emperor’s power.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Firepike</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.7</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>	
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>18</Crafting>
+			</skillRequirements>
+			<displayPriority>445</displayPriority>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<MarketValue>400</MarketValue>
+			<Mass>4</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.65</AccuracyShort>
+			<AccuracyMedium>0.30</AccuracyMedium>
+			<AccuracyLong>0.10</AccuracyLong>
+			<RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<HP_Adamantium>60</HP_Adamantium>
+			<HP_Auramite>20</HP_Auramite>
+			<Chemfuel>20</Chemfuel>
+			<ComponentSpacer>4</ComponentSpacer>
+			<!-- <ComponentIndustrial>45</ComponentIndustrial> -->
+			<!-- <GW_ComponentRelic>2</GW_ComponentRelic> -->
+			<!-- <Plasteel>450</Plasteel> -->
+			<!-- <Steel>550</Steel> -->
+			<!-- <Uranium>300</Uranium> -->
+			<!-- <HP_Ceramite>300</HP_Ceramite> -->
+		</costList>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_Bullet_Flamer</defaultProjectile>
+				<ai_AvoidFriendlyFireRadius>3</ai_AvoidFriendlyFireRadius>
+				<!-- <forcedMissRadius>1.5</forcedMissRadius> -->
+				<warmupTime>1</warmupTime>
+				<range>15</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>Talon_Pulse_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Light</soundCastTail>
+				<muzzleFlashScale>14</muzzleFlashScale>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+		<equippedAngleOffset>45</equippedAngleOffset>
+	</ThingDef>
+	
+	<!-- Kinetic_Destructor -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableGun">
+		<defName>GW_TotE_Kinetic_Destructor</defName>
+		<label>Kinetic destroyer</label>
+		<description>An archeotech pistol used only by the Venatari jump-infantry of the Adeptus Custodes. Hailing from the Dark Age of Technology, the sheer power of each Kinetic Destroyer is akin to that of a plasma weapon, without the risks of overheating and other drawbacks.\n\nAlso known as Emperor's hunting eagles, the Venatari swoop from the sky and rain death upon their hapless foes.</description>
+		<graphicData>
+			<texPath>Things/Weapons/KineticDestructor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.8</drawSize>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>18</Crafting>
+			</skillRequirements>
+			<displayPriority>445</displayPriority>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>50000</WorkToMake>
+			<MarketValue>2200</MarketValue>
+			<Mass>3</Mass>
+			<AccuracyTouch>0.80</AccuracyTouch>
+			<AccuracyShort>0.70</AccuracyShort>
+			<AccuracyMedium>0.45</AccuracyMedium>
+			<AccuracyLong>0.35</AccuracyLong>
+			<RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<!-- <ComponentSpacer>13</ComponentSpacer> -->
+			<!-- <ComponentIndustrial>30</ComponentIndustrial> -->
+			<HP_Adamantium>35</HP_Adamantium>
+			<HP_Auramite>10</HP_Auramite>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<!-- <Plasteel>400</Plasteel> -->
+			<!-- <Steel>500</Steel> -->
+			<!-- <Uranium>150</Uranium> -->
+			<!-- <HP_Ceramite>200</HP_Ceramite> -->
+		</costList>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TotE_Bolt_Kinetic_Destructor</defaultProjectile>
+				<warmupTime>2</warmupTime>
+				<range>31</range>
+				<!-- <forcedMissRadius>1.9</forcedMissRadius> -->
+				<burstShotCount>1</burstShotCount>
+				<soundCast>Talon_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>14</muzzleFlashScale>
+			</li>
+		</verbs>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>axe head</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+	</ThingDef>
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TotE_Bolt_Kinetic_Destructor</defName>
+		<label>shot</label>
+		<graphicData>
+			<texPath>Things/Projectiles/Projectile_Bulletz</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<!-- <drawSize>2.0</drawSize> -->
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>50</damageAmountBase>
+			<armorPenetrationBase>1</armorPenetrationBase>
+			<stoppingPower>1.5</stoppingPower>
+			<speed>70</speed>
+		</projectile>
+	</ThingDef>
+	
+	<!-- SoS bolter -->
+	<ThingDef ParentName="GW_TotE_BaseMakeableGun">
+		<defName>GW_TotE_SOSBolter</defName>
+		<label>Vratine Bolter</label>
+		<description>An ancient and ornate boltgun design, used by the Sisters of Silence during the Horus Heresy. They could be found in the hands of Questora cadres of the Chamber of Judgement and Eradicators cadres of the Chamber of Vigilance. \n\nThe Silent Sisterhood were no slouches during the Age of Darkness, regularly being fielded against the legions of Chaos and the Traitor forces who followed them. Since all daemons are beings of the Warp and the Traitor sorcerors called upon the Immaterium for their powers, the Sisters were a very strong counter against them.\n\n&lt;color=#bb8f04&gt;Damage scales with psy sensitivity of target.&lt;/color&gt;</description>
+		<graphicData>
+			<texPath>Things/Weapons/CustodesSOS_Bolter</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.0</drawSize>
+		</graphicData>
+		<uiIconScale>1.0</uiIconScale>	
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>18</Crafting>
+			</skillRequirements>
+			<displayPriority>445</displayPriority>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<statBases>
+			<WorkToMake>50000</WorkToMake>
+			<Mass>6</Mass>
+			<MarketValue>1200</MarketValue>
+			<AccuracyTouch>0.55</AccuracyTouch>
+			<AccuracyShort>0.64</AccuracyShort>
+			<AccuracyMedium>0.55</AccuracyMedium>
+			<AccuracyLong>0.45</AccuracyLong>
+			<RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+		</statBases>
+		<costList>
+			<!-- <ComponentSpacer>13</ComponentSpacer> -->
+			<!-- <ComponentIndustrial>30</ComponentIndustrial> -->
+			<!-- <Plasteel>400</Plasteel> -->
+			<!-- <Steel>500</Steel> -->
+			<!-- <Uranium>150</Uranium> -->
+			<!-- <HP_Ceramite>200</HP_Ceramite> -->
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<HP_Adamantium>45</HP_Adamantium>
+			<HP_Auramite>13</HP_Auramite>
+		</costList>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>GW_TotE_SOSBolter_Bullet</defaultProjectile>
+				<warmupTime>2.1</warmupTime>
+				<!-- <forcedMissRadius>0.1</forcedMissRadius> -->
+				<range>28</range>
+				<ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+				<burstShotCount>3</burstShotCount>
+				<soundCast>Talon_Bolt_Gun_Sound</soundCast>
+				<soundCastTail>GunTail_Medium</soundCastTail>
+				<muzzleFlashScale>11</muzzleFlashScale>
+			</li>
+		</verbs>
+		<weaponTags>
+			<li>GW_TotE_Ranged</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>stock</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<armorPenetration>0.13</armorPenetration>
+				<cooldownTime>2</cooldownTime>
+			</li>
+		</tools>
+	<modExtensions>
+		<li Class="GW_PsyDamage.ModExtension_PsyToDamage">
+			<minimumPsySensitivityToApply>1</minimumPsySensitivityToApply>
+			<damagePerThresholdMark>0.05</damagePerThresholdMark> <!-- + 5% bonus per level -->
+			<applyBonusEveryPercent>0.20</applyBonusEveryPercent> <!-- + apply bonus every 10% above minimumPsySensitivityToApply -->
+			<showBonusDamageText>true</showBonusDamageText> <!-- show floating text on target pawn -->
+			<dealLessDamageIfBelowThreshold>false</dealLessDamageIfBelowThreshold>
+			<useUserPsySensitivityForScaling>false</useUserPsySensitivityForScaling>
+		</li>	
+	</modExtensions>
+	</ThingDef>
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TotE_SOSBolter_Bullet</defName>
+		<label>bolt</label>
+		<!-- <thingClass>Projectile_Explosive</thingClass> -->
+		<graphicData>
+			<texPath>Things/Projectiles/Bolter_Projectile</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<explosionRadius>0.1</explosionRadius>
+			<armorPenetrationBase>0.3</armorPenetrationBase>
+			<stoppingPower>1.2</stoppingPower>
+			<speed>70</speed>
+		</projectile>
+	</ThingDef>
+
+</Defs>

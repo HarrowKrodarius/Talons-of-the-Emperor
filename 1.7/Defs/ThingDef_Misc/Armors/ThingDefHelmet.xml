@@ -1,0 +1,911 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef Abstract="true" Name="GW_TotEHelmetBase" ParentName="ArmorHelmetMakeableBase">
+		<techLevel>Spacer</techLevel>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>20</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="False">
+				<li>GW_SM_TalonOfTheEmperor_ArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<uiIconScale>1.6</uiIconScale>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+			<PawnBeauty>50</PawnBeauty>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.6</VacuumResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">0.25</HypoxiaResistance>
+            <DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+            <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">2</VacuumSpeedMultiplier>
+		</equippedStatOffsets>
+		<statBases>
+			<Flammability>0.0</Flammability>
+		</statBases>
+		<apparel>
+			<tags>
+				<li>Spacer</li>
+				<li>EVA</li>
+				<li>PrestigeCombatGear</li>
+			</tags>
+			<drawData>
+				<scale>1.1</scale>
+				<childScale>1.1</childScale>
+			</drawData>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<bodyPartGroups>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<layers>
+				<li>EyeCover</li>
+				<li MayRequire="ceteam.combatextended">StrappedHead</li>
+				<li MayRequire="ceteam.combatextended">OnHead</li>
+				<li>Overhead</li> <!--Needs to be last for the tool to properly label this a helmet-->
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li MayRequire="kentington.saveourship2">
+              <compClass>SaveOurShip2.CompEVA</compClass>
+            </li>
+		</comps>	
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+				<isUnifiedApparel>true</isUnifiedApparel>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!--Custodes Helmets-->
+
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_CustodesGuardHelmet</defName>
+		<label>Custodes Shield Host helmet</label>
+		<description>A helmet worn by the battleline Custodian Guard, also known as the Hykanatoi. The red plume on top of the helmet inspires joy in their allies and fear in their enemies, for now they must face the might of the Adeptus Custodes. \n\nSome might be surprised to find women among the Ten Thousand - not that they would be able to tell from the faceless, statuesque golden giants. While the Space Marine creation process is indeed male-exclusive, the more tailored process for Custodians allows for the worthiest of women to join their ranks… though they too will face all of the same challenges.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Custodes/Helmets/CGuard_helmet_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/Custodes/Helmets/CGuard_helmet_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesGuard</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/Custodes/Helmets/CGuard_helmet</wornGraphicPath>
+			<drawData>
+				<scale>1.1</scale>
+				<dataSouth>
+					<offset>(0, 0, 0.05)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.05)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, 0.05)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, 0.05)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>5</ComponentSpacer>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<Plasteel>110</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>			
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>40000</WorkToMake>
+			<MaxHitPoints>650</MaxHitPoints>
+			<MarketValue>1000</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.30</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.70</ArmorRating_Heat>
+			<Insulation_Cold>8</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_CustodesWardenHelmet</defName>
+		<label>Custodes Warden helmet</label>
+		<description>The helmet of a Custodian Warden. It is roughly similar to that of the Hykanatoi, and is wrought of just as much quality, if not more. \n\nNever shall the Adeptus Custodes cease their protection of the Emperor. The thought of failure simply does not cross their mind.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Custodes/Helmets/Warden_helmet_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/Custodes/Helmets/Warden_helmet_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesWarden</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/Custodes/Helmets/Warden_helmet</wornGraphicPath>
+			<drawData>
+				<scale>1.1</scale>
+				<dataSouth>
+					<offset>(0, 0, 0.05)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.05)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, 0.05)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, 0.05)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<MentalBreakThreshold>-0.05</MentalBreakThreshold>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>5</ComponentSpacer>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<Plasteel>110</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>			
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>40000</WorkToMake>
+			<MaxHitPoints>650</MaxHitPoints>
+			<MarketValue>1000</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.30</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.70</ArmorRating_Heat>
+			<Insulation_Cold>8</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--Castellan Plate Helmets-->
+
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_CastellanPlateHelmet</defName>
+		<label>Castellan Plate helmet</label>
+		<description>An auramite Power Armor helmet supposed to be worn with the Castellan Plate. While it is typically not worn, as the Captain-General usually shows his face to inspire other Custodians, it can still provide excellent protection against all threats. \n\nAfter serving in the Allarus Terminators, a young Trajann Valoris was made a Companion - the three hundred elite Custodians assigned as the Emperor's personal guard. However, due to his desire to take the initiative against the Great Enemy, he lasted only twenty-two years before becoming a Shield-Captain - and, a few centuries later, rising to the rank of Captain-General.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/CastellanPlate/Helmets/CastellanPlate_helmet_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/CastellanPlate/Helmets/CastellanPlate_helmet_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_Castellan</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/CastellanPlate/Helmets/CastellanPlate_helmet</wornGraphicPath>
+			<drawData>
+				<dataEast>
+					<offset>(-0.025, 0, 0.45)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0.025, 0, 0.45)</offset>
+				</dataWest>
+				<dataSouth>
+					<offset>(0, 0, 0.45)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.45)</offset>
+				</dataNorth>
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<MentalBreakThreshold>-0.08</MentalBreakThreshold>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>6</ComponentSpacer>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<Plasteel>140</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>			
+			<HP_Auramite>20</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>750</MaxHitPoints>
+			<MarketValue>1500</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.40</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.72</ArmorRating_Heat>
+			<Insulation_Cold>8</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_Castellan</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+
+			<li Class="CompProperties_Biocodable">
+				<biocodeOnEquip>True</biocodeOnEquip>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--Sagittarum Helmets-->
+
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_SagittarumHelmet</defName>
+		<label>Sagittarum helmet</label>
+		<description>An uncommon helmet worn by Sagittarum Custodians of the Adeptus Custodes. The Sagittarum Guard are a rarer type of Custodian, focusing on delivering heavy firepower from longer ranges, like the various fire support squads of the Adeptus Astartes. \n\nDuring the Great Crusade and Horus Heresy, they stood guard on the outermost perimeter of the Imperial Palace, on guard for any invader. However, they became a rare Sight in the 41st Millennium.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Sagittarum/Helmets/Sagittarum_helmet_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/Sagittarum/Helmets/Sagittarum_helmet_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_Sagittarum</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/Sagittarum/Helmets/Sagittarum_helmet</wornGraphicPath>
+		</apparel>
+		<equippedStatOffsets>
+			<MentalBreakThreshold>-0.08</MentalBreakThreshold>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<ToxicEnvironmentResistance>0.90</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+			<RangedWeapon_Cooldown>-.1</RangedWeapon_Cooldown>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>6</ComponentSpacer>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<Plasteel>140</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>			
+			<HP_Auramite>20</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>50000</WorkToMake>
+			<MaxHitPoints>750</MaxHitPoints>
+			<MarketValue>1500</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.72</ArmorRating_Heat>
+			<Insulation_Cold>8</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--Venatari Helmets-->
+
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_VenatariHelmet</defName>
+		<label>Venatari mask</label>
+		<description>A lightweight but still very protective battle mask, worn by the Venatari jump-infantry of the Adeptus Custodes.\n\nEach Venatari is a highly-skilled veteran of the Blood Games, a special wargame practiced by the Adeptus Custodes. Certain Custodians are tasked with mock-assassinating the Emperor, allowing them to find and exploit security weaknesses which can then be patched. Some Blood Games have been known to last years - one Custodian, Calladayce Taurovalia Kesh, ended her Blood Game after over two years when she was caught trying to teleport a cyclonic warhead into the Emperor's throne room.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Venatari/Helmets/Venatari_helmet_south</texPath>
+			<drawSize>0.80</drawSize>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/Venatari/Helmets/Venatari_helmet_south</uiIconPath>
+		<apparel>
+			<renderSkipFlags>
+				<li>None</li>
+			</renderSkipFlags>
+			<tags>
+				<li>GW_Venatari</li>
+			</tags>
+			<bodyPartGroups Inherit="false">
+				<li>Mouth</li>
+				<li>Neck</li>
+			</bodyPartGroups>
+			<drawData>
+				<defaultData>
+					<offset>(0,0,-0.05)</offset>
+				</defaultData>
+				<dataEast>
+					<offset>(0.05,0,-0.05)</offset>
+				</dataEast>
+				<scale>0.7</scale>
+			</drawData>
+			<wornGraphicPath>Things/CustodesArmors/Venatari/Helmets/Venatari_helmet</wornGraphicPath>
+		</apparel>
+		<equippedStatOffsets>
+			<AimingDelayFactor>-0.3</AimingDelayFactor>
+			<SocialImpact>1.00</SocialImpact>
+			<MoveSpeed>.2</MoveSpeed>
+			<ToxicEnvironmentResistance>0.90</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">0.75</HypoxiaResistance>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>10</ComponentSpacer>
+			<ComponentIndustrial>25</ComponentIndustrial>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<Plasteel>400</Plasteel>
+			<Steel>600</Steel>
+			<Uranium>100</Uranium>
+			<HP_Ceramite>150</HP_Ceramite>
+			<HP_Adamantium>80</HP_Adamantium>
+			<HP_Auramite>30</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>50000</WorkToMake>
+			<MaxHitPoints>2500</MaxHitPoints>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>3.00</ArmorRating_Sharp>
+			<ArmorRating_Blunt>2.50</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.70</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_Allarus</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--Allarus Helmets-->
+
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_AllarusHelmet</defName>
+		<label>Allarus Terminator helmet</label>
+		<description>A strong helmet, built for the Allarus Terminators. It is highly protective due to its auramite build, well-suited for deep striking towards the enemy's leaders. \n\nThe Custodians, unlike their Space Marine cousins, rarely remove their helmets, as they wish to remain a faceless and solid wall of auramite. Custodians of the Imperial Palace are sometimes mistaken for ornate golden statues or a mere ceremonial guard, but any threat that should foolishly present themselves will usually not live long enough to regret it.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Allarus/Helmets/Allarus_helmet_south</texPath>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/Allarus/Helmets/Allarus_helmet_south</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_Allarus</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/Allarus/Helmets/Allarus_helmet</wornGraphicPath>
+			<drawData>
+				<dataSouth>
+					<offset>(0, 0, 0.1)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.1)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, 0.1)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, 0.1)</offset>
+				</dataWest>
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.15</MoveSpeed>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>11</ComponentIndustrial>
+			<ComponentSpacer>5</ComponentSpacer>
+			<Plasteel>125</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>			
+			<HP_Auramite>15</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>700</MaxHitPoints>
+			<MarketValue>1200</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.45</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.60</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.75</ArmorRating_Heat>
+			<Insulation_Cold>8</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_Allarus</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>			
+	
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_BladeChampHelmet</defName>
+		<label>Blade Champion helmet</label>
+		<description>An auramite-plated helmet worn by a Custodian Blade Champion. Against the most threatening foes the enemy can muster, great protection is required. \n\nThe Blade Champion is second-in-command of a Shield Company, second to the Shield-Captain. While their Captain maintains control of the main force, Blade Champions can be found leading smaller detachments into battle, plunging deep into the enemy's ranks.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/BladeChampion/Helmet/CustodesBChampionHelmet</texPath>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+		<apparel>
+			<tags>
+				<li>GW_BladeChampion</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/BladeChampion/Helmet/CustodesBChampionHelmet</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<drawData>
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<ComponentSpacer>5</ComponentSpacer>
+			<Plasteel>110</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>			
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>650</MaxHitPoints>
+			<MarketValue>1000</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.30</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.67</ArmorRating_Heat>
+			<Insulation_Cold>8</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_EyeOfTheEmperorHelmet</defName>
+		<label>Eye of the Emperor helmet</label>
+		<description>A light Power Armor helmet, combined with a hood - suitable for an Eye of the Emperor. \n\nThough they are no longer suited to the regular ranks of the Adeptus Custodes, an Eye of the Emperor retains their biological and genetic enhancements. Many Eyes could still slay a Chaos Space Marine man-to-man, and are more than a match for the majority of the everyday threats an Imperial underhive citizen sees.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/EyeoftheEmperor/Helmet/CustodesEOTEHelmet</texPath>
+		</graphicData>
+		<apparel>
+			<tags>
+				<li>GW_EyeOfTheEmperor</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/EyeoftheEmperor/Helmet/CustodesEOTEHelmet</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<drawData>
+				<dataSouth>
+					<offset>(0, 0, 0.13)</offset>
+					<layer>77</layer>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.13)</offset>
+					<layer>70</layer>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, 0.13)</offset>
+					<layer>70</layer>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, 0.13)</offset>
+					<layer>70</layer>
+				</dataWest>
+				<!-- <scale>0.9</scale> -->
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<SocialImpact>0.05</SocialImpact>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+			<MoveSpeed>.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<ComponentSpacer>5</ComponentSpacer>
+			<Plasteel>110</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>			
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>650</MaxHitPoints>
+			<MarketValue>1000</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.30</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.67</ArmorRating_Heat>
+			<Insulation_Cold>8</Insulation_Cold>
+			<Insulation_Heat>4</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<!-- Sister of Silence -->
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_SoSHelmetA</defName>
+		<label>Sister of Silence helmet (a)</label>
+		<description>The mask of a Silent Sister. Traditionally, the mouth of a Sister is always covered, representing their vow of silence. \n\nSisters of Silence primarily communicate in their own sign language, known as "Thoughtmark". Very few outside of the Sisters of Silence and the Adeptus Custodes can understand it - Sisters of a particularly sarcastic bent amuse themselves by signing to Space Marines and Imperial Guardsmen whom they know full well do not understand them.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/SisterofSilence/Helmet/CustodesSOSHelmetA</texPath>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/SisterofSilence/Helmet/CustodesSOSHelmetA</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_Sagittarum</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/SisterofSilence/Helmet/CustodesSOSHelmetA</wornGraphicPath>
+			<drawData>
+				<dataSouth>
+					<offset>(0, 0, 0.17)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.17)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, 0.17)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, 0.17)</offset>
+				</dataWest>
+				<scale>0.9</scale>
+			</drawData>
+		</apparel>
+		<equippedStatOffsets Inherit="False">
+			<SocialImpact>-1</SocialImpact>
+			<NegotiationAbility>-1</NegotiationAbility>
+			<ShootingAccuracyPawn>1</ShootingAccuracyPawn>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+			<PsychicSensitivity>-0.2</PsychicSensitivity>
+			<MoveSpeed>0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>10</ComponentIndustrial>
+			<ComponentSpacer>4</ComponentSpacer>
+			<Plasteel>100</Plasteel>
+			<HP_Ceramite>40</HP_Ceramite>			
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<MaxHitPoints>750</MaxHitPoints>
+			<MarketValue>1500</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.20</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.47</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.62</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<PsychicSensitivity>-0.2</PsychicSensitivity>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="GW_ApparelRestriction.DefModExtension_ApparelRestriction">
+				<isRestrictGender>True</isRestrictGender>
+				<gender>Female</gender>
+				<isRestrictStat>true</isRestrictStat>
+				<statDef>PsychicSensitivity</statDef>
+				<reqMode>Equal</reqMode>
+				<value>0</value>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+		<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_SoSHelmetB</defName>
+		<label>Sister of Silence helmet (b)</label>
+		<description>The helmet of a Silent Sister. Traditionally, the mouth of a Sister is always covered, representing their vow of silence. \n\nSisters of Silence primarily communicate in their own sign language, known as "Thoughtmark". Very few outside of the Sisters of Silence and the Adeptus Custodes can understand it - Sisters of a particularly sarcastic bent amuse themselves by signing to Space Marines and Imperial Guardsmen whom they know full well do not understand them.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/SisterofSilence/Helmet/CustodesSOSHelmetB</texPath>
+		</graphicData>
+		<uiIconPath>Things/CustodesArmors/SisterofSilence/Helmet/CustodesSOSHelmetB</uiIconPath>
+		<apparel>
+			<tags>
+				<li>GW_SisterOfSilence</li>
+			</tags>
+			<!-- <renderSkipFlags> -->
+				<!-- <li>None</li> -->
+			<!-- </renderSkipFlags> -->
+			<wornGraphicPath>Things/CustodesArmors/SisterofSilence/Helmet/CustodesSOSHelmetB</wornGraphicPath>
+			<drawData>
+				<dataSouth>
+					<offset>(0, 0, 0.17)</offset>
+				</dataSouth>
+				<dataNorth>
+					<offset>(0, 0, 0.17)</offset>
+				</dataNorth>
+				<dataEast>
+					<offset>(0, 0, 0.17)</offset>
+				</dataEast>
+				<dataWest>
+					<offset>(0, 0, 0.17)</offset>
+				</dataWest>
+				<scale>0.9</scale>
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<SocialImpact>-1</SocialImpact>
+			<NegotiationAbility>-1</NegotiationAbility>
+			<ShootingAccuracyPawn>1</ShootingAccuracyPawn>
+			<ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+			<PsychicSensitivity>-0.2</PsychicSensitivity>
+			<MoveSpeed>0.2</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>10</ComponentIndustrial>
+			<ComponentSpacer>4</ComponentSpacer>
+			<Plasteel>100</Plasteel>
+			<HP_Ceramite>40</HP_Ceramite>			
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>45000</WorkToMake>
+			<MaxHitPoints>750</MaxHitPoints>
+			<MarketValue>1500</MarketValue>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>1.05</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.47</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.62</ArmorRating_Heat>
+			<Insulation_Cold>6</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+			<PsychicSensitivity>-0.2</PsychicSensitivity>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>1</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+		<modExtensions>
+			<li Class="GW_ApparelRestriction.DefModExtension_ApparelRestriction">
+				<isRestrictGender>True</isRestrictGender>
+				<gender>Female</gender>
+				<isRestrictStat>true</isRestrictStat>
+				<statDef>PsychicSensitivity</statDef>
+				<reqMode>Equal</reqMode>
+				<value>0</value>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<ThingDef ParentName="GW_TotEHelmetBase">
+		<defName>GW_TotE_ShieldCaptianHelmet</defName>
+		<label>Shield Captain helmet</label>
+		<description>The helmet of a Shield-Captain of the Adeptus Custodes, with extra markings to symbolise their rank. \n\nShield-Captains are the leaders of Shield Companies, the standard tactical formation of the Adeptus Custodes - multiple Shield Companies form a Shield Host. However, their organisation is conducted with surprising looseness, with Shield Companies being formed and disbanded as needed, and Shield-Captains have even been known to command each other as the situation requires. \n\nCustodians do not require orders to fall in line, nor rank to command - every Custodian knows their place and respects each others' authority.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/ShieldCaptain/Helmet/CustodesSCaptainHelmet</texPath>
+		</graphicData>
+		<apparel>
+			<tags>
+				<li>GW_ShieldCaptain</li>
+			</tags>
+			<wornGraphicPath>Things/CustodesArmors/ShieldCaptain/Helmet/CustodesSCaptainHelmet</wornGraphicPath>
+			<useWornGraphicMask>True</useWornGraphicMask>
+			<drawData>
+				<dataSouth>
+					<!-- <offset>(0, 0, 0.17)</offset> -->
+					<layer>74</layer>
+				</dataSouth>
+				<dataNorth>
+					<!-- <offset>(0, 0, 0.17)</offset> -->
+					<layer>70</layer>
+				</dataNorth>
+				<dataEast>
+					<!-- <offset>(0, 0, 0.17)</offset> -->
+					<layer>70</layer>
+				</dataEast>
+				<dataWest>
+					<!-- <offset>(0, 0, 0.17)</offset> -->
+					<layer>70</layer>
+				</dataWest>
+				<!-- <scale>0.9</scale> -->
+			</drawData>
+		</apparel>
+		<equippedStatOffsets>
+			<AimingDelayFactor>-0.3</AimingDelayFactor>
+			<SocialImpact>1.00</SocialImpact>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+		</equippedStatOffsets>
+		<costList>
+			<ComponentSpacer>10</ComponentSpacer>
+			<ComponentIndustrial>25</ComponentIndustrial>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<Plasteel>400</Plasteel>
+			<Steel>600</Steel>
+			<Uranium>100</Uranium>
+			<HP_Ceramite>200</HP_Ceramite>
+			<HP_Adamantium>120</HP_Adamantium>
+			<HP_Auramite>50</HP_Auramite>
+		</costList>
+		<statBases>
+			<WorkToMake>50000</WorkToMake>
+			<MaxHitPoints>2500</MaxHitPoints>
+			<Mass>2</Mass>
+			<ArmorRating_Sharp>3.00</ArmorRating_Sharp>
+			<ArmorRating_Blunt>2.50</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.70</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+		</recipeMaker>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+				<!-- <maskCount>2</maskCount> -->
+				<palettePresets>GW_CS_HelmetChapterPalettesCustodes</palettePresets>
+				<defaultPalette>
+					<colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+				</defaultPalette>
+			</li>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	</ThingDef>
+	
+</Defs>

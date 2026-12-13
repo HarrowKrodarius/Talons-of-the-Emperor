@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef Abstract="true" Name="GW_TotE_ArmorBase" ParentName="ArmorMachineableBase">
+        <techLevel>Spacer</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>20</Crafting>
+			</skillRequirements>
+			<recipeUsers Inherit="false">
+				<li>GW_SM_TalonOfTheEmperor_ArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+		<uiIconScale>1</uiIconScale>
+		<apparel>
+			<drawData>
+				<dataNorth>
+					<layer>74</layer>
+				</dataNorth>
+				<dataWest>
+					<layer>70</layer>
+				</dataWest>
+				<dataEast>
+					<layer>70</layer>
+				</dataEast>
+				<scale>1.1</scale>
+                <childScale>1.1</childScale>
+            </drawData>
+			<tags>
+				<li>Spacer</li>
+				<li>EVA</li>
+				<li>PrestigeCombatGear</li>
+			</tags>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<countsAsClothingForNudity>true</countsAsClothingForNudity>
+			<renderSkipFlags>
+				<!-- <li>Head</li> -->
+			</renderSkipFlags>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+				<li>Legs</li>
+				<li MayRequire="ceteam.combatextended">Hands</li>
+				<li MayRequire="ceteam.combatextended">Feet</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+				<li>Backpack</li>
+                <!-- <li>Belt</li>				 -->
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<equippedStatOffsets>
+			<DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+			<HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+			<VEF_MassCarryCapacity>50</VEF_MassCarryCapacity>
+			<PawnBeauty>50</PawnBeauty>
+			<VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.2</VacuumResistance>
+		</equippedStatOffsets>
+		<comps>
+			<li MayRequire="kentington.saveourship2">
+				<compClass>SaveOurShip2.CompEVA</compClass>
+			</li>
+		</comps>
+	    <modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+                <isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+            </li>
+            <li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
+                <stats>		  				  
+                    <li>
+                        <ArmorRating_Sharp>0.8</ArmorRating_Sharp>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                    <li>
+                        <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                </stats>
+            </li>
+	    </modExtensions>
+    </ThingDef>
+	
+	<ThingDef ParentName="GW_TotE_ArmorBase">
+		<defName>GW_TotE_CustodesGuardArmor</defName>
+		<label>Custodian Shield Host armor</label>
+        <description>A suit of Power Armor built for the Adeptus Custodes, the right hand of the Talons of the Emperor. Built from the golden material known as Auramite, its strength greatly exceeds that of a Space Marine's equivalent armor.\n\nThe Adeptus Custodes are, among other names, also known as the Ten Thousand. For most of their history, stretching back to the Unification Wars on Terra, there have indeed been ten thousand of them. However, during the War Within the Webway, the fighting was so brutal that their number was reduced down to a mere thousand, though they eventually recovered.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Custodes/CGuard_torso_Male_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+			<WorkToMake>50000</WorkToMake>
+			<MaxHitPoints>700</MaxHitPoints>
+			<Mass>11.0</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.75</ArmorRating_Heat>
+			<Insulation_Cold>40</Insulation_Cold>
+			<Insulation_Heat>14</Insulation_Heat>
+			<EquipDelay>15</EquipDelay>
+			<MarketValue>4200</MarketValue>
+		</statBases>
+		<costList>
+			<ComponentSpacer>6</ComponentSpacer>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<Plasteel>250</Plasteel>
+			<HP_Ceramite>180</HP_Ceramite>
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<equippedStatOffsets>
+			<VEF_MassCarryCapacity>50</VEF_MassCarryCapacity>
+			<PawnBeauty>50</PawnBeauty>
+			<InjuryHealingFactor>0.15</InjuryHealingFactor>
+			<PainShockThreshold>0.05</PainShockThreshold>
+			<SocialImpact>0.05</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/Custodes/CGuard_torso</wornGraphicPath>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesGuard</li>
+			</tags>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+                <!-- <maskCount>1</maskCount> -->
+                <palettePresets>GW_CS_BodyChapterPalettesCustodes</palettePresets>
+                <defaultPalette>
+                    <colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+                </defaultPalette>
+           	 </li>
+        </comps>
+    </ThingDef>	
+	
+	<ThingDef ParentName="GW_TotE_ArmorBase">
+		<defName>GW_TotE_CustodesWardenArmor</defName>
+		<label>Custodian Warden armor</label>
+        <description>The Power Armor of a Custodian Warden, an elite warrior even among the Ten Thousand. Like the intended wearer, the Warden's armor is a cut above that of a regular Custodian's armor, and the red robe symbolizes their status. \n\nA Custodian must have at least five centuries of continuous service to become a Warden. Every oath sworn by a new Warden is personally written after a year of meditation, upon which they receive their characteristic red robe.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Custodes/Warden_torso</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+			<WorkToMake>5000</WorkToMake>
+			<MaxHitPoints>700</MaxHitPoints>
+			<Mass>11.0</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.85</ArmorRating_Heat>
+			<Insulation_Cold>40</Insulation_Cold>
+			<Insulation_Heat>14</Insulation_Heat>
+			<EquipDelay>15</EquipDelay>
+			<MarketValue>4200</MarketValue>
+		</statBases>
+		<costList>
+			<ComponentSpacer>6</ComponentSpacer>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<Plasteel>250</Plasteel>
+			<HP_Ceramite>180</HP_Ceramite>
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<equippedStatOffsets>
+			<VEF_MassCarryCapacity>50</VEF_MassCarryCapacity>
+			<PawnBeauty>50</PawnBeauty>
+			<MentalBreakThreshold>-0.05</MentalBreakThreshold>
+			<InjuryHealingFactor>0.15</InjuryHealingFactor>
+			<SocialImpact>0.05</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/Custodes/Warden_torso</wornGraphicPath>
+			<tags>
+				<li>GW_Custodes</li>
+				<li>GW_CustodesWarden</li>
+			</tags>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+                <!-- <maskCount>1</maskCount> -->
+                <palettePresets>GW_CS_BodyChapterPalettesCustodes</palettePresets>
+                <defaultPalette>
+                    <colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+                </defaultPalette>
+           	 </li>
+        </comps>
+    </ThingDef>	
+		
+	<ThingDef ParentName="GW_TotE_ArmorBase">
+		<defName>GW_TotE_AllarusArmor</defName>
+		<label>Allarus Terminator armor</label>
+        <description>A suit of Terminator Power Armor, crafted from auramite for the Allarus Custodians of the Adeptus Custodes. Stronger even than their ceramite cousins, the protection provided by this armor exceeds that of some armored vehicles. \n\nAllarus Terminators are tasked with exterminating high-value targets in the field. Such is their relentlessness that the Allarus Terminator armor used to contain short-range teleporters for pursuing their foes - unfortunately, that technology is now now heavily damaged due to the Warp disaster, as is that of their wrist-mounted Balistus Grenade Launchers.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/Allarus/Allarus_torso_Male_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_Allarus</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>750</MaxHitPoints>
+			<Mass>13.0</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.60</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.90</ArmorRating_Heat>
+			<Insulation_Cold>40</Insulation_Cold>
+			<Insulation_Heat>14</Insulation_Heat>
+			<InjuryHealingFactor>1.25</InjuryHealingFactor>
+			<EquipDelay>25</EquipDelay>
+			<MarketValue>7000</MarketValue>
+		</statBases>
+		<costList>
+			<ComponentSpacer>7</ComponentSpacer>
+			<GW_ComponentRelic>2</GW_ComponentRelic>
+			<Plasteel>250</Plasteel>
+			<HP_Ceramite>180</HP_Ceramite>
+			<HP_Adamantium>30</HP_Adamantium>
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<equippedStatOffsets>
+			<VEF_MassCarryCapacity>50</VEF_MassCarryCapacity>
+			<PainShockThreshold>0.07</PainShockThreshold>
+			<MoveSpeed>-0.50</MoveSpeed>
+			<SocialImpact>0.1</SocialImpact>
+			<PawnBeauty>50</PawnBeauty>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/Allarus/Allarus_torso</wornGraphicPath>
+			<tags>
+				<li>GW_Allarus</li>
+			</tags>
+			<drawData>
+				<scale>1.1</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+                <!-- <maskCount>1</maskCount> -->
+                <palettePresets>GW_CS_BodyChapterPalettesCustodes</palettePresets>
+                <defaultPalette>
+                    <colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+                </defaultPalette>
+           	 </li>
+        </comps>
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+                <isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+            </li>
+		</modExtensions>
+    </ThingDef>	
+
+	<ThingDef ParentName="GW_TotE_ArmorBase">
+		<defName>GW_TotE_CastellanArmor</defName>
+		<label>Castellan Plate</label>
+        <description>A replica of the Castellan Plate, an ancient and legendary suit of Custodian Power Armor. The auramite armor plating can shrug off almost any threat (especially with the Refraction Field reinforcement provided by the Auramite Halo device), and the lion-hide cloak is strengthened with adamantium thread - it flows like cloth, but cannot be pierced or cut by any normal weapon. \n\nThe true Castellan Plate is worn by Trajann Valoris, the Captain-General of the Adeptus Custodes. Unusually for a Custodian, he believed in offensive defense - sallying forth to destroy threats to the Imperium before they could threaten the Throneworld. \n\nHe rose to power during the Years of Madness, a crisis on Terra that saw two successive Captain-Generals dead or gone, a massive spike in dangerous cultist activity, and a widespread maddening of servitors in the Dark Cells that forced wholesale euthanization.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/CastellanPlate/CastellanPlate_torso_Male_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_Castellan</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+			<WorkToMake>80000</WorkToMake>
+			<MaxHitPoints>800</MaxHitPoints>
+			<MarketValue>4800</MarketValue>
+			<Mass>11.0</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.55</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.80</ArmorRating_Blunt>
+			<ArmorRating_Heat>1.00</ArmorRating_Heat>
+			<Insulation_Cold>38</Insulation_Cold>
+			<Insulation_Heat>15</Insulation_Heat>
+			<EquipDelay>25</EquipDelay>
+		</statBases>
+		<costList>
+			<ComponentSpacer>8</ComponentSpacer>
+			<GW_ComponentRelic>3</GW_ComponentRelic>
+			<Plasteel>250</Plasteel>
+			<HP_Ceramite>180</HP_Ceramite>
+			<HP_Adamantium>40</HP_Adamantium>
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<equippedStatOffsets>
+			<InjuryHealingFactor>1.25</InjuryHealingFactor>
+			<MentalBreakThreshold>-0.08</MentalBreakThreshold>
+			<PainShockThreshold>0.1</PainShockThreshold>
+			<SocialImpact>0.15</SocialImpact>
+			<PawnBeauty>50</PawnBeauty>	
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/CastellanPlate/CastellanPlate_torso</wornGraphicPath>
+			<tags>
+				<li>GW_Castellan</li>
+			</tags>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+                <!-- <maskCount>1</maskCount> -->
+                <palettePresets>GW_CS_BodyChapterPalettesCustodes</palettePresets>
+                <defaultPalette>
+                    <colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+                </defaultPalette>
+			</li>
+			<li Class="CompProperties_Biocodable">
+				<biocodeOnEquip>True</biocodeOnEquip>
+			</li>
+        </comps>
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+                <isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+            </li>
+		</modExtensions>
+    </ThingDef>	
+	
+	<ThingDef ParentName="GW_TotE_ArmorBase">
+		<defName>GW_TotE_SisterOfSilence</defName>
+		<label>Sister of Silence armor</label>
+        <description>A suit of Power Armor built for the Sisters of Silence, the left hand of the Talons of the Emperor. While it is of smaller stature than the Custodian equivalent, it is just as finely-crafted, and similarly protective. \n\nThe Sister of Silence are an ancient order of Blanks - a form of mutant that is utterly abhorrent to the Warp and to psykery. As such, the Sisterhood makes for excellent hunters of daemons and witches, as well as managing the psyker harvest of the Black Ships.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/SisterofSilence/CustodesSOS_Male_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>800</MaxHitPoints>
+			<MarketValue>4800</MarketValue>
+			<Mass>11.0</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.30</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.50</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.62</ArmorRating_Heat>
+			<Insulation_Cold>34</Insulation_Cold>
+			<Insulation_Heat>12</Insulation_Heat>
+			<EquipDelay>15</EquipDelay>
+			<PsychicSensitivity>-1.00</PsychicSensitivity>
+			<PsychicSensitivity>-.80</PsychicSensitivity>
+		</statBases>
+		<costList>
+			<ComponentSpacer>2</ComponentSpacer>
+			<GW_ComponentRelic>1</GW_ComponentRelic>
+			<Plasteel>175</Plasteel>
+			<HP_Ceramite>140</HP_Ceramite>
+			<HP_Adamantium>35</HP_Adamantium>
+			<HP_Auramite>7</HP_Auramite>
+		</costList>
+		<equippedStatOffsets Inherit="false">			
+			<VEF_MassCarryCapacity>50</VEF_MassCarryCapacity>
+			<PawnBeauty>50</PawnBeauty>
+			<MoveSpeed>0.50</MoveSpeed>
+			<PsychicSensitivity>-.80</PsychicSensitivity>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/SisterofSilence/CustodesSOS</wornGraphicPath>
+			<gender>Female</gender>
+			<tags>
+				<li>GW_SisterOfSilence</li>
+			</tags>
+			<drawData>
+				<dataNorth>
+					<layer>74</layer>
+				</dataNorth>
+				<dataWest>
+					<layer>30</layer>
+				</dataWest>
+				<dataEast>
+					<layer>30</layer>
+				</dataEast>
+				<!-- <dataSouth> -->
+					<!-- <layer>30</layer> -->
+				<!-- </dataSouth> -->
+				<scale>1.1</scale>
+                <childScale>1.1</childScale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+                <!-- <maskCount>1</maskCount> -->
+                <palettePresets>GW_CS_BodyChapterPalettesCustodes</palettePresets>
+                <defaultPalette>
+                    <colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+                </defaultPalette>
+           	 </li>
+        </comps>
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+                <isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+            </li>
+			<li Class="GW_ApparelRestriction.DefModExtension_ApparelRestriction">
+				<isRestrictGender>True</isRestrictGender>
+				<gender>Female</gender>
+				<isRestrictStat>true</isRestrictStat>
+				<statDef>PsychicSensitivity</statDef>
+				<reqMode>Equal</reqMode>
+				<value>0</value>
+			</li>
+		</modExtensions>
+    </ThingDef>	
+	
+	<ThingDef ParentName="GW_TotE_ArmorBase">
+		<defName>GW_TotE_BladeOfChamp</defName>
+		<label>Blade Champion armor</label>
+        <description>Special Power Armor crafted for Blade Champions of the Adeptus Custodes. \n\nThe task of a Blade Champion is to seek and slay the enemy's commanders and heroes. For this task, they are bestowed with the mighty Vaultsword, and the expertise needed to wield them to great effect. Many names are inscribed upon the Tome Eternal, every one of them belonging to a Blade Champion.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/BladeChampion/CustodesBChampion_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+			<WorkToMake>50000</WorkToMake>
+			<MaxHitPoints>700</MaxHitPoints>
+			<MarketValue>4200</MarketValue>
+			<Mass>11.0</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.75</ArmorRating_Heat>
+			<Insulation_Cold>40</Insulation_Cold>
+			<Insulation_Heat>14</Insulation_Heat>
+			<EquipDelay>15</EquipDelay>
+		</statBases>
+		<costList>
+			<ComponentSpacer>6</ComponentSpacer>
+			<Plasteel>110</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<equippedStatOffsets>
+		<InjuryHealingFactor>1.25</InjuryHealingFactor>
+			<MentalBreakThreshold>-0.08</MentalBreakThreshold>
+			<PainShockThreshold>0.1</PainShockThreshold>
+			<SocialImpact>0.15</SocialImpact>
+			<PawnBeauty>50</PawnBeauty>	
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/BladeChampion/CustodesBChampion</wornGraphicPath>
+			<tags>
+				<li>GW_BladeOfChampion</li>
+			</tags>
+			<drawData>
+				<scale>1.1</scale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+                <!-- <maskCount>2</maskCount> -->
+                <palettePresets>GW_CS_BodyChapterPalettesCustodes</palettePresets>
+                <defaultPalette>
+                    <colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+                </defaultPalette>
+           	 </li>
+        </comps>
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+                <isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+            </li>
+		</modExtensions>
+    </ThingDef>	
+	
+	<ThingDef ParentName="GW_TotE_ArmorBase">
+		<defName>GW_TotE_EyeOfTheEmperor</defName>
+		<label>Eye of the Emperor armor</label>
+        <description>A light suit of Power Armor worn on rare occasion by an Eye of the Emperor. \n\nEyes of the Emperor are Custodians that have "retired", due to advanced age or grievous, permanent wounds. Their role is to watch the galaxy for threats that may endanger the Emperor, and to report any such threats to the Captain-General of the Adeptus Custodes.</description>
+		<graphicData>
+			<texPath>Things/CustodesArmors/EyeoftheEmperor/CustodesEOTE_south</texPath>
+		</graphicData>
+		<recipeMaker>
+            <researchPrerequisite>GW_TotE_CustodesGuard</researchPrerequisite>
+        </recipeMaker>
+       <statBases>
+			<WorkToMake>60000</WorkToMake>
+			<MaxHitPoints>700</MaxHitPoints>
+			<MarketValue>4200</MarketValue>
+			<Mass>11.0</Mass>
+			<Flammability>0.0</Flammability>
+			<ArmorRating_Sharp>1.50</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.75</ArmorRating_Heat>
+			<Insulation_Cold>40</Insulation_Cold>
+			<Insulation_Heat>14</Insulation_Heat>
+			<EquipDelay>15</EquipDelay>
+		</statBases>
+		<costList>
+			<ComponentSpacer>8</ComponentSpacer>
+			<ComponentIndustrial>12</ComponentIndustrial>
+			<Plasteel>110</Plasteel>
+			<HP_Ceramite>80</HP_Ceramite>
+			<HP_Auramite>10</HP_Auramite>
+		</costList>
+		<equippedStatOffsets>
+			<SocialImpact>0.1</SocialImpact>
+			<InjuryHealingFactor>0.15</InjuryHealingFactor>
+			<MoveSpeed>0.5</MoveSpeed>
+  			<RangedWeapon_Cooldown>.2</RangedWeapon_Cooldown>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/CustodesArmors/EyeoftheEmperor/CustodesEOTE</wornGraphicPath>
+			<tags>
+				<li>GW_EyeOfTheEmperor</li>
+			</tags>
+			<drawData>
+				<dataNorth>
+					<layer>74</layer>
+				</dataNorth>
+				<dataWest>
+					<layer>70</layer>
+				</dataWest>
+				<dataEast>
+					<layer>70</layer>
+				</dataEast>
+				<!-- <dataSouth> -->
+					<!-- <layer>70</layer> -->
+				<!-- </dataSouth> -->
+				<scale>1.1</scale>
+                <childScale>1.1</childScale>
+            </drawData>
+		</apparel>
+		<comps>
+			<li Class="GW4KArmor.CompProperties_TriColorMask">
+                <!-- <maskCount>2</maskCount> -->
+                <palettePresets>GW_CS_BodyChapterPalettesCustodes</palettePresets>
+                <defaultPalette>
+                    <colorA>(250, 176, 67)</colorA>
+					<colorB>(250, 176, 67)</colorB>
+					<colorC>(180, 65, 74)</colorC>
+                </defaultPalette>
+           	 </li>
+        </comps>
+		<modExtensions>
+			<li Class="VEF.Apparels.ApparelExtension">
+                <isUnifiedApparel>true</isUnifiedApparel>
+				<hideHead>false</hideHead>
+            </li>
+		</modExtensions>
+    </ThingDef>	
+	
+</Defs>
