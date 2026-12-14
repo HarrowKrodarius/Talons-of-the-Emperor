@@ -1,7 +1,8 @@
 <ModMetaData>
-	<name>GrimWorld 40,000 - Talons of the Emperor</name>
-	<author>HarrowKrodarius, Clashgore, Tittymcswaggy, Alite, Abomination, sk4p3g04t, Sandwish</author>
+	<name>GrimWorld 40,000 - Talons of the Emperor [Unofficial Continuation]</name>
+	<author>Harrow Krodarius &amp; Original GrimWorld Team</author>
 	<packageId>grimworld.talonOfTheEmperor</packageId>
+    <url>https://github.com/HarrowKrodarius/Talons-of-the-Emperor</url>
 	<modIconPath IgnoreIfNoMatchingField="True">UI/Icons/TalonsOfTheEmperorModIcon</modIconPath>
 	<supportedVersions>
 	  <li>1.5</li>
@@ -63,5 +64,37 @@ The Talons of the Emperor, a combination of the Adeptus Custodes and the Sisters
 The Adeptus Custodes, the Emperor's golden guardians, are unmatched in martial skill and loyalty. Their intricate armor and advanced weaponry make them formidable on the battlefield.
 The Sisters of Silence, clad in black armor, are psychic nulls immune to the warp's influence. They wield efficient weaponry and operate in covert strike teams, targeting enemies with precision.
 Together, these forces protect the Imperium, ensuring the Emperor's vision endures in the 41st millennium's darkness.
+
+UNOFFICIAL CONTINUATION
+
+Independently maintained by Harrow Krodarius, based on the
+original GrimWorld development team's work.
+
+This continuation focuses on restoring existing functionality,
+maintaining compatibility and supporting future RimWorld
+versions where technically feasible.
+
+Current development:
+- RimWorld 1.7 migration planned.
+- Missing Custodian Shield Host armor masks restored.
+- Full module regression testing pending.
+
+Original package ID retained for dependency compatibility.
+Do not enable this continuation alongside another version
+of Talons of the Emperor using the same package ID.
+
+Original repository:
+https://github.com/GrimWorld-40-000/Talons-of-the-Emperor
+
+Continuation repository:
+https://github.com/HarrowKrodarius/Talons-of-the-Emperor
+
+This is an unofficial, non-commercial community continuation.
+It is not affiliated with the original GrimWorld development
+team, Ludeon Studios or Games Workshop.
+
+All original contributor credits and applicable licensing
+terms remain in effect.
+
 	</description>
 </ModMetaData>
