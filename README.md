@@ -1,5 +1,7 @@
 # GrimWorld 40,000 - Talons of the Emperor [Unofficial Continuation]
 
+For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.
+
 ![GrimWorld Talons of the Emperor](About/Preview.png)
 
 ![RimWorld](https://img.shields.io/badge/RimWorld-1.7_Target-orange)
@@ -170,15 +172,11 @@ version, module revision, modlist, reproduction steps and logs.
 
 ## AI-Assisted Development
 
-AI tools, including ChatGPT, are used for debugging, source
-analysis, implementation assistance, documentation and
-development planning.
+AI-assisted tools are used during development, including code analysis, troubleshooting, implementation assistance, documentation and testing.
 
-All changes remain subject to developer review and appropriate
-testing.
+All changes remain subject to maintainer review and appropriate validation. The maintainer remains responsible for development decisions and published releases.
 
-AI assistance does not alter ownership or attribution of
-original contributions.
+AI assistance does not alter the ownership or attribution of original contributions.
 
 ## Credits
 
