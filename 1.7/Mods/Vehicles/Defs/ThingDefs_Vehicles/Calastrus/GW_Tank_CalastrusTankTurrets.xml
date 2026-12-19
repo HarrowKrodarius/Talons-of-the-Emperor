@@ -20,7 +20,7 @@
 		<description>A twinlinked Lascannon, faster than singles, but suffers from worse overheating.</description>
 		
 		<turretType>Rotatable</turretType>
-		<shotSound>OverlordLascannon</shotSound>
+		<shotSound>GW_TotE_Vehicle_Lascannon</shotSound>
 		
 		<projectile>GW_Calastruslas</projectile>
 		<reloadTimer>8</reloadTimer>

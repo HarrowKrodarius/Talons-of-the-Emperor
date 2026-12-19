@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- GW-009: Talons' own turret sounds. They previously used OverlordLascannon and OverlordHBolter,
+       which are defined in Angels of Death (not a Talons dependency). Same settings; the clips come
+       from Core Imperialis (Common/Sounds/Weapons). -->
+
+  <SoundDef>
+    <defName>GW_TotE_Vehicle_HeavyBolter</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>99</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Weapons/OverlordHeavyBolter</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>GW_TotE_Vehicle_Lascannon</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>99</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Weapons/overlordLasCannon</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+</Defs>

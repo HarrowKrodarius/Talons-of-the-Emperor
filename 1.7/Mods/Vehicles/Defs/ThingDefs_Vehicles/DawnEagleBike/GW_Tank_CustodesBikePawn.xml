@@ -59,7 +59,7 @@
 			<li>
 				<start>IgnitionOn</start>
 				<stop>IgnitionOff</stop>
-				<value>valkloop</value>
+				<value>jetbikelooper</value>
 			</li>
 		</soundSustainersOnEvent>
 		
