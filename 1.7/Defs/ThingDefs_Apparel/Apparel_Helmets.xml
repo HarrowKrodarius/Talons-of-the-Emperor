@@ -69,6 +69,9 @@
 
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_CustodesGuardHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Custodes Shield Host helmet</label>
 		<description>A helmet worn by the battleline Custodian Guard, also known as the Hykanatoi. The red plume on top of the helmet inspires joy in their allies and fear in their enemies, for now they must face the might of the Adeptus Custodes. \n\nSome might be surprised to find women among the Ten Thousand - not that they would be able to tell from the faceless, statuesque golden giants. While the Space Marine creation process is indeed male-exclusive, the more tailored process for Custodians allows for the worthiest of women to join their ranks… though they too will face all of the same challenges.</description>
 		<graphicData>
@@ -143,6 +146,9 @@
 
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_CustodesWardenHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Custodes Warden helmet</label>
 		<description>The helmet of a Custodian Warden. It is roughly similar to that of the Hykanatoi, and is wrought of just as much quality, if not more. \n\nNever shall the Adeptus Custodes cease their protection of the Emperor. The thought of failure simply does not cross their mind.</description>
 		<graphicData>
@@ -219,6 +225,9 @@
 
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_CastellanPlateHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Castellan Plate helmet</label>
 		<description>An auramite Power Armor helmet supposed to be worn with the Castellan Plate. While it is typically not worn, as the Captain-General usually shows his face to inspire other Custodians, it can still provide excellent protection against all threats. \n\nAfter serving in the Allarus Terminators, a young Trajann Valoris was made a Companion - the three hundred elite Custodians assigned as the Emperor's personal guard. However, due to his desire to take the initiative against the Great Enemy, he lasted only twenty-two years before becoming a Shield-Captain - and, a few centuries later, rising to the rank of Captain-General.</description>
 		<graphicData>
@@ -298,6 +307,9 @@
 
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_SagittarumHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Sagittarum helmet</label>
 		<description>An uncommon helmet worn by Sagittarum Custodians of the Adeptus Custodes. The Sagittarum Guard are a rarer type of Custodian, focusing on delivering heavy firepower from longer ranges, like the various fire support squads of the Adeptus Astartes. \n\nDuring the Great Crusade and Horus Heresy, they stood guard on the outermost perimeter of the Imperial Palace, on guard for any invader. However, they became a rare Sight in the 41st Millennium.</description>
 		<graphicData>
@@ -360,6 +372,9 @@
 
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_VenatariHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Venatari mask</label>
 		<description>A lightweight but still very protective battle mask, worn by the Venatari jump-infantry of the Adeptus Custodes.\n\nEach Venatari is a highly-skilled veteran of the Blood Games, a special wargame practiced by the Adeptus Custodes. Certain Custodians are tasked with mock-assassinating the Emperor, allowing them to find and exploit security weaknesses which can then be patched. Some Blood Games have been known to last years - one Custodian, Calladayce Taurovalia Kesh, ended her Blood Game after over two years when she was caught trying to teleport a cyclonic warhead into the Emperor's throne room.</description>
 		<graphicData>
@@ -439,6 +454,9 @@
 
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_AllarusHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Allarus Terminator helmet</label>
 		<description>A strong helmet, built for the Allarus Terminators. It is highly protective due to its auramite build, well-suited for deep striking towards the enemy's leaders. \n\nThe Custodians, unlike their Space Marine cousins, rarely remove their helmets, as they wish to remain a faceless and solid wall of auramite. Custodians of the Imperial Palace are sometimes mistaken for ornate golden statues or a mere ceremonial guard, but any threat that should foolishly present themselves will usually not live long enough to regret it.</description>
 		<graphicData>
@@ -512,6 +530,9 @@
 	
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_BladeChampHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Blade Champion helmet</label>
 		<description>An auramite-plated helmet worn by a Custodian Blade Champion. Against the most threatening foes the enemy can muster, great protection is required. \n\nThe Blade Champion is second-in-command of a Shield Company, second to the Shield-Captain. While their Captain maintains control of the main force, Blade Champions can be found leading smaller detachments into battle, plunging deep into the enemy's ranks.</description>
 		<graphicData>
@@ -572,6 +593,9 @@
 	
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_EyeOfTheEmperorHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Eye of the Emperor helmet</label>
 		<description>A light Power Armor helmet, combined with a hood - suitable for an Eye of the Emperor. \n\nThough they are no longer suited to the regular ranks of the Adeptus Custodes, an Eye of the Emperor retains their biological and genetic enhancements. Many Eyes could still slay a Chaos Space Marine man-to-man, and are more than a match for the majority of the everyday threats an Imperial underhive citizen sees.</description>
 		<graphicData>
@@ -651,6 +675,9 @@
 	<!-- Sister of Silence -->
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_SoSHelmetA</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_SistersOfSilence</li>
+		</thingCategories>
 		<label>Sister of Silence helmet (a)</label>
 		<description>The mask of a Silent Sister. Traditionally, the mouth of a Sister is always covered, representing their vow of silence. \n\nSisters of Silence primarily communicate in their own sign language, known as "Thoughtmark". Very few outside of the Sisters of Silence and the Adeptus Custodes can understand it - Sisters of a particularly sarcastic bent amuse themselves by signing to Space Marines and Imperial Guardsmen whom they know full well do not understand them.</description>
 		<graphicData>
@@ -739,6 +766,9 @@
 	
 		<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_SoSHelmetB</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_SistersOfSilence</li>
+		</thingCategories>
 		<label>Sister of Silence helmet (b)</label>
 		<description>The helmet of a Silent Sister. Traditionally, the mouth of a Sister is always covered, representing their vow of silence. \n\nSisters of Silence primarily communicate in their own sign language, known as "Thoughtmark". Very few outside of the Sisters of Silence and the Adeptus Custodes can understand it - Sisters of a particularly sarcastic bent amuse themselves by signing to Space Marines and Imperial Guardsmen whom they know full well do not understand them.</description>
 		<graphicData>
@@ -830,6 +860,9 @@
 	
 	<ThingDef ParentName="GW_TotEHelmetBase">
 		<defName>GW_TotE_ShieldCaptianHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Headgear</li>
+		</thingCategories>
 		<label>Shield Captain helmet</label>
 		<description>The helmet of a Shield-Captain of the Adeptus Custodes, with extra markings to symbolise their rank. \n\nShield-Captains are the leaders of Shield Companies, the standard tactical formation of the Adeptus Custodes - multiple Shield Companies form a Shield Host. However, their organisation is conducted with surprising looseness, with Shield Companies being formed and disbanded as needed, and Shield-Captains have even been known to command each other as the situation requires. \n\nCustodians do not require orders to fall in line, nor rank to command - every Custodian knows their place and respects each others' authority.</description>
 		<graphicData>

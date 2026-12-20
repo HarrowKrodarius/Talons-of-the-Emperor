@@ -101,6 +101,9 @@
 	
 	<ThingDef ParentName="GW_TotE_ArmorBase">
 		<defName>GW_TotE_CustodesGuardArmor</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Armour</li>
+		</thingCategories>
 		<label>Custodian Shield Host armor</label>
         <description>A suit of Power Armor built for the Adeptus Custodes, the right hand of the Talons of the Emperor. Built from the golden material known as Auramite, its strength greatly exceeds that of a Space Marine's equivalent armor.\n\nThe Adeptus Custodes are, among other names, also known as the Ten Thousand. For most of their history, stretching back to the Unification Wars on Terra, there have indeed been ten thousand of them. However, during the War Within the Webway, the fighting was so brutal that their number was reduced down to a mere thousand, though they eventually recovered.</description>
 		<graphicData>
@@ -158,6 +161,9 @@
 	
 	<ThingDef ParentName="GW_TotE_ArmorBase">
 		<defName>GW_TotE_CustodesWardenArmor</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Armour</li>
+		</thingCategories>
 		<label>Custodian Warden armor</label>
         <description>The Power Armor of a Custodian Warden, an elite warrior even among the Ten Thousand. Like the intended wearer, the Warden's armor is a cut above that of a regular Custodian's armor, and the red robe symbolizes their status. \n\nA Custodian must have at least five centuries of continuous service to become a Warden. Every oath sworn by a new Warden is personally written after a year of meditation, upon which they receive their characteristic red robe.</description>
 		<graphicData>
@@ -215,6 +221,9 @@
 		
 	<ThingDef ParentName="GW_TotE_ArmorBase">
 		<defName>GW_TotE_AllarusArmor</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Armour</li>
+		</thingCategories>
 		<label>Allarus Terminator armor</label>
         <description>A suit of Terminator Power Armor, crafted from auramite for the Allarus Custodians of the Adeptus Custodes. Stronger even than their ceramite cousins, the protection provided by this armor exceeds that of some armored vehicles. \n\nAllarus Terminators are tasked with exterminating high-value targets in the field. Such is their relentlessness that the Allarus Terminator armor used to contain short-range teleporters for pursuing their foes - unfortunately, that technology is now now heavily damaged due to the Warp disaster, as is that of their wrist-mounted Balistus Grenade Launchers.</description>
 		<graphicData>
@@ -282,6 +291,9 @@
 
 	<ThingDef ParentName="GW_TotE_ArmorBase">
 		<defName>GW_TotE_CastellanArmor</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Armour</li>
+		</thingCategories>
 		<label>Castellan Plate</label>
         <description>A replica of the Castellan Plate, an ancient and legendary suit of Custodian Power Armor. The auramite armor plating can shrug off almost any threat (especially with the Refraction Field reinforcement provided by the Auramite Halo device), and the lion-hide cloak is strengthened with adamantium thread - it flows like cloth, but cannot be pierced or cut by any normal weapon. \n\nThe true Castellan Plate is worn by Trajann Valoris, the Captain-General of the Adeptus Custodes. Unusually for a Custodian, he believed in offensive defense - sallying forth to destroy threats to the Imperium before they could threaten the Throneworld. \n\nHe rose to power during the Years of Madness, a crisis on Terra that saw two successive Captain-Generals dead or gone, a massive spike in dangerous cultist activity, and a widespread maddening of servitors in the Dark Cells that forced wholesale euthanization.</description>
 		<graphicData>
@@ -348,6 +360,9 @@
 	
 	<ThingDef ParentName="GW_TotE_ArmorBase">
 		<defName>GW_TotE_SisterOfSilence</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_SistersOfSilence</li>
+		</thingCategories>
 		<label>Sister of Silence armor</label>
         <description>A suit of Power Armor built for the Sisters of Silence, the left hand of the Talons of the Emperor. While it is of smaller stature than the Custodian equivalent, it is just as finely-crafted, and similarly protective. \n\nThe Sister of Silence are an ancient order of Blanks - a form of mutant that is utterly abhorrent to the Warp and to psykery. As such, the Sisterhood makes for excellent hunters of daemons and witches, as well as managing the psyker harvest of the Black Ships.</description>
 		<graphicData>
@@ -437,6 +452,9 @@
 	
 	<ThingDef ParentName="GW_TotE_ArmorBase">
 		<defName>GW_TotE_BladeOfChamp</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Armour</li>
+		</thingCategories>
 		<label>Blade Champion armor</label>
         <description>Special Power Armor crafted for Blade Champions of the Adeptus Custodes. \n\nThe task of a Blade Champion is to seek and slay the enemy's commanders and heroes. For this task, they are bestowed with the mighty Vaultsword, and the expertise needed to wield them to great effect. Many names are inscribed upon the Tome Eternal, every one of them belonging to a Blade Champion.</description>
 		<graphicData>
@@ -501,6 +519,9 @@
 	
 	<ThingDef ParentName="GW_TotE_ArmorBase">
 		<defName>GW_TotE_EyeOfTheEmperor</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Armour</li>
+		</thingCategories>
 		<label>Eye of the Emperor armor</label>
         <description>A light suit of Power Armor worn on rare occasion by an Eye of the Emperor. \n\nEyes of the Emperor are Custodians that have "retired", due to advanced age or grievous, permanent wounds. Their role is to watch the galaxy for threats that may endanger the Emperor, and to report any such threats to the Captain-General of the Adeptus Custodes.</description>
 		<graphicData>

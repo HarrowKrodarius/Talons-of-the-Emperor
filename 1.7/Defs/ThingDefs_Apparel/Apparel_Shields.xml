@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 	<ThingDef ParentName="GWShieldBase" Name="GWTalonShieldBase" Abstract="true">
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_Shields</li>
+			<li>GW_Shield</li>
+		</thingCategories>
 		<description>An ancient design of ballistic shield used by the Adeptus Custodes. Consisting of thick ceramite plated with auramite and backed by energy field generators, this shield can turn anyone into a solid bulwark against enemy attacks. \n\nThe design dates back to the Unification Wars, as does the Custodians themselves. They were the first gene-crafted warriors ever created by the God-Emperor of Mankind, followed soon by the Thunder Warriors, with whom He unified Terra.</description>
 		<apparel>
 			<drawData>

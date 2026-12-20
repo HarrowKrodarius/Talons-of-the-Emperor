@@ -72,6 +72,9 @@
 	
 	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
 		<defName>GW_TotE_CustodesGuardShoulder</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_ShoulderPads</li>
+		</thingCategories>
 		<label>Custodes Shield Host shoulder pads</label>
 		<description>Auramite shoulder pads befitting of a standard Custodian. On the right shoulder is a depiction of the Imperial Aquila, while the colors on the left shoulder denote which Shield Company or Shield Host the wearer belongs to. \n\nEach suit of Custodian armor is a custom build, perfect for each wearer. The wearer's name is even inscribed on the inside of the suit.</description>
 		<graphicData>
@@ -127,6 +130,9 @@
 	
 	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
 		<defName>GW_TotE_CustodesWardenShoulder</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_ShoulderPads</li>
+		</thingCategories>
 		<label>Custodes Warden shoulder pads</label>
 		<description>The shoulder pads of a Custodian Warden, similar to that of the Custodian Guard. The auramite plates can withstand a great amount of firepower. \n\nThe oaths sworn by a Custodian Warden are taken with the greatest seriousness. To break them would be utterly unthinkable, and each Warden draws strength from their will to keep them.</description>
 		<graphicData>
@@ -182,6 +188,9 @@
 
 	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
 		<defName>GW_TotE_AllarusShoulder</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_ShoulderPads</li>
+		</thingCategories>
 		<label>Allarus Terminator shoulder pads</label>
 		<description>Reinforced shoulder pads fit for an Allarus Terminator. They are surely strong enough to shoulder the heaviest of burdens. \n\nThe Captain-General of the Adeptus Custodes handpicks every Allarus Terminator, both for aggression and control. The Allarus Custodians strike with incredible yet controlled rage, overcoming any force opposing them - tales of them single-handedly fighting whole armies are not uncommon.</description>
 		<graphicData>
@@ -250,6 +259,9 @@
 
 	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
 		<defName>GW_TotE_CastellanPlateShoulder</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_ShoulderPads</li>
+		</thingCategories>
 		<label>Castellan Plate shoulder pads</label>
 		<description>The shoulder pads of the Castellan Plate, the armor of Trajann Valoris. To symbolize his leadership of the Adeptus Custodes, the right shoulder bears a giant, auramite depiction of a lion's head. \n\nEven before becoming the Captain-General, Trajann Valoris was an exceptional man. As an Allarus Custodian, he was the first person to have ever won the Blood Games twice - had he been an enemy, the Emperor would have met an untimely demise twice over.</description>
 		<graphicData>
@@ -311,6 +323,9 @@
 	<!-- Sister -->
 	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
 		<defName>GW_TotE_SoSShoulder</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_SistersOfSilence</li>
+		</thingCategories>
 		<label>Sister of Silence shoulder pads</label>
 		<description>Shoulder pads belonging to a Sister of Silence. Though they are physically less capable than their Custodian counterparts, they are still elite warriors and incredibly dangerous even to non-psykers. \n\nPart of the reason that Blanks are so rare in the galaxy is social ostracism, for Blanks radiate an air of wrongness - or soullessness - about them through no fault of their own. Blank children have been shunned by their communities and even their own families, even to the point of their death by neglect.</description>
 		<graphicData>
@@ -377,6 +392,9 @@
 	<!-- Eye of the Emperor -->
 	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
 		<defName>GW_TotE_EyeoftheEmperorShoulder</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_ShoulderPads</li>
+		</thingCategories>
 		<label>Eye of the Emperor shoulder pads</label>
 		<description>The shoulder pads of an Eye of the Emperor. Lightweight and comfortable, allowing even a battle-scarred former Custodian to fight while wearing it. \n\nAll Eyes of the Emperor works in the shadows, but their methods vary. Some Eyes work alone, while others cultivate their own spy networks.</description>
 		<graphicData>
@@ -433,6 +451,9 @@
 	<!-- Shield Captain -->
 	<ThingDef ParentName="GW_TalonOfTheEmperor_ShoulderBase">
 		<defName>GW_TotE_ShieldCaptainShoulder</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Custodes_ShoulderPads</li>
+		</thingCategories>
 		<label>Shield Captain shoulder pads</label>
 		<description>Power Armor shoulder pads of a Shield-Captain. Highly ornamented, but certainly not ornamental. \n\nA Shield-Captain is not merely a warrior - few command officers are, as they have to navigate command centre politics and butter up the occasional noble or Inquisitor. However, Shield-Captains must manoeuvre around the highest of the high - the nobles of Holy Terra - and the stakes are far greater than one's own career or life.</description>
 		<graphicData>
