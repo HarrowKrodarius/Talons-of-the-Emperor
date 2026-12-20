@@ -9,6 +9,11 @@
 	values CE itself uses for the matching Angels of Death turrets (Overlord Gunship, Land
 	Raider, Astartes bike).
 
+	Las turrets: CE's lascannon round (Bullet_Lasgun_Cannon) is an instant laser with no
+	projectile speed. With no speed in the turret's CE data the shot was aimed on a bad
+	arc and only hit tall things (GW-009 gameplay test, 2026-12-20), so the las turrets get
+	an explicit speed and the same shot height as the bolters.
+
 	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only
 	with Combat Extended. A turret is skipped if it already has CE turret data, so a future
 	CE patch for these vehicles is not applied twice.
@@ -69,7 +74,8 @@
 							<value>
 								<li Class="Vehicles.CETurretDataDefModExtension">
 									<ammoSet>AmmoSet_Lasgun_Cannon</ammoSet>
-									<shotHeight>2</shotHeight>
+									<shotHeight>1.5</shotHeight>
+									<speed>400</speed>
 									<sway>1.0</sway>
 									<spread>0.01</spread>
 								</li>
@@ -257,7 +263,8 @@
 							<value>
 								<li Class="Vehicles.CETurretDataDefModExtension">
 									<ammoSet>AmmoSet_Lasgun_Cannon</ammoSet>
-									<shotHeight>2</shotHeight>
+									<shotHeight>1.5</shotHeight>
+									<speed>400</speed>
 									<sway>1.0</sway>
 									<spread>0.01</spread>
 								</li>
