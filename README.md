@@ -1,174 +1,298 @@
 # GrimWorld 40,000 - Talons of the Emperor [Unofficial Continuation]
 
-For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.
+For the most up-to-date information regarding migration progress, planned features, compatibility fixes, known issues and upcoming development, please consult the [GrimWorld Unofficial Development Board](https://github.com/users/HarrowKrodarius/projects/2). The development board is the primary source for current development status across the GrimWorld collection.
 
 ![GrimWorld Talons of the Emperor](About/Preview.png)
 
-![RimWorld](https://img.shields.io/badge/RimWorld-1.7_Target-orange)
+![RimWorld](https://img.shields.io/badge/RimWorld-1.7-orange)
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
 ![Status](https://img.shields.io/badge/Status-Active_Development-green)
 ![Continuation](https://img.shields.io/badge/Continuation-Unofficial-yellow)
+![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey)
 
 ## About
 
-Talons of the Emperor is a content module for the GrimWorld 40,000
-collection, focusing on the Adeptus Custodes and Sisters of Silence.
+Talons of the Emperor brings the Adeptus Custodes and the Sisters
+of Silence to the GrimWorld collection: their armour, shields,
+weapons, workbenches, research and faction, and three Custodes
+vehicles for Vehicle Framework.
 
-This is an independently maintained unofficial continuation by
-**Harrow Krodarius**, based on the original GrimWorld team's work.
+This independently maintained unofficial continuation by
+Harrow Krodarius preserves and restores the work of the
+Original GrimWorld Team for RimWorld 1.7.
 
-The continuation aims to preserve existing content, restore functionality,
-improve compatibility and support future RimWorld versions where feasible.
+## Content
 
-The initial priority is restoring existing functionality before
-introducing major new gameplay systems or content expansions.
+- Armour: Custodian Shield Host, Custodian Warden, Allarus
+  Terminator, Castellan Plate, Blade Champion, Eye of the Emperor
+  and Sister of Silence armour, with helmets and shoulder pads,
+  recolourable through the three-channel colour mask.
+- The Vanatari jump pack.
+- Shields: the Praesidium Shield and the S-Captain Shield,
+  with a melee parry.
+- Melee weapons, ranged weapons and switchable spears and axes
+  that change between melee and ranged modes, including the
+  Guardian Spear, Castellan Axe and Adrathic and Pyrithite spears.
+- The Magisterium Vexilla with its aura.
+- An armour workbench and a weapon workbench.
+- Research: Custodes fabrication, Custodian guard, Allarus
+  terminator and Castellan.
+- The Talons of the Emperor faction, pawn kinds and trader.
 
-## Module Content
+### Vehicles (with Vehicle Framework)
 
-The module includes content related to:
+- **Caladius grav-tank:** twin iliastus accelerator cannon and
+  twin lastrum bolt cannon. Upgrades swap them for a twin arachnus
+  heavy blaze cannon or twin neutronium cascade projectors.
+- **Dawn Eagle jetbike:** hurricane bolter.
+- **Orion gunship:** heavy blaze cannons and bolt cannons.
 
-- Adeptus Custodes.
-- Sisters of Silence.
-- Custodian Shield Host armor.
-- Custodian Warden armor.
-- Allarus Terminator armor.
-- Castellan Plate.
-- Blade Champion equipment.
-- Custodian weapons, shields and equipment.
-- Apparel color customization and faction palettes.
+Each vehicle's description lists its crew, armament, ammunition
+and fuel, with links to the ammunition.
 
-Existing content will be reviewed during the module migration.
-
-## Supported Versions
-
-| RimWorld Version | Status |
-| --- | --- |
-| 1.7 | Development target; isolated maintenance underway |
-| 1.6 and earlier | Historical versions retained; not actively maintained |
-| Future versions | Planned on a best-effort basis |
-
-The complete RimWorld 1.7 migration has not yet been performed.
-
-## Changes in This Continuation
-
-### Custodian Shield Host Armor
-
-An issue was identified during Framework apparel painter testing
-where Custodian Shield Host armor could not be painted correctly.
-
-The armor contained body-type-specific mask textures, but lacked
-the body-independent variants requested by the existing renderer.
-
-The underlying directional armor textures were confirmed to be
-identical to their Male body-type equivalents.
-
-The following missing mask variants have been restored:
-
-- CGuard_torso_mask1_south.png
-- CGuard_torso_mask1_north.png
-- CGuard_torso_mask1_east.png
-
-The restored masks are identical copies of the corresponding
-original Male mask textures.
-
-No original artwork has been replaced or modified.
-
-The restored textures have passed in-game verification.
-
-## Requirements
-
-- [GrimWorld Framework](https://github.com/HarrowKrodarius/GrimWorld-Framework)
-- [Core Imperialis](https://github.com/HarrowKrodarius/Core-Imperialis)
-
-Additional dependencies and version-specific requirements will
-be reviewed during the module migration.
-
-Combat Extended compatibility will be reviewed and maintained
-where reasonably possible.
-
-Future Genetics and Psychic Framework integration will be
-considered separately from the initial module restoration.
-
-## Installation
-
-1. Obtain a compatible module revision or release.
-2. Place the module inside the RimWorld Mods directory.
-3. Install the required dependencies.
-4. Disable the original module or other replacements using
-   the same package ID.
-5. Enable this continuation in the appropriate load order.
-
-The original package ID is retained:
-
-`grimworld.talonOfTheEmperor`
-
-Do not enable multiple versions of this module using the
-same package ID simultaneously.
+Shared resources come from Core Imperialis, and the colour masks,
+parry, switchable weapons and auras come from GrimWorld Framework.
 
 ## Development Status
 
-| Task | Status |
+| Property | Status |
 | --- | --- |
-| Establish independent continuation | Complete |
-| Establish staging branch | Complete |
-| Investigate Shield Host armor painting | Complete |
-| Restore missing Shield Host mask assets | Complete |
-| Verify Shield Host armor fix | Complete |
-| Full source and dependency audit | Pending |
-| RimWorld 1.7 migration | Pending |
-| Combat Extended compatibility audit | Pending |
-| Module regression testing | Pending |
-| Contributor and licensing review | Pending |
-| Steam Workshop release | Planned |
+| Supported RimWorld version | 1.7 |
+| Module version | 1.0.0 release candidate |
+| Module type | Content-only active distribution |
+| Local compilation | Not required |
+| Repository organization | Complete |
+| Technical migration validation | Passed within documented scope |
+| Development integration | Pending |
+| Workshop release | Pending collection release readiness |
 
-## Development Workflow
+Historical RimWorld 1.5 and 1.6 files remain preserved but are
+not actively maintained or newly validated.
 
-| Branch | Purpose |
+## Requirements
+
+| Dependency | Requirement |
 | --- | --- |
-| main | Stable and tested releases |
-| staging | Integration and pre-release testing |
-| feature/* | Individual feature development |
-| fix/* | Bug fixes |
-| hotfix/* | Urgent stable-release fixes |
-| experiment/* | Experimental functionality |
+| RimWorld 1.7 | Required |
+| Vanilla Expanded Framework | Required |
+| GrimWorld Framework | Required |
+| Core Imperialis | Required |
+| Harmony | Required through Framework |
+| Angels of Death | Optional research integration |
+| Vehicle Framework | Optional; adds the three vehicles |
+| Combat Extended | Optional compatibility, including the vehicles |
+| Save Our Ship 2 | Optional vacuum stats |
 
-Changes are developed in dedicated branches and integrated
-into staging before being considered for stable releases.
+All three mod requirements are explicitly declared as module
+dependencies.
 
-## Future Development
+Module release versions are informational and independently
+maintained. No exact or minimum GrimWorld dependency version
+restrictions are enforced by this module.
 
-Potential future development includes:
+Package ID: `grimworld.talonOfTheEmperor`
 
-- Additional Custodian Shield Host color palettes.
-- Additional apparel patterns.
-- Equipment and gameplay improvements.
-- Optional Genetics Framework integration.
-- Advanced Custodes biological mechanics.
-- Optional Psychic Framework integration.
-- Expanded Sisters of Silence and psychic suppression mechanics.
+## Installation
 
-These features are not required for the initial restoration
-and remain subject to technical feasibility.
+Install the maintained GrimWorld repositories inside the
+RimWorld Mods directory.
 
-## Project Documentation
+Recommended foundational load order:
 
-Collection-wide documentation is maintained centrally in
-the GrimWorld Framework repository.
+1. Harmony.
+2. RimWorld and installed official expansions.
+3. Vanilla Expanded Framework.
+4. Vehicle Framework and Combat Extended, if used.
+5. GrimWorld Framework.
+6. Core Imperialis.
+7. Angels of Death, if used.
+8. Talons of the Emperor.
 
-- [Framework README](https://github.com/HarrowKrodarius/GrimWorld-Framework)
-- [Module List](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/MODULES.md)
-- [Development Roadmap](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/ROADMAP.md)
-- [Mod Compatibility List](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/COMPATIBILITY.md)
-- [Module Changelog](CHANGELOG.md)
+Use compatible development or release revisions of the collection.
 
-## Bug Reports and Contributions
+Do not enable the original and continuation versions of the
+same module simultaneously, as they retain the same package ID.
 
-Bug reports, compatibility reports, suggestions, localization,
-artwork and code contributions are welcome.
+Back up existing saves before changing installed mod versions.
 
-When reporting an issue, please include the relevant RimWorld
-version, module revision, modlist, reproduction steps and logs.
+### Steam Workshop
 
-[Report a module issue](https://github.com/HarrowKrodarius/Talons-of-the-Emperor/issues)
+The original Workshop publication identifier has been removed
+from the continuation's active metadata.
+
+No new continuation Workshop publication is announced here.
+
+The initial collection-wide release belongs to Phase 02 and
+remains subject to collection acceptance and applicable
+redistribution permissions.
+
+## RimWorld 1.7 Migration
+
+### Repository Standardization
+
+- Declared the Vanilla Expanded Framework dependency, which the
+  original metadata did not list, and pointed the Framework and
+  Core dependencies at the maintained repositories.
+- Preserved the original package ID.
+- Added native independent module version metadata.
+- Removed the original Workshop publication identifier.
+- Sorted the 1.7 definitions by definition type.
+- Moved shared textures to Common/Textures and the vehicle
+  textures to Common/Mods/Vehicles, loaded through loadFolders.xml.
+- Moved the vehicles to 1.7/Mods/Vehicles, loaded only with
+  Vehicle Framework.
+- Added UTF-8/LF text rules and a standard .gitignore.
+
+All relocated assets remain byte-identical.
+
+### Vehicles
+
+- The vehicle turret and engine sounds no longer use sound
+  definitions from Angels of Death or Hammer of the Imperium.
+- **Combat Extended:** Combat Extended has no vehicle patch for
+  Talons and removes the GrimWorld non-CE vehicle ammunition, so
+  the Talons turrets could not be reloaded with Combat Extended.
+  The module now ships its own patches, one per vehicle in
+  1.7/Mods/Vehicles/Patches/CE, that move every turret to Combat
+  Extended ammunition. They also make the las turrets hit their
+  targets and stop every second shot of a twin-barrelled turret
+  from hitting the ground.
+- **Caladius:** its main gun was a 400-damage laser labelled as a
+  lasgun, although its description and turret art show the
+  iliastus accelerator cannon. It is now the lore-accurate twin
+  iliastus accelerator cannon (burst and rapid-fire modes), next
+  to the twin lastrum bolt cannon, with the arachnus heavy blaze
+  cannon and neutronium cascade projectors as upgrades. The
+  upgrade turrets use placeholder art.
+- The vehicle descriptions list crew, armament, ammunition and
+  fuel, with ammunition links; the crew and fuel entries were
+  corrected.
+
+## Repository Structure
+
+    Talons-of-the-Emperor/
+    |-- 1.5/
+    |-- 1.6/
+    |-- 1.7/
+    |   |-- Defs/
+    |   |-- Mods/
+    |   |   |-- SaveOurShip/
+    |   |   `-- Vehicles/
+    |   |       |-- Defs/
+    |   |       `-- Patches/CE/
+    |   `-- Patches/
+    |-- About/
+    |-- Common/
+    |   |-- Mods/Vehicles/
+    |   `-- Textures/
+    |-- WeaponTweakData/
+    |-- loadFolders.xml
+    |-- BUILDING.md
+    |-- CHANGELOG.md
+    |-- LICENSE
+    |-- NOTICE.md
+    |-- README.md
+    `-- ROADMAP.md
+
+## Validation
+
+### Original Runtime Baseline
+
+The original module passed startup acceptance with no error
+markers.
+
+Run ID: `97885fc90f2f4dfa8074f9a0a1b9a0ad` (38 passed, 0 failed).
+
+### Automated Runtime Acceptance
+
+Using the same profile (Harmony, RimWorld and official
+expansions, Vanilla Expanded Framework, Vanilla Expanded
+Security, Vehicle Framework, GrimWorld Framework, Core
+Imperialis and Talons of the Emperor), on the final tree:
+
+| Validation | Result |
+| --- | --- |
+| Runtime checks | 42/42 |
+| Detected error markers | 0 |
+| Native process exit code | 0 |
+| Fresh native game log | Collected |
+| Protected distributions | Unchanged |
+| Original saves and configuration | Unchanged |
+
+Run ID: `47319d894dac453e95f84e7976989f23`.
+
+### Manual Gameplay and Save Acceptance
+
+Gameplay and save/reload checklists were completed in the
+maintainer's full 365-mod list, including Combat Extended,
+Vehicle Framework, Save Our Ship 2 and Angels of Death.
+
+| Test scope | Result |
+| --- | --- |
+| Research and workbenches | Passed |
+| Armour rendering and recolouring | Passed |
+| Vehicles render, with their sounds | Passed |
+| Vehicle turrets reload and hit with Combat Extended | Passed |
+| Caladius weapons, fire modes and upgrades | Passed |
+| Vehicle descriptions and ammunition links | Passed |
+| Venatari jump pack | Passed |
+| Save and reload | Passed |
+
+The native Player.log from the last session contained no new
+errors naming Talons of the Emperor content.
+
+Manual gameplay observations are tester-reported. Technical
+acceptance applies only to the tested distributions, profiles
+and scenarios.
+
+## Known Limitations
+
+The following areas remain outside the completed migration scope:
+
+- Combat Extended has no melee values for the Executioner
+  Greatblade; planned for a later Combat Extended compatibility
+  task.
+- The Venatari jump pack can trigger a GrimWorld Framework error
+  on landing (tracked in GrimWorld Framework).
+- The Caladius upgrade turrets use placeholder art.
+- Vehicle weapon balance across the collection is under review.
+- Gameplay without Combat Extended.
+- Broader third-party mod compatibility.
+- Historical save compatibility outside the tested colony.
+- Final collection-wide redistribution and release review.
+
+## Development
+
+Talons of the Emperor is content-only. No local C# compilation is
+required. See [BUILDING.md](BUILDING.md) for development and
+validation procedures and [CHANGELOG.md](CHANGELOG.md) for changes.
+
+The shared technical functionality belongs in GrimWorld Framework.
+Shared Imperial resources and definitions belong in Core Imperialis.
+
+Talons of the Emperor owns the Custodes and Sisters of Silence
+equipment, research, faction and vehicles.
+
+See [ROADMAP.md](ROADMAP.md) for the module development scope.
+
+## Credits and Licensing
+
+Full credit for the original content belongs to the Original
+GrimWorld Team and its respective contributors.
+
+Original contributor names are preserved in [NOTICE.md](NOTICE.md).
+
+The Original GrimWorld Team publishes its modules under Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+
+Material covered by that license remains subject to its terms.
+Continuation adaptations of that material use the same license
+to the extent that the maintainer holds the necessary rights.
+
+See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+
+This does not establish blanket permission for third-party
+assets, historical assemblies or underlying intellectual property.
 
 ## AI-Assisted Development
 
@@ -178,64 +302,32 @@ All changes remain subject to maintainer review and appropriate validation. The 
 
 AI assistance does not alter the ownership or attribution of original contributions.
 
-## Credits
+## Project Links
 
-### Original Contributors
-
-The original module credits the following contributors:
-
-- Clashgore
-- Tittymcswaggy
-- Alite
-- Abomination
-- sk4p3g04t
-- Sandwish
-
-Credit for original source code, artwork, textures, gameplay
-systems and other contributions remains with their respective
-creators.
-
-### Unofficial Continuation
-
-**Harrow Krodarius**
-
-Responsible for migration, maintenance, compatibility fixes
-and future development of this unofficial continuation.
-
-## Repository Links
-
-- [Original Talons of the Emperor](https://github.com/GrimWorld-40-000/Talons-of-the-Emperor)
-- [Unofficial Talons of the Emperor Continuation](https://github.com/HarrowKrodarius/Talons-of-the-Emperor)
+- [Original Talons of the Emperor repository](https://github.com/GrimWorld-40-000/Talons-of-the-Emperor)
+- [Original Workshop publication](https://steamcommunity.com/sharedfiles/filedetails/?id=3320940377)
+- [Talons of the Emperor continuation](https://github.com/HarrowKrodarius/Talons-of-the-Emperor)
+- [Migration task GW-009](https://github.com/HarrowKrodarius/Talons-of-the-Emperor/issues/1)
 - [GrimWorld Framework](https://github.com/HarrowKrodarius/GrimWorld-Framework)
-- [Original GrimWorld Development Organization](https://github.com/GrimWorld-40-000)
-- [Maintainer GitHub Profile](https://github.com/HarrowKrodarius)
-
-## Licensing
-
-Original content remains subject to its applicable licensing
-and redistribution terms.
-
-Original contributor attribution must be preserved.
-
-Module-specific licensing and third-party redistribution
-permissions will be reviewed before public release.
+- [Core Imperialis](https://github.com/HarrowKrodarius/Core-Imperialis)
+- [Angels of Death](https://github.com/HarrowKrodarius/Angels-of-Death)
+- [Development Board](https://github.com/users/HarrowKrodarius/projects/2)
+- [Collection roadmap](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/staging/ROADMAP.md)
+- [Collection compatibility](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/staging/COMPATIBILITY.md)
 
 ## Disclaimer
 
-This is an unofficial, non-commercial community continuation.
-
-It is not affiliated with, sponsored by or endorsed by the
-original GrimWorld development team, Ludeon Studios or
-Games Workshop.
+This non-commercial community continuation is unofficial
+and is not affiliated with, sponsored by or endorsed by the
+Original GrimWorld Team, Ludeon Studios or Games Workshop.
 
 Warhammer 40,000 and associated intellectual property belong
 to their respective rights holders.
 
-Future development and RimWorld version support are provided
-on a best-effort basis.
+Public distribution remains subject to applicable permissions.
 
 ---
 
 **Preserve. Restore. Modernize. Expand.**
 
-**Unofficially continued by Harrow Krodarius.**
+*Unofficially continued by Harrow Krodarius.*
