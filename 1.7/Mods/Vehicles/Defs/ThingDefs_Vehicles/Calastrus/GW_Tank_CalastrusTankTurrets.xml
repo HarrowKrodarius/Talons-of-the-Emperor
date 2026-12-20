@@ -178,7 +178,7 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_TotE_Caladius_ArachnusBlazeCannon</defName>
 		<label>twin arachnus heavy blaze cannon</label>
-		<description>A twin-linked arachnus heavy blaze cannon: super-powered lascannons whose concentrated beams are built to annihilate heavily armoured vehicles and fortified positions.</description>
+		<description>A twin-linked arachnus heavy blaze cannon: super-powered lascannons whose concentrated beams are built to annihilate heavily armoured vehicles and fortified positions.\n\nWork in progress: this turret still uses the standard Caladius turret art as a placeholder.</description>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_TotE_Vehicle_Lascannon</shotSound>
 		<projectile>GW_TotE_Beam_ArachnusBlaze</projectile>
@@ -265,7 +265,7 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_TotE_Caladius_NeutroniumCascade</defName>
 		<label>twin neutronium cascade projectors</label>
-		<description>Twin-linked neutronium cascade projectors that wash the ground ahead of the Caladius in a torrent of searing energy, scouring infantry from cover at close range.</description>
+		<description>Twin-linked neutronium cascade projectors that wash the ground ahead of the Caladius in a torrent of searing energy, scouring infantry from cover at close range.\n\nWork in progress: this turret still uses the standard Caladius turret art as a placeholder.</description>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_TotE_Vehicle_NeutroniumCascade</shotSound>
 		<projectile>GW_TotE_Bullet_NeutroniumCascade</projectile>

@@ -6,7 +6,13 @@
 	<Vehicles.VehicleDef ParentName="BaseVehiclePawn">
 		<defName>GW_CalastrusTank</defName>
 		<label>Caladius</label>
-		<description>The Caladius is an ancient design of Imperial grav-tank, used exclusively by the Legio Custodes during the Horus Heresy. The heaviest vehicle the Custodians fielded, this giant but surprisingly-manoeuvrable tank could hover over rough terrain, blast Traitor armor to pieces with its twin-linked Iliastus Accelerator Cannons, and blow holes in escorting infantry with its two Lastrum Bolt Cannons. \n\nThis vehicle design was supposed to have been lost to time. The presence of this vehicle has been noted with considerable alarm by the Imperial fleet in orbit - while the tech-priests reflexively claim that it is just a pale imitation or "tainted" in some way, the oldest Marines and Custodians have gazed upon it with clear recognition of what it truly is. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x2, Passenger x12\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+		<description>The Caladius is an ancient design of Imperial grav-tank, used exclusively by the Legio Custodes during the Horus Heresy. The heaviest vehicle the Custodians fielded, this giant but surprisingly-manoeuvrable tank could hover over rough terrain, blast Traitor armor to pieces with its twin-linked Iliastus Accelerator Cannons, and blow holes in escorting infantry with its twin-linked Lastrum Bolt Cannon. \n\nThis vehicle design was supposed to have been lost to time. The presence of this vehicle has been noted with considerable alarm by the Imperial fleet in orbit - while the tech-priests reflexively claim that it is just a pale imitation or "tainted" in some way, the oldest Marines and Custodians have gazed upon it with clear recognition of what it truly is. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1, Passenger x12\n&lt;color=#bb8f04&gt;Armament:&lt;/color&gt; Twin iliastus accelerator cannon x1, Twin lastrum bolt cannon x1\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.787cal autocannon ammo (accelerator cannon), 0.998cal heavy bolter ammo (bolt cannon)\n&lt;color=#bb8f04&gt;Upgrades:&lt;/color&gt; Twin arachnus heavy blaze cannon (lascannon battery packs), Twin neutronium cascade projectors (chemfuel)\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_AutocannonammoNonCE</ThingDef>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+			<ThingDef>Chemfuel</ThingDef>
+		</descriptionHyperlinks>
 		<graphicData>
 			<texPath>Things/Vehicles/Calastrus/Calastrus</texPath>
 			<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>

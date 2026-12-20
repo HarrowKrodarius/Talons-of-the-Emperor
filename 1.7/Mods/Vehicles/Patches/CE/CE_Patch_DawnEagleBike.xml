@@ -85,6 +85,32 @@
 					</nomatch>
 				</li>
 
+				<!--===== Description: CE ammunition names (GW_DawnEagleBike) =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/*[defName="GW_DawnEagleBike"]/description</xpath>
+					<value>
+						<description>An advanced, Heresy-era jetbike, built to the specifications of Vertus Praetors of the Legio Custodes. Fast and nimble, these jetbikes are suitable for cross-country travel and high-speed skirmishing, weaving in and out of the terrain with grace and elegance. \n\nThis particular version is armed with a Hurricane Bolter modified to accept 0.998 cal bolts, giving it more than enough firepower to shred enemy infantry. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Rider x1\n&lt;color=#bb8f04&gt;Armament:&lt;/color&gt; Hurricane bolter x1\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+					</value>
+				</li>
+
+				<!--===== Description: CE ammunition names (GW_DawnEagleBike_Blueprint) =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/*[defName="GW_DawnEagleBike_Blueprint"]/description</xpath>
+					<value>
+						<description>An advanced, Heresy-era jetbike, built to the specifications of Vertus Praetors of the Legio Custodes. Fast and nimble, these jetbikes are suitable for cross-country travel and high-speed skirmishing, weaving in and out of the terrain with grace and elegance. \n\nThis particular version is armed with a Hurricane Bolter modified to accept 0.998 cal bolts, giving it more than enough firepower to shred enemy infantry. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Rider x1\n&lt;color=#bb8f04&gt;Armament:&lt;/color&gt; Hurricane bolter x1\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+					</value>
+				</li>
+
+				<!--===== Description links: CE ammo sets instead of the removed NonCE ammo (GW_DawnEagleBike) =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleDef[defName="GW_DawnEagleBike"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
 			</operations>
 		</match>
 	</Operation>

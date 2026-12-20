@@ -10,7 +10,7 @@
 			<li>
 				<key>ArachnusBlazeCannon</key>
 				<label>Twin arachnus heavy blaze cannon</label>
-				<description>Replaces the twin iliastus accelerator cannon with a twin-linked arachnus heavy blaze cannon: fewer, far heavier las shots built to destroy armoured vehicles.</description>
+				<description>Replaces the twin iliastus accelerator cannon with a twin-linked arachnus heavy blaze cannon: fewer, far heavier las shots built to destroy armoured vehicles.\n\nWork in progress: this turret still uses the standard Caladius turret art as a placeholder.</description>
 				<icon>Things/Vehicles/Calastrus/CalastrusTurret1</icon>
 				<work>7500</work>
 				<gridCoordinate>(5, 5)</gridCoordinate>
@@ -48,7 +48,7 @@
 			<li>
 				<key>NeutroniumCascadeProjectors</key>
 				<label>Twin neutronium cascade projectors</label>
-				<description>Replaces the twin lastrum bolt cannon with twin-linked neutronium cascade projectors: a short-ranged torrent weapon for clearing infantry around the tank.</description>
+				<description>Replaces the twin lastrum bolt cannon with twin-linked neutronium cascade projectors: a short-ranged torrent weapon for clearing infantry around the tank.\n\nWork in progress: this turret still uses the standard Caladius turret art as a placeholder.</description>
 				<icon>Things/Vehicles/Calastrus/CalastrusTurret1</icon>
 				<work>5000</work>
 				<gridCoordinate>(10, 5)</gridCoordinate>

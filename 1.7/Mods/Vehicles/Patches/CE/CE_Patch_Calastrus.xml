@@ -293,6 +293,35 @@
 					</nomatch>
 				</li>
 
+				<!--===== Description: CE ammunition names (GW_CalastrusTank) =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/*[defName="GW_CalastrusTank"]/description</xpath>
+					<value>
+						<description>The Caladius is an ancient design of Imperial grav-tank, used exclusively by the Legio Custodes during the Horus Heresy. The heaviest vehicle the Custodians fielded, this giant but surprisingly-manoeuvrable tank could hover over rough terrain, blast Traitor armor to pieces with its twin-linked Iliastus Accelerator Cannons, and blow holes in escorting infantry with its twin-linked Lastrum Bolt Cannon. \n\nThis vehicle design was supposed to have been lost to time. The presence of this vehicle has been noted with considerable alarm by the Imperial fleet in orbit - while the tech-priests reflexively claim that it is just a pale imitation or "tainted" in some way, the oldest Marines and Custodians have gazed upon it with clear recognition of what it truly is. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1, Passenger x12\n&lt;color=#bb8f04&gt;Armament:&lt;/color&gt; Twin iliastus accelerator cannon x1, Twin lastrum bolt cannon x1\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 20x102mm NATO (accelerator cannon), .998 cal bolter shells (bolt cannon)\n&lt;color=#bb8f04&gt;Upgrades:&lt;/color&gt; Twin arachnus heavy blaze cannon (lasgun power packs), Twin neutronium cascade projectors (jellied chemfuel or prometheum)\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+					</value>
+				</li>
+
+				<!--===== Description: CE ammunition names (GW_CalastrusTank_Blueprint) =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/*[defName="GW_CalastrusTank_Blueprint"]/description</xpath>
+					<value>
+						<description>The Caladius is an ancient design of Imperial grav-tank, used exclusively by the Legio Custodes during the Horus Heresy. The heaviest vehicle the Custodians fielded, this giant but surprisingly-manoeuvrable tank could hover over rough terrain, blast Traitor armor to pieces with its twin-linked Iliastus Accelerator Cannons, and blow holes in escorting infantry with its twin-linked Lastrum Bolt Cannon. \n\nThis vehicle design was supposed to have been lost to time. The presence of this vehicle has been noted with considerable alarm by the Imperial fleet in orbit - while the tech-priests reflexively claim that it is just a pale imitation or "tainted" in some way, the oldest Marines and Custodians have gazed upon it with clear recognition of what it truly is. \n\n&lt;color=#bb8f04&gt;Crew:&lt;/color&gt; Driver x1, Gunner x1, Passenger x12\n&lt;color=#bb8f04&gt;Armament:&lt;/color&gt; Twin iliastus accelerator cannon x1, Twin lastrum bolt cannon x1\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 20x102mm NATO (accelerator cannon), .998 cal bolter shells (bolt cannon)\n&lt;color=#bb8f04&gt;Upgrades:&lt;/color&gt; Twin arachnus heavy blaze cannon (lasgun power packs), Twin neutronium cascade projectors (jellied chemfuel or prometheum)\n&lt;color=#bb8f04&gt;Fuel type:&lt;/color&gt; Uranium</description>
+					</value>
+				</li>
+
+				<!--===== Description links: CE ammo sets instead of the removed NonCE ammo (GW_CalastrusTank) =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleDef[defName="GW_CalastrusTank"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_20x102mmNATO</CombatExtended.AmmoSetDef>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+							<CombatExtended.AmmoSetDef>AmmoSet_Flamethrower</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
 			</operations>
 		</match>
 	</Operation>
