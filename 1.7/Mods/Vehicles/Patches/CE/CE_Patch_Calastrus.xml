@@ -12,6 +12,10 @@
 	20x102mm ammo set with the values CE uses for the Marauder assault cannon, at lascannon range
 	(75) because the lore gives it more range than an autocannon.
 
+	Upgrades (GW-009 Step 03.9): the arachnus heavy blaze cannon uses CE's lascannon round with an
+	explicit speed and shot height (instant laser, see the Orion patch); the neutronium cascade
+	projectors use CE's heavy flamer setup.
+
 	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
 	Combat Extended. A turret is skipped if it already has CE turret data, so a future CE
 	patch for this vehicle is not applied twice.
@@ -135,6 +139,149 @@
 									<speed>229</speed>
 									<sway>1.0</sway>
 									<spread>0.01</spread>
+								</li>
+							</value>
+						</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== Upgrade: twin arachnus heavy blaze cannon (las, with the GW-009 las aiming fix) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]/projectile</xpath>
+							<value>
+								<projectile>Bullet_Lasgun_Cannon</projectile>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]/magazineCapacity</xpath>
+							<value>
+								<magazineCapacity>300</magazineCapacity>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]/genericAmmo</xpath>
+							<value>
+								<genericAmmo>false</genericAmmo>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]/maxRange</xpath>
+							<value>
+								<maxRange>75</maxRange>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]/ammunition/thingDefs</xpath>
+							<value>
+								<thingDefs>
+									<li>Ammo_LasgunPowerPack</li>
+								</thingDefs>
+							</value>
+						</li>
+						<li Class="PatchOperationAdd">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]</xpath>
+							<value>
+								<chargePerAmmoCount>5</chargePerAmmoCount>
+							</value>
+						</li>
+						<li Class="PatchOperationAddModExtension">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_ArachnusBlazeCannon"]</xpath>
+							<value>
+								<li Class="Vehicles.CETurretDataDefModExtension">
+									<ammoSet>AmmoSet_Lasgun_Cannon</ammoSet>
+									<shotHeight>1.5</shotHeight>
+									<speed>400</speed>
+									<sway>1.0</sway>
+									<spread>0.01</spread>
+								</li>
+							</value>
+						</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== Upgrade: twin neutronium cascade projectors (as CE's heavy flamer) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/projectile</xpath>
+							<value>
+								<projectile>Bullet_Flamethrower_Prometheum</projectile>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/warmUpTimer</xpath>
+							<value>
+								<warmUpTimer>1.3</warmUpTimer>
+							</value>
+						</li>
+						<li Class="PatchOperationRemove">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/chargePerAmmoCount</xpath>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/genericAmmo</xpath>
+							<value>
+								<genericAmmo>false</genericAmmo>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/maxRange</xpath>
+							<value>
+								<maxRange>28</maxRange>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/magazineCapacity</xpath>
+							<value>
+								<magazineCapacity>120</magazineCapacity>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/fireModes</xpath>
+							<value>
+								<fireModes>
+									<li>
+										<shotsPerBurst>12</shotsPerBurst>
+										<ticksBetweenShots>6</ticksBetweenShots>
+										<ticksBetweenBursts>90</ticksBetweenBursts>
+										<label>Auto</label>
+										<texPath>UI/Gizmos/FireRate_Auto</texPath>
+									</li>
+								</fireModes>
+							</value>
+						</li>
+						<li Class="PatchOperationAdd">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]</xpath>
+							<value>
+								<minRange>3</minRange>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]/ammunition/thingDefs</xpath>
+							<value>
+								<thingDefs>
+									<li>Ammo_Flamethrower_Napalm</li>
+									<li>Ammo_Flamethrower_Prometheum</li>
+									<li MayRequire="Ludeon.RimWorld.Anomaly">Ammo_Flamethrower_Bioferrite</li>
+								</thingDefs>
+							</value>
+						</li>
+						<li Class="PatchOperationAddModExtension">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_TotE_Caladius_NeutroniumCascade"]</xpath>
+							<value>
+								<li Class="Vehicles.CETurretDataDefModExtension">
+									<ammoSet>AmmoSet_Flamethrower</ammoSet>
+									<shotHeight>1.5</shotHeight>
+									<speed>20</speed>
+									<sway>1.0</sway>
+									<spread>6.0</spread>
 								</li>
 							</value>
 						</li>

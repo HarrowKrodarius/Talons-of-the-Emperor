@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- GW-009 Step 03.9 (Harrow 2026-12-20): Caladius wargear options as Vehicle Framework upgrades.
+	     Default armament: twin iliastus accelerator cannon (mainTurret) and twin lastrum bolt cannon
+	     (frontMountedTurret). Each upgrade swaps one of them; the turret art is a placeholder. -->
+	<Vehicles.UpgradeTreeDef>
+		<defName>GW_TotE_Caladius_UpgradeTree</defName>
+		<nodes>
+			<li>
+				<key>ArachnusBlazeCannon</key>
+				<label>Twin arachnus heavy blaze cannon</label>
+				<description>Replaces the twin iliastus accelerator cannon with a twin-linked arachnus heavy blaze cannon: fewer, far heavier las shots built to destroy armoured vehicles.</description>
+				<icon>Things/Vehicles/Calastrus/CalastrusTurret1</icon>
+				<work>7500</work>
+				<gridCoordinate>(5, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_TotE_Caladius_ArachnusBlazeCannon</turretDef>
+								<renderProperties>
+									<north>(0, -2.7)</north>
+									<south>(0, 3.8)</south>
+									<east>(-4, 0.8)</east>
+								</renderProperties>
+								<gizmoLabel>Primary Cannons</gizmoLabel>
+								<angleRestricted>(0, 0)</angleRestricted>
+								<aimPieOffset>(0, 0)</aimPieOffset>
+								<drawLayer>1</drawLayer>
+								<key>mainTurret</key>
+							</li>
+						</turrets>
+						<removeTurrets>
+							<li>mainTurret</li>
+						</removeTurrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>150</Steel>
+					<HP_Ceramite>40</HP_Ceramite>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<ComponentSpacer>4</ComponentSpacer>
+					<GW_ComponentRelic>1</GW_ComponentRelic>
+				</ingredients>
+			</li>
+			<li>
+				<key>NeutroniumCascadeProjectors</key>
+				<label>Twin neutronium cascade projectors</label>
+				<description>Replaces the twin lastrum bolt cannon with twin-linked neutronium cascade projectors: a short-ranged torrent weapon for clearing infantry around the tank.</description>
+				<icon>Things/Vehicles/Calastrus/CalastrusTurret1</icon>
+				<work>5000</work>
+				<gridCoordinate>(10, 5)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_TotE_Caladius_NeutroniumCascade</turretDef>
+								<renderProperties>
+									<north>(0, 4.2)</north>
+									<south>(0, -4.3)</south>
+									<east>(4, -0.5)</east>
+								</renderProperties>
+								<gizmoLabel>Frontal Turret</gizmoLabel>
+								<angleRestricted>(-35, 35)</angleRestricted>
+								<aimPieOffset>(0, 0)</aimPieOffset>
+								<drawLayer>1</drawLayer>
+								<key>frontMountedTurret</key>
+							</li>
+						</turrets>
+						<removeTurrets>
+							<li>frontMountedTurret</li>
+						</removeTurrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>20</HP_Ceramite>
+					<ComponentSpacer>2</ComponentSpacer>
+					<GW_ComponentRelic>1</GW_ComponentRelic>
+				</ingredients>
+			</li>
+		</nodes>
+	</Vehicles.UpgradeTreeDef>
+
+</Defs>

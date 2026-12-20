@@ -161,4 +161,150 @@
 			</thingDefs>
 		</ammunition>
 	</Vehicles.VehicleTurretDef>
+
+	<!-- GW-009 Step 03.9 (Harrow 2026-12-20): Caladius upgrade options from the tabletop wargear.
+	     Placeholder art (same turret graphics); values provisional until the suite weapon balance pass. -->
+	<ThingDef ParentName="GW_LaserBullet" Class="VEF.Weapons.LaserBeamDef">
+		<defName>GW_TotE_Beam_ArachnusBlaze</defName>
+		<label>arachnus blaze beam</label>
+		<description>A searing beam from an arachnus heavy blaze cannon, a super-powered lascannon of the Legio Custodes.</description>
+		<projectile>
+			<damageAmountBase>150</damageAmountBase>
+			<armorPenetrationBase>1.5</armorPenetrationBase>
+			<stoppingPower>2</stoppingPower>
+		</projectile>
+	</ThingDef>
+
+	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+		<defName>GW_TotE_Caladius_ArachnusBlazeCannon</defName>
+		<label>twin arachnus heavy blaze cannon</label>
+		<description>A twin-linked arachnus heavy blaze cannon: super-powered lascannons whose concentrated beams are built to annihilate heavily armoured vehicles and fortified positions.</description>
+		<turretType>Rotatable</turretType>
+		<shotSound>GW_TotE_Vehicle_Lascannon</shotSound>
+		<projectile>GW_TotE_Beam_ArachnusBlaze</projectile>
+		<reloadTimer>8</reloadTimer>
+		<warmUpTimer>0.4</warmUpTimer>
+		<magazineCapacity>60</magazineCapacity>
+		<genericAmmo>true</genericAmmo>
+		<autoSnapTargeting>false</autoSnapTargeting>
+		<rotationSpeed>2.95</rotationSpeed>
+		<projectileOffset>5.5</projectileOffset>
+		<projectileShifting>
+			<li>-1.0</li>
+			<li>1.0</li>
+		</projectileShifting>
+		<minRange>1</minRange>
+		<maxRange>42.9</maxRange>
+		<fireModes>
+			<li>
+				<shotsPerBurst>1</shotsPerBurst>
+				<ticksBetweenShots>10</ticksBetweenShots>
+				<ticksBetweenBursts>100</ticksBetweenBursts>
+				<label>Single</label>
+				<texPath>UI/Gizmos/FireRate_Single</texPath>
+				<accuracyTouch>1</accuracyTouch>
+				<accuracyShort>0.95</accuracyShort>
+				<accuracyMedium>0.85</accuracyMedium>
+				<accuracyLong>0.75</accuracyLong>
+			</li>
+			<li>
+				<shotsPerBurst>2</shotsPerBurst>
+				<ticksBetweenShots>5</ticksBetweenShots>
+				<ticksBetweenBursts>100</ticksBetweenBursts>
+				<label>Twin-linked</label>
+				<texPath>UI/Gizmos/FireRate_Burst</texPath>
+				<accuracyTouch>0.9</accuracyTouch>
+				<accuracyShort>0.85</accuracyShort>
+				<accuracyMedium>0.75</accuracyMedium>
+				<accuracyLong>0.65</accuracyLong>
+			</li>
+		</fireModes>
+		<gizmoIconTexPath>Things/Vehicles/Calastrus/CalastrusTurret1</gizmoIconTexPath>
+		<graphicData>
+			<texPath>Things/Vehicles/Calastrus/CalastrusTurret1</texPath>
+			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
+			<shaderType>CutoutComplexPattern</shaderType>
+			<drawSize>(10, 10)</drawSize>
+			<layer>1</layer>
+		</graphicData>
+		<ammunition>
+			<thingDefs>
+				<li>GW_LascannonammoNonCE</li>
+			</thingDefs>
+		</ammunition>
+	</Vehicles.VehicleTurretDef>
+
+	<VEF.Weapons.ExpandableProjectileDef ParentName="BaseBullet">
+		<defName>GW_TotE_Bullet_NeutroniumCascade</defName>
+		<label>neutronium cascade</label>
+		<thingClass>VEF.Weapons.FlamethrowProjectile</thingClass>
+		<graphicData>
+			<texPath>Projectiles/AMFlamer_Flame</texPath>
+			<texPathFadeOut>Projectiles/AMFlamer_End</texPathFadeOut>
+			<shaderType>MoteGlow</shaderType>
+		</graphicData>
+		<projectile>
+			<damageDef>Flame</damageDef>
+			<speed>45</speed>
+			<damageAmountBase>18</damageAmountBase>
+			<armorPenetrationBase>0.4</armorPenetrationBase>
+		</projectile>
+		<drawOffscreen>true</drawOffscreen>
+		<lifeTimeDuration>50</lifeTimeDuration>
+		<widthScaleFactor>0.85</widthScaleFactor>
+		<heightScaleFactor>1</heightScaleFactor>
+		<startingPositionOffset>(0, 0, -1)</startingPositionOffset>
+		<totalSizeScale>1.15</totalSizeScale>
+		<tickFrameRate>2</tickFrameRate>
+		<finalTickFrameRate>5</finalTickFrameRate>
+		<tickDamageRate>20</tickDamageRate>
+		<dealsDamageOnce>true</dealsDamageOnce>
+		<minDistanceToAffect>2</minDistanceToAffect>
+	</VEF.Weapons.ExpandableProjectileDef>
+
+	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+		<defName>GW_TotE_Caladius_NeutroniumCascade</defName>
+		<label>twin neutronium cascade projectors</label>
+		<description>Twin-linked neutronium cascade projectors that wash the ground ahead of the Caladius in a torrent of searing energy, scouring infantry from cover at close range.</description>
+		<turretType>Rotatable</turretType>
+		<shotSound>GW_TotE_Vehicle_NeutroniumCascade</shotSound>
+		<projectile>GW_TotE_Bullet_NeutroniumCascade</projectile>
+		<reloadTimer>7.8</reloadTimer>
+		<warmUpTimer>1.25</warmUpTimer>
+		<magazineCapacity>25</magazineCapacity>
+		<chargePerAmmoCount>1</chargePerAmmoCount>
+		<genericAmmo>true</genericAmmo>
+		<autoSnapTargeting>false</autoSnapTargeting>
+		<rotationSpeed>2.0</rotationSpeed>
+		<projectileOffset>0.0</projectileOffset>
+		<projectileShifting>
+			<li>-0.3</li>
+			<li>0.3</li>
+		</projectileShifting>
+		<maxRange>19.9</maxRange>
+		<attachProjectileFlag>GW_Tank</attachProjectileFlag>
+		<fireModes>
+			<li>
+				<shotsPerBurst>1</shotsPerBurst>
+				<ticksBetweenShots>10</ticksBetweenShots>
+				<ticksBetweenBursts>10</ticksBetweenBursts>
+				<forcedMissRadius>0.5</forcedMissRadius>
+				<label>Single</label>
+				<texPath>UI/Gizmos/FireRate_Single</texPath>
+			</li>
+		</fireModes>
+		<gizmoIconTexPath>Things/Vehicles/OverlordGunship/lasy</gizmoIconTexPath>
+		<graphicData>
+			<texPath>Things/Vehicles/OverlordGunship/lasy</texPath>
+			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
+			<shaderType>CutoutComplexPattern</shaderType>
+			<drawSize>(0, 0)</drawSize>
+			<layer>3</layer>
+		</graphicData>
+		<ammunition>
+			<thingDefs>
+				<li>Chemfuel</li>
+			</thingDefs>
+		</ammunition>
+	</Vehicles.VehicleTurretDef>
 </Defs>

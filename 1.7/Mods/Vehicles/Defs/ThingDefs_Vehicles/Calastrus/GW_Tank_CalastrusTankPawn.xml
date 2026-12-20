@@ -284,6 +284,9 @@
 				<fuelConsumptionWorldMultiplier>0.85</fuelConsumptionWorldMultiplier>
 				<fuelCapacity>130</fuelCapacity>
 			</li>
+			<li Class="Vehicles.CompProperties_UpgradeTree">
+				<def>GW_TotE_Caladius_UpgradeTree</def>
+			</li>
 			<li Class="Vehicles.CompProperties_VehicleTurrets">
 				<turrets>
 					<li>

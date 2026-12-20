@@ -53,4 +53,20 @@
     </subSounds>
   </SoundDef>
 
+  <!-- Caladius neutronium cascade projectors upgrade (GW-009 Step 03.9): Core flamer clip as placeholder. -->
+  <SoundDef>
+    <defName>GW_TotE_Vehicle_NeutroniumCascade</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>99</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Flamegun</clipPath>
+          </li>
+        </grains>
+      </li>
+    </subSounds>
+  </SoundDef>
+
 </Defs>
