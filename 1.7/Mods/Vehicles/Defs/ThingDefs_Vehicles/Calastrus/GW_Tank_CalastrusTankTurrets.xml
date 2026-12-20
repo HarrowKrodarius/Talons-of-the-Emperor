@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<!-- GW-009: the Caladius main gun is the twin iliastus accelerator cannon (Legio Custodes):
-	     a rapid-firing, high-velocity kinetic cannon. It was previously a 400-damage laser. -->
+	     a miniaturised magnetic accelerator that fires rapid, high-velocity shells and outclasses autocannons
+	     in penetration and range (Lexicanum). It was previously a 400-damage laser. -->
 	<ThingDef ParentName="BaseBullet">
 		<defName>GW_TotE_Bullet_IliastusAccelerator</defName>
 		<label>accelerator cannon shell</label>
@@ -12,17 +13,17 @@
 		</graphicData>
 		<projectile>
 			<damageDef>Bullet</damageDef>
-			<damageAmountBase>85</damageAmountBase>
-			<armorPenetrationBase>0.8</armorPenetrationBase>
+			<damageAmountBase>90</damageAmountBase>
+			<armorPenetrationBase>0.85</armorPenetrationBase>
 			<stoppingPower>2.5</stoppingPower>
-			<speed>110</speed>
+			<speed>150</speed>
 		</projectile>
 	</ThingDef>
 
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_CalastrusTank_Lasgun</defName>
 		<label>twin iliastus accelerator cannon</label>
-		<description>A twin-linked iliastus accelerator cannon. Its paired barrels hurl a rapid stream of high-velocity shells that shred light vehicles and heavy infantry alike.</description>
+		<description>A twin-linked iliastus accelerator cannon, built by the Dyzanique techno-cults of Iliastus: a miniaturised magnetic accelerator whose paired barrels hurl rapid streams of high-velocity shells, outclassing any autocannon in penetrative force and range.</description>
 		
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_TotE_Vehicle_AcceleratorCannon</shotSound>

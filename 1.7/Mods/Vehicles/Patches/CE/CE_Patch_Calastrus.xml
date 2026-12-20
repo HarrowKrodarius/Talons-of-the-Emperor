@@ -9,7 +9,8 @@
 	for the matching Angels of Death turrets.
 
 	Main gun: the twin iliastus accelerator cannon is a kinetic cannon (GW-009), so it uses CE's
-	20x102mm ammo set with the values CE uses for the Marauder assault cannon.
+	20x102mm ammo set with the values CE uses for the Marauder assault cannon, at lascannon range
+	(75) because the lore gives it more range than an autocannon.
 
 	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
 	Combat Extended. A turret is skipped if it already has CE turret data, so a future CE
@@ -43,7 +44,7 @@
 						<li Class="PatchOperationReplace">
 							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/maxRange</xpath>
 							<value>
-								<maxRange>64</maxRange>
+								<maxRange>75</maxRange>
 							</value>
 						</li>
 						<li Class="PatchOperationRemove">
