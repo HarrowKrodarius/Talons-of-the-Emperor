@@ -74,6 +74,7 @@
 									<speed>182</speed>
 									<sway>1.0</sway>
 									<spread>0.01</spread>
+									<recoil>0</recoil>
 								</li>
 							</value>
 						</li>
@@ -139,6 +140,7 @@
 									<speed>229</speed>
 									<sway>1.0</sway>
 									<spread>0.01</spread>
+									<recoil>0</recoil>
 								</li>
 							</value>
 						</li>
@@ -198,6 +200,7 @@
 									<speed>400</speed>
 									<sway>1.0</sway>
 									<spread>0.01</spread>
+									<recoil>0</recoil>
 								</li>
 							</value>
 						</li>
@@ -282,6 +285,7 @@
 									<speed>20</speed>
 									<sway>1.0</sway>
 									<spread>6.0</spread>
+									<recoil>0</recoil>
 								</li>
 							</value>
 						</li>
