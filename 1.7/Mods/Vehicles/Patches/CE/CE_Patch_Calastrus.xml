@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended support for the Talons of the Emperor Calastrus (Caladius grav-tank) (GW-009).
+
+	Combat Extended ships patches for Talons' armour, weapons and traders, but none for its
+	vehicles. With Vehicle Framework active, CE removes the GrimWorld NonCE vehicle ammo
+	(GW_HeavyBolterNonCE, GW_LascannonammoNonCE, ...), which left the Talons turrets with an
+	empty ammunition list. These patches move them onto CE ammo, following the values CE uses
+	for the matching Angels of Death turrets.
+
+	Las turrets: CE's lascannon round (Bullet_Lasgun_Cannon) is an instant laser with no
+	projectile speed. Without a speed in the turret's CE data the shot was aimed on a bad arc
+	and only hit tall things (GW-009 gameplay test, 2026-12-20), so las turrets get an
+	explicit speed and the bolters' shot height.
+
+	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
+	Combat Extended. A turret is skipped if it already has CE turret data, so a future CE
+	patch for this vehicle is not applied twice.
+-->
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+
+				<!--===== Calastrus: twin lascannon =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/projectile</xpath>
+							<value>
+								<projectile>Bullet_Lasgun_Cannon</projectile>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/magazineCapacity</xpath>
+							<value>
+								<magazineCapacity>600</magazineCapacity>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/genericAmmo</xpath>
+							<value>
+								<genericAmmo>false</genericAmmo>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/maxRange</xpath>
+							<value>
+								<maxRange>75</maxRange>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/ammunition/thingDefs</xpath>
+							<value>
+								<thingDefs>
+									<li>Ammo_LasgunPowerPack</li>
+								</thingDefs>
+							</value>
+						</li>
+						<li Class="PatchOperationAdd">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]</xpath>
+							<value>
+								<chargePerAmmoCount>5</chargePerAmmoCount>
+							</value>
+						</li>
+						<li Class="PatchOperationAddModExtension">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]</xpath>
+							<value>
+								<li Class="Vehicles.CETurretDataDefModExtension">
+									<ammoSet>AmmoSet_Lasgun_Cannon</ammoSet>
+									<shotHeight>1.5</shotHeight>
+									<speed>400</speed>
+									<sway>1.0</sway>
+									<spread>0.01</spread>
+								</li>
+							</value>
+						</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== Calastrus: twin heavy bolter =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/projectile</xpath>
+							<value>
+								<projectile>Bullet_Bolter998_Standard</projectile>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/reloadTimer</xpath>
+							<value>
+								<reloadTimer>7.8</reloadTimer>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/warmUpTimer</xpath>
+							<value>
+								<warmUpTimer>2.3</warmUpTimer>
+							</value>
+						</li>
+						<li Class="PatchOperationRemove">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/chargePerAmmoCount</xpath>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/genericAmmo</xpath>
+							<value>
+								<genericAmmo>false</genericAmmo>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/maxRange</xpath>
+							<value>
+								<maxRange>62</maxRange>
+							</value>
+						</li>
+						<li Class="PatchOperationReplace">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/ammunition/thingDefs</xpath>
+							<value>
+								<thingDefs>
+									<li>Ammo_Bolter998_Standard</li>
+									<li>Ammo_Bolter998_MetalStorm</li>
+									<li>Ammo_Bolter998_Kraken</li>
+									<li>Ammo_Bolter998_Inferno</li>
+								</thingDefs>
+							</value>
+						</li>
+						<li Class="PatchOperationAddModExtension">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]</xpath>
+							<value>
+								<li Class="Vehicles.CETurretDataDefModExtension">
+									<ammoSet>AmmoSet_Bolter998</ammoSet>
+									<shotHeight>1.5</shotHeight>
+									<speed>229</speed>
+									<sway>1.0</sway>
+									<spread>0.01</spread>
+								</li>
+							</value>
+						</li>
+						</operations>
+					</nomatch>
+				</li>
+
+			</operations>
+		</match>
+	</Operation>
+</Patch>
