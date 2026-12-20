@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: Custodian armour that Combat Extended's own Talons patch does not cover (GrimWorld Unofficial).
+
+	Blade Champion armour and Eye of the Emperor armour have the same base armour as the Shield Host
+	armour, so they get Combat Extended's Shield Host values: bulk 225 / worn bulk 25, sharp 72,
+	blunt 525, carry +100 kg / +90 bulk. Sister of Silence armour is left to the Combat Extended
+	compatibility task (GW-057).
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended).
+	Every value is set conditionally (replace when present, add when missing), so this file stays
+	correct if Combat Extended's own GrimWorld patch later adds the same stats.
+-->
+<Patch>
+
+	<!-- Blade Champion armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]</xpath>
+				<value><statBases /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/Bulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/Bulk</xpath>
+				<value><Bulk>225</Bulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases</xpath>
+				<value><Bulk>225</Bulk></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/WornBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/WornBulk</xpath>
+				<value><WornBulk>25</WornBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases</xpath>
+				<value><WornBulk>25</WornBulk></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/ArmorRating_Sharp</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/ArmorRating_Sharp</xpath>
+				<value><ArmorRating_Sharp>72</ArmorRating_Sharp></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases</xpath>
+				<value><ArmorRating_Sharp>72</ArmorRating_Sharp></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/ArmorRating_Blunt</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases/ArmorRating_Blunt</xpath>
+				<value><ArmorRating_Blunt>525</ArmorRating_Blunt></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/statBases</xpath>
+				<value><ArmorRating_Blunt>525</ArmorRating_Blunt></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>100</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>100</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>90</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_BladeOfChamp"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>90</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+	<!-- Eye of the Emperor armour -->
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]</xpath>
+				<value><statBases /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/Bulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/Bulk</xpath>
+				<value><Bulk>225</Bulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases</xpath>
+				<value><Bulk>225</Bulk></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/WornBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/WornBulk</xpath>
+				<value><WornBulk>25</WornBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases</xpath>
+				<value><WornBulk>25</WornBulk></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/ArmorRating_Sharp</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/ArmorRating_Sharp</xpath>
+				<value><ArmorRating_Sharp>72</ArmorRating_Sharp></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases</xpath>
+				<value><ArmorRating_Sharp>72</ArmorRating_Sharp></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/ArmorRating_Blunt</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases/ArmorRating_Blunt</xpath>
+				<value><ArmorRating_Blunt>525</ArmorRating_Blunt></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/statBases</xpath>
+				<value><ArmorRating_Blunt>525</ArmorRating_Blunt></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/equippedStatOffsets</xpath>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]</xpath>
+				<value><equippedStatOffsets /></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/equippedStatOffsets/CarryWeight</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/equippedStatOffsets/CarryWeight</xpath>
+				<value><CarryWeight>100</CarryWeight></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/equippedStatOffsets</xpath>
+				<value><CarryWeight>100</CarryWeight></value>
+			</nomatch>
+		</li>
+		<li Class="PatchOperationConditional">
+			<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/equippedStatOffsets/CarryBulk</xpath>
+			<match Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/equippedStatOffsets/CarryBulk</xpath>
+				<value><CarryBulk>90</CarryBulk></value>
+			</match>
+			<nomatch Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="GW_TotE_EyeOfTheEmperor"]/equippedStatOffsets</xpath>
+				<value><CarryBulk>90</CarryBulk></value>
+			</nomatch>
+		</li>
+		</operations>
+	</Operation>
+
+</Patch>

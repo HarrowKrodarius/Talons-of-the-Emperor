@@ -14,5 +14,6 @@
     <li IfModActive="SmashPhil.VehicleFramework">Common/Mods/Vehicles</li>
     <li IfModActive="SmashPhil.VehicleFramework">1.7/Mods/Vehicles</li>
     <li IfModActive="kentington.saveourship2">1.7/Mods/SaveOurShip</li>
+    <li IfModActive="CETeam.CombatExtended">1.7/Mods/CombatExtended</li>
   </v1.7>
 </loadFolders>
