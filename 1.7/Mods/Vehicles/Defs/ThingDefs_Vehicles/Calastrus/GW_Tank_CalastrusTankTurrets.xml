@@ -16,7 +16,7 @@
 
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_CalastrusTank_Lasgun</defName>
-		<label>lasgun</label>
+		<label>twin lascannon</label>
 		<description>A twinlinked Lascannon, faster than singles, but suffers from worse overheating.</description>
 		
 		<turretType>Rotatable</turretType>
