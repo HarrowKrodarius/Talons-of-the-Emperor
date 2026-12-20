@@ -8,10 +8,8 @@
 	empty ammunition list. These patches move them onto CE ammo, following the values CE uses
 	for the matching Angels of Death turrets.
 
-	Las turrets: CE's lascannon round (Bullet_Lasgun_Cannon) is an instant laser with no
-	projectile speed. Without a speed in the turret's CE data the shot was aimed on a bad arc
-	and only hit tall things (GW-009 gameplay test, 2026-12-20), so las turrets get an
-	explicit speed and the bolters' shot height.
+	Main gun: the twin iliastus accelerator cannon is a kinetic cannon (GW-009), so it uses CE's
+	20x102mm ammo set with the values CE uses for the Marauder assault cannon.
 
 	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
 	Combat Extended. A turret is skipped if it already has CE turret data, so a future CE
@@ -25,7 +23,7 @@
 		<match Class="PatchOperationSequence">
 			<operations>
 
-				<!--===== Calastrus: twin lascannon =====-->
+				<!--===== Calastrus: twin iliastus accelerator cannon (20mm, as CE's Marauder assault cannon) =====-->
 				<li Class="PatchOperationConditional">
 					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
 					<nomatch Class="PatchOperationSequence">
@@ -33,13 +31,7 @@
 						<li Class="PatchOperationReplace">
 							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/projectile</xpath>
 							<value>
-								<projectile>Bullet_Lasgun_Cannon</projectile>
-							</value>
-						</li>
-						<li Class="PatchOperationReplace">
-							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/magazineCapacity</xpath>
-							<value>
-								<magazineCapacity>600</magazineCapacity>
+								<projectile>Bullet_20x102mmNATO_AP</projectile>
 							</value>
 						</li>
 						<li Class="PatchOperationReplace">
@@ -51,30 +43,30 @@
 						<li Class="PatchOperationReplace">
 							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/maxRange</xpath>
 							<value>
-								<maxRange>75</maxRange>
+								<maxRange>64</maxRange>
 							</value>
+						</li>
+						<li Class="PatchOperationRemove">
+							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/chargePerAmmoCount</xpath>
 						</li>
 						<li Class="PatchOperationReplace">
 							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]/ammunition/thingDefs</xpath>
 							<value>
 								<thingDefs>
-									<li>Ammo_LasgunPowerPack</li>
+									<li>Ammo_20x102mmNATO_AP</li>
+									<li>Ammo_20x102mmNATO_Incendiary</li>
+									<li>Ammo_20x102mmNATO_HE</li>
+									<li>Ammo_20x102mmNATO_Sabot</li>
 								</thingDefs>
-							</value>
-						</li>
-						<li Class="PatchOperationAdd">
-							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]</xpath>
-							<value>
-								<chargePerAmmoCount>5</chargePerAmmoCount>
 							</value>
 						</li>
 						<li Class="PatchOperationAddModExtension">
 							<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalastrusTank_Lasgun"]</xpath>
 							<value>
 								<li Class="Vehicles.CETurretDataDefModExtension">
-									<ammoSet>AmmoSet_Lasgun_Cannon</ammoSet>
+									<ammoSet>AmmoSet_20x102mmNATO</ammoSet>
 									<shotHeight>1.5</shotHeight>
-									<speed>400</speed>
+									<speed>182</speed>
 									<sway>1.0</sway>
 									<spread>0.01</spread>
 								</li>
@@ -84,7 +76,7 @@
 					</nomatch>
 				</li>
 
-				<!--===== Calastrus: twin heavy bolter =====-->
+				<!--===== Calastrus: twin lastrum bolt cannon =====-->
 				<li Class="PatchOperationConditional">
 					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_CalstrusTank_twinBolter"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
 					<nomatch Class="PatchOperationSequence">

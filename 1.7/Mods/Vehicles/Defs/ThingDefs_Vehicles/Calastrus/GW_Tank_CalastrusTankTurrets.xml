@@ -1,32 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-    <ThingDef ParentName="GW_LaserBullet" Class="VEF.Weapons.LaserBeamDef">
-        <defName>GW_Calastruslas</defName>
-        <label>Accelerator cannon shot</label>
-        <description>Arachnus heavy blaze cannon is a super-powered, turret-mounted lascannon that fires intensely concentrated high-energy beams, capable of annihilating heavily armored vehicles and fortified positions with devastating precision.</description>
-        <projectile>
-            <damageDef>Vaporize</damageDef>
-            <damageAmountBase>400</damageAmountBase>
-            <armorPenetrationBase>2</armorPenetrationBase>
-            <stoppingPower>3.0</stoppingPower>
-			<explosionRadius>4</explosionRadius>
-			<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
-        </projectile>
-    </ThingDef>
+	<!-- GW-009: the Caladius main gun is the twin iliastus accelerator cannon (Legio Custodes):
+	     a rapid-firing, high-velocity kinetic cannon. It was previously a 400-damage laser. -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GW_TotE_Bullet_IliastusAccelerator</defName>
+		<label>accelerator cannon shell</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.4</drawSize>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>85</damageAmountBase>
+			<armorPenetrationBase>0.8</armorPenetrationBase>
+			<stoppingPower>2.5</stoppingPower>
+			<speed>110</speed>
+		</projectile>
+	</ThingDef>
 
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_CalastrusTank_Lasgun</defName>
-		<label>twin lascannon</label>
-		<description>A twinlinked Lascannon, faster than singles, but suffers from worse overheating.</description>
+		<label>twin iliastus accelerator cannon</label>
+		<description>A twin-linked iliastus accelerator cannon. Its paired barrels hurl a rapid stream of high-velocity shells that shred light vehicles and heavy infantry alike.</description>
 		
 		<turretType>Rotatable</turretType>
-		<shotSound>GW_TotE_Vehicle_Lascannon</shotSound>
+		<shotSound>GW_TotE_Vehicle_AcceleratorCannon</shotSound>
 		
-		<projectile>GW_Calastruslas</projectile>
+		<projectile>GW_TotE_Bullet_IliastusAccelerator</projectile>
 		<reloadTimer>8</reloadTimer>
 		<warmUpTimer>0.4</warmUpTimer>
 		
-		<magazineCapacity>60</magazineCapacity>
+		<magazineCapacity>120</magazineCapacity>
+		<chargePerAmmoCount>1</chargePerAmmoCount>
 		<genericAmmo>true</genericAmmo>
 		
 		
@@ -44,26 +50,26 @@
 		
 		<fireModes>
 			<li>
-				<shotsPerBurst>1</shotsPerBurst>
-				<ticksBetweenShots>10</ticksBetweenShots>
-				<ticksBetweenBursts>100</ticksBetweenBursts>
-				<label>Single</label>
-				<texPath>UI/Gizmos/FireRate_Single</texPath>
-				<accuracyTouch>1</accuracyTouch>
-      			<accuracyShort>0.95</accuracyShort>
-      			<accuracyMedium>0.75</accuracyMedium>
-      			<accuracyLong>0.65</accuracyLong>
-			</li>
-			<li>
-				<shotsPerBurst>2</shotsPerBurst>
-				<ticksBetweenShots>5</ticksBetweenShots>
-				<ticksBetweenBursts>100</ticksBetweenBursts>
+				<shotsPerBurst>4</shotsPerBurst>
+				<ticksBetweenShots>8</ticksBetweenShots>
+				<ticksBetweenBursts>60</ticksBetweenBursts>
 				<label>Burst</label>
 				<texPath>UI/Gizmos/FireRate_Burst</texPath>
-				<accuracyTouch>.85</accuracyTouch>
-      			<accuracyShort>0.75</accuracyShort>
-      			<accuracyMedium>0.65</accuracyMedium>
-      			<accuracyLong>0.55</accuracyLong>
+				<accuracyTouch>0.95</accuracyTouch>
+				<accuracyShort>0.85</accuracyShort>
+				<accuracyMedium>0.75</accuracyMedium>
+				<accuracyLong>0.60</accuracyLong>
+			</li>
+			<li>
+				<shotsPerBurst>8</shotsPerBurst>
+				<ticksBetweenShots>6</ticksBetweenShots>
+				<ticksBetweenBursts>90</ticksBetweenBursts>
+				<label>Rapid fire</label>
+				<texPath>UI/Gizmos/FireRate_Auto</texPath>
+				<accuracyTouch>0.85</accuracyTouch>
+				<accuracyShort>0.75</accuracyShort>
+				<accuracyMedium>0.60</accuracyMedium>
+				<accuracyLong>0.45</accuracyLong>
 			</li>
 		</fireModes>
 
@@ -78,15 +84,15 @@
 		
 		<ammunition>
 			<thingDefs>
-				<li>GW_LascannonammoNonCE</li>
+				<li>GW_AutocannonammoNonCE</li>
 			</thingDefs>
 		</ammunition>
 	</Vehicles.VehicleTurretDef>
 
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_CalstrusTank_twinBolter</defName>
-		<label>Twin Heavy Bolter</label>
-		<description>bolt.</description>
+		<label>twin lastrum bolt cannon</label>
+		<description>A twin-linked lastrum bolt cannon, a heavy bolt weapon of the Legio Custodes that tears apart infantry escorting enemy armour.</description>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Heavy_Bolt_Gun_Sound</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>

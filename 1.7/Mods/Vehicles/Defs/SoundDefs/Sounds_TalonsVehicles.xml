@@ -35,4 +35,22 @@
     </subSounds>
   </SoundDef>
 
+  <!-- Caladius twin iliastus accelerator cannon (GW-009): Core autocannon clips, pitched down. -->
+  <SoundDef>
+    <defName>GW_TotE_Vehicle_AcceleratorCannon</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>99</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapons/HammerOfTheImperium/GWAutocannon</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>30~35</volumeRange>
+        <pitchRange>0.85~0.95</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
 </Defs>
