@@ -48,8 +48,8 @@
 			<li>
 				<key>NeutroniumCascadeProjectors</key>
 				<label>Twin neutronium cascade projectors</label>
-				<description>Replaces the twin lastrum bolt cannon with twin-linked neutronium cascade projectors: a short-ranged torrent weapon for clearing infantry around the tank.\n\nWork in progress: this turret still uses the standard Caladius turret art as a placeholder.</description>
-				<icon>Things/Vehicles/Calastrus/CalastrusTurret1</icon>
+				<description>Replaces the twin lastrum bolt cannon with twin-linked neutronium cascade projectors: a short-ranged torrent weapon for clearing infantry around the tank.\n\nWork in progress: this turret has no art of its own yet and uses the Caladius hull art as a placeholder.</description>
+				<icon>Things/Vehicles/Calastrus/Calastrus_north</icon>
 				<work>5000</work>
 				<gridCoordinate>(10, 5)</gridCoordinate>
 				<drawSize>(80, 80)</drawSize>

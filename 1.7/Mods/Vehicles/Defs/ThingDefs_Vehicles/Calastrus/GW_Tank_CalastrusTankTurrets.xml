@@ -265,7 +265,7 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_TotE_Caladius_NeutroniumCascade</defName>
 		<label>twin neutronium cascade projectors</label>
-		<description>Twin-linked neutronium cascade projectors that wash the ground ahead of the Caladius in a torrent of searing energy, scouring infantry from cover at close range.\n\nWork in progress: this turret still uses the standard Caladius turret art as a placeholder.</description>
+		<description>Twin-linked neutronium cascade projectors that wash the ground ahead of the Caladius in a torrent of searing energy, scouring infantry from cover at close range.\n\nWork in progress: this turret has no art of its own yet and uses the Caladius hull art as a placeholder.</description>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_TotE_Vehicle_NeutroniumCascade</shotSound>
 		<projectile>GW_TotE_Bullet_NeutroniumCascade</projectile>
