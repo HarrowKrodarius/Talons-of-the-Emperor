@@ -244,7 +244,6 @@ and scenarios.
 ## Known Limitations
 
 - Saves made with the original 1.6 versions should load. Keep a backup before you switch.
-- The jump pack can cause a GrimWorld Framework error on landing.
 - The Caladius upgrades use placeholder artwork.
 - The balance of vehicle weapons will be reviewed after the release.
 - Most gameplay testing was done with Combat Extended. Without it, the module was only
