@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: Vanatari jump pack (GrimWorld Unofficial, GW-057 Step 02.7).
+
+	Combat Extended's own Talons patch has no backpack entries.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended). Every stat
+	is set conditionally (replace when present, add when missing), so the file stays correct if Combat
+	Extended's own GrimWorld patch later covers the same items.
+-->
+<Patch>
+
+	<!-- Vanatari jump pack: Combat Extended's Astartes assault jump pack values (bulk, armour, carry) -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>20</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases</xpath>
+			<value>
+				<Bulk>20</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>12</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases</xpath>
+			<value>
+				<WornBulk>12</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/ArmorRating_Sharp</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/ArmorRating_Sharp</xpath>
+			<value>
+				<ArmorRating_Sharp>15</ArmorRating_Sharp>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases</xpath>
+			<value>
+				<ArmorRating_Sharp>15</ArmorRating_Sharp>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/ArmorRating_Blunt</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases/ArmorRating_Blunt</xpath>
+			<value>
+				<ArmorRating_Blunt>35</ArmorRating_Blunt>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/statBases</xpath>
+			<value>
+				<ArmorRating_Blunt>35</ArmorRating_Blunt>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/equippedStatOffsets</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]</xpath>
+			<value>
+				<equippedStatOffsets />
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/equippedStatOffsets/CarryWeight</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/equippedStatOffsets/CarryWeight</xpath>
+			<value>
+				<CarryWeight>70</CarryWeight>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/equippedStatOffsets</xpath>
+			<value>
+				<CarryWeight>70</CarryWeight>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/equippedStatOffsets/CarryBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/equippedStatOffsets/CarryBulk</xpath>
+			<value>
+				<CarryBulk>35</CarryBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_TotE_VenatariBackpack"]/equippedStatOffsets</xpath>
+			<value>
+				<CarryBulk>35</CarryBulk>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>
