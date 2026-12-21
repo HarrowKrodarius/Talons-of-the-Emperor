@@ -1,74 +1,37 @@
 # Changelog
 
-All notable changes to the GrimWorld 40,000 Talons of the Emperor
-Unofficial Continuation will be documented here.
+Player-facing changes to Talons of the Emperor (GrimWorld Unofficial). Versions follow the
+[release standard](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/staging/RELEASING.md).
 
-## Unreleased
+## 1.0.0 - not yet released
 
-### RimWorld 1.7 Migration (GW-009)
+First release of the unofficial continuation, for RimWorld 1.7. It continues the
+original GrimWorld Team's last 1.6 version.
 
-- Declared the Vanilla Expanded Framework dependency and pointed
-  the Framework and Core dependencies at the maintained
-  repositories; module version 1.0.0; removed the original
-  Workshop publication identifier.
-- Sorted the 1.7 definitions by definition type.
-- Moved shared textures to Common/Textures and the vehicles to
-  1.7/Mods/Vehicles with their textures in Common/Mods/Vehicles,
-  loaded only with Vehicle Framework.
-- Added UTF-8/LF text rules and a standard .gitignore.
+### New
 
-### Vehicles
+- Caladius: the main gun is now the twin iliastus accelerator cannon, with burst and
+  rapid-fire modes, instead of a 400-damage laser. The front gun is the twin lastrum bolt
+  cannon.
+- Caladius upgrades: twin arachnus heavy blaze cannon and twin neutronium cascade
+  projectors. Their artwork is a placeholder.
+- Vehicle descriptions list crew, weapons, ammunition and fuel, with links.
+- Vehicles have their own weapon and engine sounds and no longer need other modules for them.
+- Apparel is sorted under Adeptus Custodes and Sisters of Silence in the GrimWorld storage
+  categories.
 
-- Added own vehicle sound definitions; the vehicles no longer use
-  sound definitions from Angels of Death or Hammer of the Imperium.
-- Added Combat Extended vehicle patches, one per vehicle. Combat
-  Extended removes the GrimWorld non-CE vehicle ammunition and had
-  no Talons vehicle patch, so the turrets could not be reloaded.
-- Combat Extended: the las turrets now hit pawns and vehicles
-  (projectile speed and shot height set).
-- Combat Extended: fixed every second shot of the twin-barrelled
-  Caladius turrets hitting the ground in front of the tank.
-- Caladius: the main gun is now the twin iliastus accelerator
-  cannon (burst and rapid-fire modes) instead of a 400-damage
-  laser; the front gun is the twin lastrum bolt cannon.
-- Caladius: added upgrades for a twin arachnus heavy blaze cannon
-  and twin neutronium cascade projectors (placeholder art).
-- Vehicle descriptions list crew, armament, ammunition and fuel,
-  with ammunition links; corrected the Caladius crew and the
-  blueprint fuel type.
+### Compatibility
 
-### Fixed
+- RimWorld 1.7. Requires GrimWorld Framework, Core Imperialis and Vanilla Expanded Framework.
+- With Combat Extended:
+  - The Caladius, Dawn Eagle and Orion have working ammunition. Before, they could not reload.
+  - The Executioner Greatblade, Vratine bolter, pyrithite spear and Vanatari jump pack have
+    proper values.
+  - The Blade Champion and Eye of the Emperor armours have Custodian armour values and carry
+    capacity.
+- The fabrication benches have their own label in the Work tab.
 
-- Restored missing body-independent Custodian Shield Host armor
-  mask textures for south, north and east directions.
-- Reused the corresponding original Male mask textures without
-  modifying the original artwork.
+### Fixes
 
-### Changed
-
-- Updated unofficial continuation metadata.
-- Preserved the original package ID.
-- Preserved original contributor attribution.
-
-### Documentation
-
-- Added module README.
-- Added module-specific changelog.
-- Linked centralized GrimWorld development documentation.
-- Added NOTICE, LICENSE, ROADMAP and BUILDING.
-
-### Testing
-
-- Confirmed that the directional armor textures are identical
-  to their Male body-type equivalents.
-- Confirmed that the restored mask files are required by the
-  existing apparel texture resolution rules.
-- In-game verification passed. Armor painting works correctly, with no missing texture errors detected.
-- Startup acceptance: original run 97885fc9 (38/0) and final
-  migrated run 47319d89 (42/0), both with no error markers.
-- Gameplay and save/reload checklists passed in a full mod list
-  with Combat Extended and Vehicle Framework.
-
-### Development
-
-- Established the module staging branch.
+- Custodian Shield Host armour shows its patterns again instead of missing textures.
+- Corrected the Caladius crew and the fuel type in the vehicle blueprints.
