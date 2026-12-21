@@ -79,17 +79,10 @@
 			<ArmorRating_Sharp>0.73</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.40</ArmorRating_Blunt>
 			<ArmorRating_Heat>0.57</ArmorRating_Heat>
-			<Bulk MayRequire="CETeam.CombatExtended">8</Bulk>
-			<WornBulk MayRequire="CETeam.CombatExtended">5</WornBulk>
 		</statBases>
 		<equippedStatOffsets>
-			<ReloadSpeed MayRequire="CETeam.CombatExtended">-0.2</ReloadSpeed>
 			<MeleeHitChance>-1</MeleeHitChance>
 			<ShootingAccuracyPawn>-4</ShootingAccuracyPawn>
-			<AimingAccuracy MayRequire="CETeam.CombatExtended">-0.08</AimingAccuracy>
-			<Suppressability MayRequire="CETeam.CombatExtended">-0.25</Suppressability>
-			<MeleeCritChance MayRequire="CETeam.CombatExtended">-0.05</MeleeCritChance>
-			<MeleeParryChance MayRequire="CETeam.CombatExtended">1.0</MeleeParryChance>
 		</equippedStatOffsets>
 		<apparel>
 			<drawData>
@@ -124,15 +117,6 @@
 			<li Class="VEF.Apparels.ApparelExtension">
 				<isUnifiedApparel>true</isUnifiedApparel>
 				<hideHead>false</hideHead>
-			</li>
-			<li Class="CombatExtended.ShieldDefExtension" MayRequire="CETeam.CombatExtended">
-				<shieldCoverage>
-					<li>Hands</li>
-					<li>Arms</li>
-					<li>Shoulders</li>
-					<li>Torso</li>
-					<li>Neck</li>
-				</shieldCoverage>
 			</li>
 		</modExtensions>
 	</ThingDef>
@@ -178,16 +162,9 @@
 			<ArmorRating_Sharp>0.60</ArmorRating_Sharp>
 			<ArmorRating_Blunt>0.50</ArmorRating_Blunt>
 			<ArmorRating_Heat>0.55</ArmorRating_Heat>
-			<Bulk MayRequire="CETeam.CombatExtended">8</Bulk>
-			<WornBulk MayRequire="CETeam.CombatExtended">5</WornBulk>
 		</statBases>
 		<equippedStatOffsets>
-			<ReloadSpeed MayRequire="CETeam.CombatExtended">-0.2</ReloadSpeed>
 			<ShootingAccuracyPawn>-4</ShootingAccuracyPawn>
-			<AimingAccuracy MayRequire="CETeam.CombatExtended">-0.08</AimingAccuracy>
-			<Suppressability MayRequire="CETeam.CombatExtended">-0.25</Suppressability>
-			<MeleeCritChance MayRequire="CETeam.CombatExtended">-0.05</MeleeCritChance>
-			<MeleeParryChance MayRequire="CETeam.CombatExtended">1.0</MeleeParryChance>
 		</equippedStatOffsets>
 		<apparel>
 			<drawData>
@@ -222,15 +199,6 @@
 			<li Class="VEF.Apparels.ApparelExtension">
 				<isUnifiedApparel>true</isUnifiedApparel>
 				<hideHead>false</hideHead>
-			</li>
-			<li Class="CombatExtended.ShieldDefExtension" MayRequire="CETeam.CombatExtended">
-				<shieldCoverage>
-					<li>Hands</li>
-					<li>Arms</li>
-					<li>Shoulders</li>
-					<li>Torso</li>
-					<li>Neck</li>
-				</shieldCoverage>
 			</li>
 		</modExtensions>
 	</ThingDef>
