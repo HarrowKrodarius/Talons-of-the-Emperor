@@ -47,6 +47,7 @@
 	
 	<WorkGiverDef ParentName="GWFabricationWorkGiverBase">
 		<defName>DoBillsTalonOfTheEmperorArmorBench</defName>
+		<label>work at Talons of the Emperor workbenches</label>
 		<fixedBillGiverDefs>
 			<li>GW_SM_TalonOfTheEmperor_WeaponBench</li>
 			<li>GW_SM_TalonOfTheEmperor_ArmorBench</li>
